@@ -1,14 +1,5 @@
 [
  {
-  "slug": "how-to-get-facebook-events-data",
-  "priority": "P2",
-  "runs_30d": 84,
-  "target_query": "how to get facebook events data",
-  "actor_account": "data-slayer",
-  "actor_slug": "facebook-search-events",
-  "actor_title": "Facebook Events Scraper \u00b7 No Cookies"
- },
- {
   "slug": "facebook-events-data-extraction-tool",
   "priority": "P2",
   "runs_30d": 84,
@@ -16,15 +7,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "facebook-search-events",
   "actor_title": "Facebook Events Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "find-competitor-and-creator-content-on-tiktok-for-social-media-managers",
-  "priority": "P2",
-  "runs_30d": 75,
-  "target_query": "find competitor and creator content on Tiktok for social media managers",
-  "actor_account": "data-slayer",
-  "actor_slug": "tiktok-comments",
-  "actor_title": "TikTok Comments Scraper \u00b7 No Cookies"
  },
  {
   "slug": "how-to-get-tiktok-comments-data",
@@ -43,15 +25,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "tiktok-comments",
   "actor_title": "TikTok Comments Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "tiktok-profile-scraper",
-  "priority": "P2",
-  "runs_30d": 65,
-  "target_query": "tiktok profile scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "tiktok-profile-scraper",
-  "actor_title": "TikTok Profile Scraper \u00b7 No Cookies"
  },
  {
   "slug": "tiktok-profile-api-alternative",
@@ -81,15 +54,6 @@
   "actor_title": "TikTok Profile Scraper \u00b7 No Cookies"
  },
  {
-  "slug": "facebook-people-scraper",
-  "priority": "P2",
-  "runs_30d": 55,
-  "target_query": "facebook people scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "facebook-search-people",
-  "actor_title": "Facebook People Search Scraper \u00b7 No Cookies"
- },
- {
   "slug": "facebook-people-api-alternative",
   "priority": "P2",
   "runs_30d": 55,
@@ -112,15 +76,6 @@
   "priority": "P2",
   "runs_30d": 44,
   "target_query": "facebook page reviews scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "facebook-page-reviews",
-  "actor_title": "Facebook Page Reviews Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "scrape-facebook-page-reviews-without-login",
-  "priority": "P2",
-  "runs_30d": 44,
-  "target_query": "scrape facebook page reviews without login",
   "actor_account": "data-slayer",
   "actor_slug": "facebook-page-reviews",
   "actor_title": "Facebook Page Reviews Scraper \u00b7 No Cookies"
