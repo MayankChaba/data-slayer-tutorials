@@ -1,23 +1,5 @@
 [
  {
-  "slug": "facebook-events-data-extraction-tool",
-  "priority": "P2",
-  "runs_30d": 84,
-  "target_query": "facebook events data extraction tool",
-  "actor_account": "data-slayer",
-  "actor_slug": "facebook-search-events",
-  "actor_title": "Facebook Events Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "how-to-get-tiktok-comments-data",
-  "priority": "P2",
-  "runs_30d": 75,
-  "target_query": "how to get tiktok comments data",
-  "actor_account": "data-slayer",
-  "actor_slug": "tiktok-comments",
-  "actor_title": "TikTok Comments Scraper \u00b7 No Cookies"
- },
- {
   "slug": "tiktok-comments-data-extraction-tool",
   "priority": "P2",
   "runs_30d": 75,
@@ -25,15 +7,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "tiktok-comments",
   "actor_title": "TikTok Comments Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "tiktok-profile-api-alternative",
-  "priority": "P2",
-  "runs_30d": 65,
-  "target_query": "tiktok profile api alternative",
-  "actor_account": "data-slayer",
-  "actor_slug": "tiktok-profile-scraper",
-  "actor_title": "TikTok Profile Scraper \u00b7 No Cookies"
  },
  {
   "slug": "how-to-get-tiktok-profile-data",
@@ -54,15 +27,6 @@
   "actor_title": "TikTok Profile Scraper \u00b7 No Cookies"
  },
  {
-  "slug": "facebook-people-api-alternative",
-  "priority": "P2",
-  "runs_30d": 55,
-  "target_query": "facebook people api alternative",
-  "actor_account": "data-slayer",
-  "actor_slug": "facebook-search-people",
-  "actor_title": "Facebook People Search Scraper \u00b7 No Cookies"
- },
- {
   "slug": "facebook-people-data-extraction-tool",
   "priority": "P2",
   "runs_30d": 55,
@@ -70,15 +34,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "facebook-search-people",
   "actor_title": "Facebook People Search Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "facebook-page-reviews-scraper",
-  "priority": "P2",
-  "runs_30d": 44,
-  "target_query": "facebook page reviews scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "facebook-page-reviews",
-  "actor_title": "Facebook Page Reviews Scraper \u00b7 No Cookies"
  },
  {
   "slug": "facebook-page-reviews-api-alternative",

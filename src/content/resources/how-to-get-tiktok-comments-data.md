@@ -1,24 +1,22 @@
 ---
-layout: use-case
-title: "Finding competitor and creator content on Tiktok"
+layout: "use-case"
+title: "How to get tiktok comments data"
 description: "Extract comments from any TikTok video without login. Get comment text, like counts, reply threads, timestamps, language detection, pinned status, and…"
-slug: "find-competitor-and-creator-content-on-tiktok-for-social-media-managers"
-canonical_url: "https://dataslayer.dev/use-cases/find-competitor-and-creator-content-on-tiktok-for-social-media-managers/"
-date: "2026-11-01"
-tags: ["tiktok", "use-case", "social media manager"]
-target_keyword: "find competitor and creator content on Tiktok for social media managers"
+slug: "how-to-get-tiktok-comments-data"
+canonical_url: "/resources/how-to-get-tiktok-comments-data/"
+date: "2026-12-01"
+generated_at: "2026-11-01"
+tags: []
+target_keyword: "how to get tiktok comments data"
 actor_username: "data-slayer"
 actor_slug: "tiktok-comments"
 actor_url: "https://apify.com/data-slayer/tiktok-comments"
 persona: "social media manager"
-content_type: "use-case"
-neuronwriter_brief_id: null
+content_type: "how-to"
+neuronwriter_brief_id: "null"
 neuronwriter_score: null
-status: "draft"
-cover: "/assets/covers/find-competitor-and-creator-content-on-tiktok-for-social-media-managers.jpg"
+status: "published"
 ---
-# Finding competitor and creator content on Tiktok
-
 Pulling Tiktok comments data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap TikTok Comments Scraper · No Cookies closes.
 
 > **TikTok Comments Scraper · No Cookies** runs **75 times a month** on Apify.
@@ -35,7 +33,7 @@ Instead of building a scraper, you point **TikTok Comments Scraper · No Cookies
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/tiktok-comments`](https://apify.com/data-slayer/tiktok-comments?utm_source=github&utm_medium=use-case&utm_campaign=find-competitor-and-creator-content-on-tiktok-for-social-media-managers) and click **Try for free**.
+Go to [`data-slayer/tiktok-comments`](https://apify.com/data-slayer/tiktok-comments?utm_source=github&utm_medium=use-case&utm_campaign=how-to-get-tiktok-comments-data) and click **Try for free**.
 
 **2. Paste your input**
 ```json
@@ -85,7 +83,7 @@ proxies, cookies, and retries — you want the rows.
 
 There are three honest ways to get Tiktok comments data in 2026. Each has a real cost.
 
-![Several platform nodes connected to one hub](/assets/art/multi-platform.jpg)
+![Several platform nodes connected to one hub](/art/multi-platform.jpg)
 
 <!-- art-auto -->
 
@@ -471,7 +469,7 @@ move to a hosted **Tiktok scraper** instead of owning the plumbing.
 
 Once the rows land in a sheet, the data does the work. Four patterns we see most:
 
-![Threaded comment bubbles](/assets/art/comments.jpg)
+![Threaded comment bubbles](/art/comments.jpg)
 
 <!-- art-auto -->
 
@@ -854,7 +852,7 @@ get a lawyer's read before you scale.
 Search for the **best Tiktok scraper** and you get a wall of tools. The **best Tiktok scraper**
 for your job comes down to four questions:
 
-![Two options weighed side by side](/assets/art/comparison.jpg)
+![Two options weighed side by side](/art/comparison.jpg)
 
 <!-- art-auto -->
 
@@ -1274,7 +1272,7 @@ If you are a **social media manager**, this replaces the manual Tiktok comments 
 
 ## Try it now
 
-Ready to run it yourself? **[Open TikTok Comments Scraper · No Cookies on Apify →](https://apify.com/data-slayer/tiktok-comments?utm_source=github&utm_medium=use-case&utm_campaign=find-competitor-and-creator-content-on-tiktok-for-social-media-managers)**
+Ready to run it yourself? **[Open TikTok Comments Scraper · No Cookies on Apify →](https://apify.com/data-slayer/tiktok-comments?utm_source=github&utm_medium=use-case&utm_campaign=how-to-get-tiktok-comments-data)**
 
 No login, no code. Free tier included.
 
