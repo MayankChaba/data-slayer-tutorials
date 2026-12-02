@@ -1,23 +1,5 @@
 [
  {
-  "slug": "tiktok-comments-data-extraction-tool",
-  "priority": "P2",
-  "runs_30d": 75,
-  "target_query": "tiktok comments data extraction tool",
-  "actor_account": "data-slayer",
-  "actor_slug": "tiktok-comments",
-  "actor_title": "TikTok Comments Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "how-to-get-tiktok-profile-data",
-  "priority": "P2",
-  "runs_30d": 65,
-  "target_query": "how to get tiktok profile data",
-  "actor_account": "data-slayer",
-  "actor_slug": "tiktok-profile-scraper",
-  "actor_title": "TikTok Profile Scraper \u00b7 No Cookies"
- },
- {
   "slug": "tiktok-profile-data-extraction-tool",
   "priority": "P2",
   "runs_30d": 65,
@@ -27,28 +9,10 @@
   "actor_title": "TikTok Profile Scraper \u00b7 No Cookies"
  },
  {
-  "slug": "facebook-people-data-extraction-tool",
-  "priority": "P2",
-  "runs_30d": 55,
-  "target_query": "facebook people data extraction tool",
-  "actor_account": "data-slayer",
-  "actor_slug": "facebook-search-people",
-  "actor_title": "Facebook People Search Scraper \u00b7 No Cookies"
- },
- {
   "slug": "facebook-page-reviews-api-alternative",
   "priority": "P2",
   "runs_30d": 44,
   "target_query": "facebook page reviews api alternative",
-  "actor_account": "data-slayer",
-  "actor_slug": "facebook-page-reviews",
-  "actor_title": "Facebook Page Reviews Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "export-facebook-page-reviews-to-csv",
-  "priority": "P2",
-  "runs_30d": 44,
-  "target_query": "export facebook page reviews to csv",
   "actor_account": "data-slayer",
   "actor_slug": "facebook-page-reviews",
   "actor_title": "Facebook Page Reviews Scraper \u00b7 No Cookies"
@@ -70,15 +34,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "facebook-page-reviews",
   "actor_title": "Facebook Page Reviews Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "how-to-scrape-instagram-location-posts-without-getting-blocked",
-  "priority": "P2",
-  "runs_30d": 41,
-  "target_query": "how to scrape instagram location posts without getting blocked",
-  "actor_account": "data-slayer",
-  "actor_slug": "instagram-location-posts",
-  "actor_title": "Instagram Location Posts Scraper \u00b7 No Login"
  },
  {
   "slug": "instagram-location-posts-scraper",
