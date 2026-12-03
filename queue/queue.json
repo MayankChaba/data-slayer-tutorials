@@ -1,23 +1,5 @@
 [
  {
-  "slug": "tiktok-profile-data-extraction-tool",
-  "priority": "P2",
-  "runs_30d": 65,
-  "target_query": "tiktok profile data extraction tool",
-  "actor_account": "data-slayer",
-  "actor_slug": "tiktok-profile-scraper",
-  "actor_title": "TikTok Profile Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "facebook-page-reviews-api-alternative",
-  "priority": "P2",
-  "runs_30d": 44,
-  "target_query": "facebook page reviews api alternative",
-  "actor_account": "data-slayer",
-  "actor_slug": "facebook-page-reviews",
-  "actor_title": "Facebook Page Reviews Scraper \u00b7 No Cookies"
- },
- {
   "slug": "how-to-get-facebook-page-reviews-data",
   "priority": "P2",
   "runs_30d": 44,
@@ -40,15 +22,6 @@
   "priority": "P2",
   "runs_30d": 41,
   "target_query": "instagram location posts scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "instagram-location-posts",
-  "actor_title": "Instagram Location Posts Scraper \u00b7 No Login"
- },
- {
-  "slug": "scrape-instagram-location-posts-without-login",
-  "priority": "P2",
-  "runs_30d": 41,
-  "target_query": "scrape instagram location posts without login",
   "actor_account": "data-slayer",
   "actor_slug": "instagram-location-posts",
   "actor_title": "Instagram Location Posts Scraper \u00b7 No Login"
@@ -88,15 +61,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "instagram-location-posts",
   "actor_title": "Instagram Location Posts Scraper \u00b7 No Login"
- },
- {
-  "slug": "how-to-scrape-twitter-list-members-without-getting-blocked",
-  "priority": "P2",
-  "runs_30d": 41,
-  "target_query": "how to scrape twitter list members without getting blocked",
-  "actor_account": "data-slayer",
-  "actor_slug": "twitter-list-members",
-  "actor_title": "Twitter/X List Members Scraper \u00b7 No Cookies"
  },
  {
   "slug": "twitter-list-members-scraper",
@@ -151,15 +115,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "twitter-list-members",
   "actor_title": "Twitter/X List Members Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "how-to-scrape-linkedin-post-reactions-without-getting-blocked",
-  "priority": "P2",
-  "runs_30d": 39,
-  "target_query": "how to scrape linkedin post reactions without getting blocked",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-reactions",
-  "actor_title": "LinkedIn Post Reactions"
  },
  {
   "slug": "linkedin-post-reactions-scraper",
