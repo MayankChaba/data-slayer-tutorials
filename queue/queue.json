@@ -1,14 +1,5 @@
 [
  {
-  "slug": "how-to-get-facebook-page-reviews-data",
-  "priority": "P2",
-  "runs_30d": 44,
-  "target_query": "how to get facebook page reviews data",
-  "actor_account": "data-slayer",
-  "actor_slug": "facebook-page-reviews",
-  "actor_title": "Facebook Page Reviews Scraper \u00b7 No Cookies"
- },
- {
   "slug": "facebook-page-reviews-data-extraction-tool",
   "priority": "P2",
   "runs_30d": 44,
@@ -16,15 +7,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "facebook-page-reviews",
   "actor_title": "Facebook Page Reviews Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "instagram-location-posts-scraper",
-  "priority": "P2",
-  "runs_30d": 41,
-  "target_query": "instagram location posts scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "instagram-location-posts",
-  "actor_title": "Instagram Location Posts Scraper \u00b7 No Login"
  },
  {
   "slug": "instagram-location-posts-api-alternative",
@@ -61,15 +43,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "instagram-location-posts",
   "actor_title": "Instagram Location Posts Scraper \u00b7 No Login"
- },
- {
-  "slug": "twitter-list-members-scraper",
-  "priority": "P2",
-  "runs_30d": 41,
-  "target_query": "twitter list members scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "twitter-list-members",
-  "actor_title": "Twitter/X List Members Scraper \u00b7 No Cookies"
  },
  {
   "slug": "scrape-twitter-list-members-without-login",
@@ -126,15 +99,6 @@
   "actor_title": "LinkedIn Post Reactions"
  },
  {
-  "slug": "scrape-linkedin-post-reactions-without-login",
-  "priority": "P2",
-  "runs_30d": 39,
-  "target_query": "scrape linkedin post reactions without login",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-reactions",
-  "actor_title": "LinkedIn Post Reactions"
- },
- {
   "slug": "linkedin-post-reactions-api-alternative",
   "priority": "P2",
   "runs_30d": 39,
@@ -169,15 +133,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "linkedin-post-reactions",
   "actor_title": "LinkedIn Post Reactions"
- },
- {
-  "slug": "how-to-scrape-instagram-email-phone-without-getting-blocked",
-  "priority": "P2",
-  "runs_30d": 36,
-  "target_query": "how to scrape instagram email phone without getting blocked",
-  "actor_account": "data-slayer",
-  "actor_slug": "instagram-email-phone-scraper",
-  "actor_title": "Instagram Public Contact Finder"
  },
  {
   "slug": "instagram-email-phone-scraper",
