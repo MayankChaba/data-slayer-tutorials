@@ -1,23 +1,5 @@
 [
  {
-  "slug": "facebook-page-reviews-data-extraction-tool",
-  "priority": "P2",
-  "runs_30d": 44,
-  "target_query": "facebook page reviews data extraction tool",
-  "actor_account": "data-slayer",
-  "actor_slug": "facebook-page-reviews",
-  "actor_title": "Facebook Page Reviews Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "instagram-location-posts-api-alternative",
-  "priority": "P2",
-  "runs_30d": 41,
-  "target_query": "instagram location posts api alternative",
-  "actor_account": "data-slayer",
-  "actor_slug": "instagram-location-posts",
-  "actor_title": "Instagram Location Posts Scraper \u00b7 No Login"
- },
- {
   "slug": "export-instagram-location-posts-to-csv",
   "priority": "P2",
   "runs_30d": 41,
@@ -43,15 +25,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "instagram-location-posts",
   "actor_title": "Instagram Location Posts Scraper \u00b7 No Login"
- },
- {
-  "slug": "scrape-twitter-list-members-without-login",
-  "priority": "P2",
-  "runs_30d": 41,
-  "target_query": "scrape twitter list members without login",
-  "actor_account": "data-slayer",
-  "actor_slug": "twitter-list-members",
-  "actor_title": "Twitter/X List Members Scraper \u00b7 No Cookies"
  },
  {
   "slug": "twitter-list-members-api-alternative",
@@ -108,15 +81,6 @@
   "actor_title": "LinkedIn Post Reactions"
  },
  {
-  "slug": "export-linkedin-post-reactions-to-csv",
-  "priority": "P2",
-  "runs_30d": 39,
-  "target_query": "export linkedin post reactions to csv",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-reactions",
-  "actor_title": "LinkedIn Post Reactions"
- },
- {
   "slug": "how-to-get-linkedin-post-reactions-data",
   "priority": "P2",
   "runs_30d": 39,
@@ -139,15 +103,6 @@
   "priority": "P2",
   "runs_30d": 36,
   "target_query": "instagram email phone scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "instagram-email-phone-scraper",
-  "actor_title": "Instagram Public Contact Finder"
- },
- {
-  "slug": "scrape-instagram-email-phone-without-login",
-  "priority": "P2",
-  "runs_30d": 36,
-  "target_query": "scrape instagram email phone without login",
   "actor_account": "data-slayer",
   "actor_slug": "instagram-email-phone-scraper",
   "actor_title": "Instagram Public Contact Finder"
