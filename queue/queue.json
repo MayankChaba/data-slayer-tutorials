@@ -1,14 +1,5 @@
 [
  {
-  "slug": "export-instagram-location-posts-to-csv",
-  "priority": "P2",
-  "runs_30d": 41,
-  "target_query": "export instagram location posts to csv",
-  "actor_account": "data-slayer",
-  "actor_slug": "instagram-location-posts",
-  "actor_title": "Instagram Location Posts Scraper \u00b7 No Login"
- },
- {
   "slug": "how-to-get-instagram-location-posts-data",
   "priority": "P2",
   "runs_30d": 41,
@@ -25,15 +16,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "instagram-location-posts",
   "actor_title": "Instagram Location Posts Scraper \u00b7 No Login"
- },
- {
-  "slug": "twitter-list-members-api-alternative",
-  "priority": "P2",
-  "runs_30d": 41,
-  "target_query": "twitter list members api alternative",
-  "actor_account": "data-slayer",
-  "actor_slug": "twitter-list-members",
-  "actor_title": "Twitter/X List Members Scraper \u00b7 No Cookies"
  },
  {
   "slug": "export-twitter-list-members-to-csv",
@@ -61,15 +43,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "twitter-list-members",
   "actor_title": "Twitter/X List Members Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "linkedin-post-reactions-scraper",
-  "priority": "P2",
-  "runs_30d": 39,
-  "target_query": "linkedin post reactions scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-reactions",
-  "actor_title": "LinkedIn Post Reactions"
  },
  {
   "slug": "linkedin-post-reactions-api-alternative",
@@ -117,15 +90,6 @@
   "actor_title": "Instagram Public Contact Finder"
  },
  {
-  "slug": "export-instagram-email-phone-to-csv",
-  "priority": "P2",
-  "runs_30d": 36,
-  "target_query": "export instagram email phone to csv",
-  "actor_account": "data-slayer",
-  "actor_slug": "instagram-email-phone-scraper",
-  "actor_title": "Instagram Public Contact Finder"
- },
- {
   "slug": "how-to-get-instagram-email-phone-data",
   "priority": "P2",
   "runs_30d": 36,
@@ -142,15 +106,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "instagram-email-phone-scraper",
   "actor_title": "Instagram Public Contact Finder"
- },
- {
-  "slug": "how-to-scrape-linkedin-audience-email-no-cookies-without-getting-blocked",
-  "priority": "P2",
-  "runs_30d": 34,
-  "target_query": "how to scrape linkedin audience email no cookies without getting blocked",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-audience-email-finder-no-cookies",
-  "actor_title": "LinkedIn Profile Engagers Scraper"
  },
  {
   "slug": "linkedin-audience-email-no-cookies-scraper",
