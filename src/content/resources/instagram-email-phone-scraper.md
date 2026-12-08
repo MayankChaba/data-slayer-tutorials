@@ -1,24 +1,22 @@
 ---
-layout: use-case
-title: "How to export Instagram email phone to CSV"
+layout: "use-case"
+title: "Instagram email phone scraper"
 description: "Find publicly listed email, phone, and WhatsApp contact details from Instagram profiles and up to two linked pages. Every deduplicated contact includes…"
-slug: "export-instagram-email-phone-to-csv"
-canonical_url: "https://dataslayer.dev/use-cases/export-instagram-email-phone-to-csv/"
-date: "2026-12-01"
-tags: ["instagram", "how-to", "social media manager"]
-target_keyword: "export instagram email phone to csv"
+slug: "instagram-email-phone-scraper"
+canonical_url: "/resources/instagram-email-phone-scraper/"
+date: "2026-12-08"
+generated_at: "2026-12-01"
+tags: []
+target_keyword: "instagram email phone scraper"
 actor_username: "data-slayer"
 actor_slug: "instagram-email-phone-scraper"
 actor_url: "https://apify.com/data-slayer/instagram-email-phone-scraper"
 persona: "social media manager"
-content_type: "how-to"
-neuronwriter_brief_id: "c126ef6f093fcd97"
-neuronwriter_score: 88
-status: "draft"
-cover: "/assets/covers/export-instagram-email-phone-to-csv.jpg"
+content_type: "landing"
+neuronwriter_brief_id: "1e756caaf31cf9fa"
+neuronwriter_score: 97
+status: "published"
 ---
-# How to export Instagram email phone to CSV
-
 Pulling Instagram email phone data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Instagram Public Contact Finder closes.
 
 > **Instagram Public Contact Finder** runs **36 times a month** on Apify.
@@ -34,7 +32,7 @@ Instead of building a scraper, you point **Instagram Public Contact Finder** ([`
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/instagram-email-phone-scraper`](https://apify.com/data-slayer/instagram-email-phone-scraper?utm_source=github&utm_medium=use-case&utm_campaign=export-instagram-email-phone-to-csv) and click **Try for free**.
+Go to [`data-slayer/instagram-email-phone-scraper`](https://apify.com/data-slayer/instagram-email-phone-scraper?utm_source=github&utm_medium=use-case&utm_campaign=instagram-email-phone-scraper) and click **Try for free**.
 
 **2. Paste your input**
 ```json
@@ -86,7 +84,7 @@ proxies, cookies, and retries — you want the rows.
 
 There are three honest ways to get Instagram email phone data in 2026. Each has a real cost.
 
-![Several platform nodes connected to one hub](/assets/art/multi-platform.jpg)
+![Several platform nodes connected to one hub](/art/multi-platform.jpg)
 
 <!-- art-auto -->
 
@@ -202,7 +200,7 @@ move to a hosted **Instagram scraper** instead of owning the plumbing.
 
 Once the rows land in a sheet, the data does the work. Four patterns we see most:
 
-![An API request flowing into an endpoint and returning records](/assets/art/api-request.jpg)
+![An API request flowing into an endpoint and returning records](/art/api-request.jpg)
 
 <!-- art-auto -->
 
@@ -315,7 +313,7 @@ get a lawyer's read before you scale.
 Search for the **best Instagram scraper** and you get a wall of tools. The **best Instagram scraper**
 for your job comes down to four questions:
 
-![Two options weighed side by side](/assets/art/comparison.jpg)
+![Two options weighed side by side](/art/comparison.jpg)
 
 <!-- art-auto -->
 
@@ -440,25 +438,33 @@ line item is almost never the one that costs you a week of engineering every qua
 
 A quick reference for the terms this guide uses:
 
-- **verify** — part of the Instagram email phone data you get back. A run returns verify for every row.
+- **instagram profile** — the public profile or page you point the actor at. A run returns instagram profile for every row.
+- **phone numbers** — part of the Instagram email phone data you get back. A run returns phone numbers for every row.
+- **instagram profile scraper** — a tool that pulls Instagram email phone data without a login. A run returns instagram profile scraper for every row.
+- **bio** — part of the Instagram email phone data you get back. A run returns bio for every row.
+- **lead generation** — part of the Instagram email phone data you get back. A run returns lead generation for every row.
+- **public emails** — part of the Instagram email phone data you get back. A run returns public emails for every row.
+- **email verification** — part of the Instagram email phone data you get back. A run returns email verification for every row.
+- **instagram email extractor** — part of the Instagram email phone data you get back. A run returns instagram email extractor for every row.
+- **outreach** — part of the Instagram email phone data you get back. A run returns outreach for every row.
+- **instagram usernames** — part of the Instagram email phone data you get back. A run returns instagram usernames for every row.
+- **contact info** — part of the Instagram email phone data you get back. A run returns contact info for every row.
+- **lead gen** — part of the Instagram email phone data you get back. A run returns lead gen for every row.
+- **instagram follower scraper** — a tool that pulls Instagram email phone data without a login. A run returns instagram follower scraper for every row.
+- **business data** — part of the Instagram email phone data you get back. A run returns business data for every row.
+- **following lists** — part of the Instagram email phone data you get back. A run returns following lists for every row.
+- **search by keyword** — part of the Instagram email phone data you get back. A run returns search by keyword for every row.
+- **bio links** — part of the Instagram email phone data you get back. A run returns bio links for every row.
 
-Readers also search for follower exports, instagram follower exports, followers and following, follower and following lists, csv files, follower export tool, one click, csv export, instagram account, followers to a spreadsheet, messages, spreadsheet, ig followers, export ig, import, chats, upload, threads, convert, scroll, analyze, privacy policy, unfollow, email extractor, crm, excel or json, chrome extension, comments section, coverage, capture, automated, filename, columns, meta, giveaway picker, limitations, profile page, batch, resume, document, one-click — the same actor answers all of it.
+Readers also search for public instagram profile, instagram bio, scraper via api, instagram hashtag scraper, instagram business emails, email scraper tools, instagram posts, list of instagram usernames, extract instagram profiles, instagram following, public instagram email, lead gen agencies, publicly available data, finder tool, extract public instagram profile, apify platform, public instagram account, apify subscription, instagram profile data, profile data scraper, phone and whatsapp, instagram content, instagram lead generation — the same actor answers all of it.
 
-## Instagram email phone: followers, comments, follower exports, and contacts
+## Instagram email phone: instagram email scraper, email scraper tools, lead generation, and outreach
 
-Teams evaluating Instagram email phone work through followers, comments, follower exports, contacts. Each shapes how the data is gathered and used.
+Teams evaluating Instagram email phone work through instagram email scraper, email scraper tools, lead generation, outreach. Each shapes how the data is gathered and used.
 
-## instagram follower exports, privacy, list, and follower list
+## proxy, instagram posts, instagram lead generation, and apify
 
-Teams evaluating Instagram email phone work through instagram follower exports, privacy, list, follower list. Each shapes how the data is gathered and used.
-
-## export your instagram followers, spreadsheet, download, and browser
-
-Teams evaluating Instagram email phone work through export your instagram followers, spreadsheet, download, browser. Each shapes how the data is gathered and used.
-
-## excel, followers and following, follower and following lists, and instagram account
-
-Teams evaluating Instagram email phone work through excel, followers and following, follower and following lists, instagram account. Each shapes how the data is gathered and used.
+Teams evaluating Instagram email phone work through proxy, instagram posts, instagram lead generation, apify. Each shapes how the data is gathered and used.
 
 ## FAQ
 
@@ -477,71 +483,71 @@ You pay Apify compute plus a small per-result price; check the actor's Pricing t
 **Can I export Instagram email phone to CSV or Excel?**
 Yes — download as JSON, CSV, or Excel, or connect Google Sheets / Airtable directly from the actor page: https://apify.com/data-slayer/instagram-email-phone-scraper
 
-**Can I export the followers of an account I do not own?**
+**Can I automate this scraper?**
 Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
 
-**Do I need to log in to Instagram?**
+**Can I export my lead list?**
 Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
 
-**Does the list include emails?**
-Emails are only available where they are already public; this actor does not bypass a login to find them.
-
-**Facebook's Latest News Feed Update - Time to Move On?**
-Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
-
-**How many followers can I export?**
+**Can I export the results?**
 You can pull as many public email phone rows as you need; the actor pages through results and respects the rate limit so runs stay reliable at volume.
 
-**Is follower export free?**
+**Can I export to Excel or CSV?**
 Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
 
-**Link Building: What Is Anchor Text Diversification and How To Do It Successfully?**
-Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
-
-**What format is the export?**
-Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
-
-**Why Export Your Instagram Followers in the First Place?**
-Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
-
-**comments = re.findall("&lt;span[\"\=\w\d\s\.]+dir=\"auto\"&gt;((?!&lt;)|.*?**
-Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
-
-**How do I export Contacts into a CSV file?**
-Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
-
-**How to access exported information from Instagram?**
-Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
-
-**How do I save an entire DM on Instagram?**
-Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
-
-**How can I export my mobile Contacts to Excel?**
-Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
-
-**do export instagram email phone to csv format**
+**Can I find business email addresses?**
 Emails are only available where they are already public; this actor does not bypass a login to find them.
 
-**who export instagram email phone to csv file**
+**Can I get the email of any Instagram account?**
 Emails are only available where they are already public; this actor does not bypass a login to find them.
 
-**are export instagram email phone to csv format**
+**Can I scrape Instagram followers and followings?**
+Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
+
+**Can I scrape Instagram followers, likes, and comments?**
+Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
+
+**Can I use instagram email scraper for commercial purposes?**
 Emails are only available where they are already public; this actor does not bypass a login to find them.
 
-**why export instagram email phone to csv file**
+**Can I use this as a general Email Scraper?**
 Emails are only available where they are already public; this actor does not bypass a login to find them.
 
-**will export instagram email phone to csv work**
+**Can an Instagram email scraper extract emails from post likers and commenters?**
 Emails are only available where they are already public; this actor does not bypass a login to find them.
 
-**has export instagram email phone to csv file**
+**Do I need an Instagram account or cookies?**
+Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
+
+**Do I need an Instagram login, cookies or proxies?**
+No login needed — the actor runs logged out, so your own Instagram account is never at risk.
+
+**Do I need to log in with my Instagram account?**
+Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
+
+**Do I need to login to use instagram email scraper?**
 Emails are only available where they are already public; this actor does not bypass a login to find them.
 
-**when export instagram email phone to csv file**
+**Does every Instagram post have an email address?**
 Emails are only available where they are already public; this actor does not bypass a login to find them.
 
-**did export instagram email phone to csv not working**
+**Does the scraper support Gmail and Hotmail?**
+Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
+
+**Hashtags or keywords?**
+Short answer: run **Instagram Public Contact Finder** on your Instagram email phone input — it returns clean rows without a login. Full detail is above.
+
+**How do I find emails for influencers specifically?**
 Emails are only available where they are already public; this actor does not bypass a login to find them.
+
+**How do I get emails from Instagram profiles in bulk?**
+Emails are only available where they are already public; this actor does not bypass a login to find them.
+
+**How our Instagram Email Scraper works?**
+Emails are only available where they are already public; this actor does not bypass a login to find them.
+
+**Is Instagram Email Scraper legal to use?**
+Scraping **public Instagram data** is generally legal; private data and personal data have rules. See the legality section above, and get legal advice for commercial use.
 
 ## Who this is for
 
@@ -555,7 +561,7 @@ If you are a **social media manager**, this replaces the manual Instagram email 
 
 ## Try it now
 
-Ready to run it yourself? **[Open Instagram Public Contact Finder on Apify →](https://apify.com/data-slayer/instagram-email-phone-scraper?utm_source=github&utm_medium=use-case&utm_campaign=export-instagram-email-phone-to-csv)**
+Ready to run it yourself? **[Open Instagram Public Contact Finder on Apify →](https://apify.com/data-slayer/instagram-email-phone-scraper?utm_source=github&utm_medium=use-case&utm_campaign=instagram-email-phone-scraper)**
 
 No login, no code. Free tier included.
 

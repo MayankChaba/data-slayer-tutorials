@@ -1,14 +1,5 @@
 [
  {
-  "slug": "how-to-get-instagram-location-posts-data",
-  "priority": "P2",
-  "runs_30d": 41,
-  "target_query": "how to get instagram location posts data",
-  "actor_account": "data-slayer",
-  "actor_slug": "instagram-location-posts",
-  "actor_title": "Instagram Location Posts Scraper \u00b7 No Login"
- },
- {
   "slug": "instagram-location-posts-data-extraction-tool",
   "priority": "P2",
   "runs_30d": 41,
@@ -16,15 +7,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "instagram-location-posts",
   "actor_title": "Instagram Location Posts Scraper \u00b7 No Login"
- },
- {
-  "slug": "export-twitter-list-members-to-csv",
-  "priority": "P2",
-  "runs_30d": 41,
-  "target_query": "export twitter list members to csv",
-  "actor_account": "data-slayer",
-  "actor_slug": "twitter-list-members",
-  "actor_title": "Twitter/X List Members Scraper \u00b7 No Cookies"
  },
  {
   "slug": "how-to-get-twitter-list-members-data",
@@ -45,15 +27,6 @@
   "actor_title": "Twitter/X List Members Scraper \u00b7 No Cookies"
  },
  {
-  "slug": "linkedin-post-reactions-api-alternative",
-  "priority": "P2",
-  "runs_30d": 39,
-  "target_query": "linkedin post reactions api alternative",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-reactions",
-  "actor_title": "LinkedIn Post Reactions"
- },
- {
   "slug": "how-to-get-linkedin-post-reactions-data",
   "priority": "P2",
   "runs_30d": 39,
@@ -70,15 +43,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "linkedin-post-reactions",
   "actor_title": "LinkedIn Post Reactions"
- },
- {
-  "slug": "instagram-email-phone-scraper",
-  "priority": "P2",
-  "runs_30d": 36,
-  "target_query": "instagram email phone scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "instagram-email-phone-scraper",
-  "actor_title": "Instagram Public Contact Finder"
  },
  {
   "slug": "instagram-email-phone-api-alternative",
@@ -106,15 +70,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "instagram-email-phone-scraper",
   "actor_title": "Instagram Public Contact Finder"
- },
- {
-  "slug": "linkedin-audience-email-no-cookies-scraper",
-  "priority": "P2",
-  "runs_30d": 34,
-  "target_query": "linkedin audience email no cookies scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-audience-email-finder-no-cookies",
-  "actor_title": "LinkedIn Profile Engagers Scraper"
  },
  {
   "slug": "scrape-linkedin-audience-email-no-cookies-without-login",
@@ -160,15 +115,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "linkedin-audience-email-finder-no-cookies",
   "actor_title": "LinkedIn Profile Engagers Scraper"
- },
- {
-  "slug": "how-to-scrape-tiktok-followers-without-getting-blocked",
-  "priority": "P2",
-  "runs_30d": 34,
-  "target_query": "how to scrape tiktok followers without getting blocked",
-  "actor_account": "data-slayer",
-  "actor_slug": "tiktok-followers",
-  "actor_title": "TikTok Followers Scraper \u00b7 No Cookies"
  },
  {
   "slug": "tiktok-followers-scraper",
@@ -225,15 +171,6 @@
   "actor_title": "TikTok Followers Scraper \u00b7 No Cookies"
  },
  {
-  "slug": "how-to-scrape-linkedin-post-reposts-without-getting-blocked",
-  "priority": "P2",
-  "runs_30d": 32,
-  "target_query": "how to scrape linkedin post reposts without getting blocked",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-reposts",
-  "actor_title": "LinkedIn Post Reposts"
- },
- {
   "slug": "linkedin-post-reposts-scraper",
   "priority": "P2",
   "runs_30d": 32,
@@ -288,15 +225,6 @@
   "actor_title": "LinkedIn Post Reposts"
  },
  {
-  "slug": "how-to-scrape-tiktok-popular-posts-without-getting-blocked",
-  "priority": "P2",
-  "runs_30d": 30,
-  "target_query": "how to scrape tiktok popular posts without getting blocked",
-  "actor_account": "data-slayer",
-  "actor_slug": "tiktok-popular-posts",
-  "actor_title": "TikTok Popular Posts Scraper \u00b7 No Cookies"
- },
- {
   "slug": "tiktok-popular-posts-scraper",
   "priority": "P2",
   "runs_30d": 30,
@@ -349,15 +277,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "tiktok-popular-posts",
   "actor_title": "TikTok Popular Posts Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "how-to-scrape-linkedin-profile-reactions-without-getting-blocked",
-  "priority": "P2",
-  "runs_30d": 30,
-  "target_query": "how to scrape linkedin profile reactions without getting blocked",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-profile-reactions",
-  "actor_title": "LinkedIn Profile Reactions"
  },
  {
   "slug": "linkedin-profile-reactions-scraper",
@@ -418,15 +337,6 @@
   "priority": "P2",
   "runs_30d": 29,
   "target_query": "how to scrape linkedin post comments without getting blocked",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-comments",
-  "actor_title": "LinkedIn Post Comments"
- },
- {
-  "slug": "linkedin-post-comments-scraper",
-  "priority": "P2",
-  "runs_30d": 29,
-  "target_query": "linkedin post comments scraper",
   "actor_account": "data-slayer",
   "actor_slug": "linkedin-post-comments",
   "actor_title": "LinkedIn Post Comments"
