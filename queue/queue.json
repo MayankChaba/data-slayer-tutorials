@@ -1,23 +1,5 @@
 [
  {
-  "slug": "instagram-location-posts-data-extraction-tool",
-  "priority": "P2",
-  "runs_30d": 41,
-  "target_query": "instagram location posts data extraction tool",
-  "actor_account": "data-slayer",
-  "actor_slug": "instagram-location-posts",
-  "actor_title": "Instagram Location Posts Scraper \u00b7 No Login"
- },
- {
-  "slug": "how-to-get-twitter-list-members-data",
-  "priority": "P2",
-  "runs_30d": 41,
-  "target_query": "how to get twitter list members data",
-  "actor_account": "data-slayer",
-  "actor_slug": "twitter-list-members",
-  "actor_title": "Twitter/X List Members Scraper \u00b7 No Cookies"
- },
- {
   "slug": "twitter-list-members-data-extraction-tool",
   "priority": "P2",
   "runs_30d": 41,
@@ -27,15 +9,6 @@
   "actor_title": "Twitter/X List Members Scraper \u00b7 No Cookies"
  },
  {
-  "slug": "how-to-get-linkedin-post-reactions-data",
-  "priority": "P2",
-  "runs_30d": 39,
-  "target_query": "how to get linkedin post reactions data",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-reactions",
-  "actor_title": "LinkedIn Post Reactions"
- },
- {
   "slug": "linkedin-post-reactions-data-extraction-tool",
   "priority": "P2",
   "runs_30d": 39,
@@ -43,15 +16,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "linkedin-post-reactions",
   "actor_title": "LinkedIn Post Reactions"
- },
- {
-  "slug": "instagram-email-phone-api-alternative",
-  "priority": "P2",
-  "runs_30d": 36,
-  "target_query": "instagram email phone api alternative",
-  "actor_account": "data-slayer",
-  "actor_slug": "instagram-email-phone-scraper",
-  "actor_title": "Instagram Public Contact Finder"
  },
  {
   "slug": "how-to-get-instagram-email-phone-data",
@@ -70,15 +34,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "instagram-email-phone-scraper",
   "actor_title": "Instagram Public Contact Finder"
- },
- {
-  "slug": "scrape-linkedin-audience-email-no-cookies-without-login",
-  "priority": "P2",
-  "runs_30d": 34,
-  "target_query": "scrape linkedin audience email no cookies without login",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-audience-email-finder-no-cookies",
-  "actor_title": "LinkedIn Profile Engagers Scraper"
  },
  {
   "slug": "linkedin-audience-email-no-cookies-api-alternative",
