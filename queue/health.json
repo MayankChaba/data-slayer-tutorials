@@ -1,9 +1,9 @@
 {
- "date": "2026-12-10",
- "queue_depth": 44,
+ "date": "2026-12-11",
+ "queue_depth": 39,
  "per_day": 5,
- "runway_days": 8.8,
- "last_run": "2026-12-10",
+ "runway_days": 7.8,
+ "last_run": "2026-12-11",
  "published_this_run": 5,
  "dry": false
 }
