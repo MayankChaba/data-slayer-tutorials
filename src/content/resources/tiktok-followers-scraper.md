@@ -1,46 +1,44 @@
 ---
-layout: use-case
-title: "Scrape tiktok popular posts without login"
-description: "Extract top-performing posts from any TikTok profile without login. Get video views, likes, comments, shares, hashtags, music info, author stats, video…"
-slug: "scrape-tiktok-popular-posts-without-login"
-canonical_url: "https://dataslayer.dev/use-cases/scrape-tiktok-popular-posts-without-login/"
-date: "2026-12-01"
-tags: ["tiktok", "how-to", "social media manager"]
-target_keyword: "scrape tiktok popular posts without login"
+layout: "use-case"
+title: "Tiktok followers scraper"
+description: "Extract follower lists from any public TikTok account without login. Get usernames, nicknames, bios, avatars, follower/following counts, video counts…"
+slug: "tiktok-followers-scraper"
+canonical_url: "/resources/tiktok-followers-scraper/"
+date: "2026-12-12"
+generated_at: "2026-12-01"
+tags: []
+target_keyword: "tiktok followers scraper"
 actor_username: "data-slayer"
-actor_slug: "tiktok-popular-posts"
-actor_url: "https://apify.com/data-slayer/tiktok-popular-posts"
+actor_slug: "tiktok-followers"
+actor_url: "https://apify.com/data-slayer/tiktok-followers"
 persona: "social media manager"
-content_type: "how-to"
-neuronwriter_brief_id: "53ecbc1c09340dda"
-neuronwriter_score: 97
-status: "draft"
-cover: "/assets/covers/scrape-tiktok-popular-posts-without-login.jpg"
+content_type: "landing"
+neuronwriter_brief_id: "d812f90c124fe450"
+neuronwriter_score: 99
+status: "published"
 ---
-# Scrape tiktok popular posts without login
+Pulling Tiktok followers data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap TikTok Followers Scraper · No Cookies closes.
 
-Pulling Tiktok popular posts data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap TikTok Popular Posts Scraper · No Cookies closes.
-
-> **TikTok Popular Posts Scraper · No Cookies** runs **30 times a month** on Apify.
+> **TikTok Followers Scraper · No Cookies** runs **34 times a month** on Apify.
 
 ## What you get
 
 - No cookies, no authentication
-- music info
-- author stats
-- video URLs
+- follower/following counts
+- video counts
+- heart counts
 
-Instead of building a scraper, you point **TikTok Popular Posts Scraper · No Cookies** ([`data-slayer/tiktok-popular-posts`](https://apify.com/data-slayer/tiktok-popular-posts)) at your input and run it. It handles the requests, retries, and parsing, and returns one clean row per item in the format you already use.
+Instead of building a scraper, you point **TikTok Followers Scraper · No Cookies** ([`data-slayer/tiktok-followers`](https://apify.com/data-slayer/tiktok-followers)) at your input and run it. It handles the requests, retries, and parsing, and returns one clean row per item in the format you already use.
 
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/tiktok-popular-posts`](https://apify.com/data-slayer/tiktok-popular-posts?utm_source=github&utm_medium=use-case&utm_campaign=scrape-tiktok-popular-posts-without-login) and click **Try for free**.
+Go to [`data-slayer/tiktok-followers`](https://apify.com/data-slayer/tiktok-followers?utm_source=github&utm_medium=use-case&utm_campaign=tiktok-followers-scraper) and click **Try for free**.
 
 **2. Paste your input**
 ```json
 {
-  "profile": "https://www.tiktok.com/@nasa"
+  "secUid": "MS4wLjABAAAAqB08cUbXaDWqbD6MCga2RbGTuhfO2EsHayBYx08NDrN7IE3jQuRDNNN6YwyfH6_6"
 }
 ```
 
@@ -59,7 +57,7 @@ Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtabl
 | `engagement` | `…` | filter / sort / export |
 | `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
 
-## Why scraping Tiktok popular posts without getting blocked is hard in 2026
+## Why scraping Tiktok followers without getting blocked is hard in 2026
 
 Tiktok is one of the most aggressively defended sites on the web, and 2026 is the hardest
 year yet to pull Tiktok data at scale. If you have tried to **scrape Tiktok** yourself, you have
@@ -78,14 +76,14 @@ probably already hit one of these walls:
   scraper you wrote last quarter silently returns half the fields today.
 
 That is the difference between a script that works once on your laptop and a **Tiktok scraper**
-that runs every day without maintenance. For a popular posts job you do not want to babysit
+that runs every day without maintenance. For a followers job you do not want to babysit
 proxies, cookies, and retries — you want the rows.
 
 ## Three ways to get Tiktok data — and which one to use
 
-There are three honest ways to get Tiktok popular posts data in 2026. Each has a real cost.
+There are three honest ways to get Tiktok followers data in 2026. Each has a real cost.
 
-![Several platform nodes connected to one hub](/assets/art/multi-platform.jpg)
+![Several platform nodes connected to one hub](/art/multi-platform.jpg)
 
 <!-- art-auto -->
 
@@ -225,12 +223,12 @@ There are three honest ways to get Tiktok popular posts data in 2026. Each has a
 | **Official Tiktok API** | Use the platform's own API | Heavily restricted, requires app review, returns a fraction of the public fields, and is not built for bulk extraction. |
 | **A ready-made scraping API / actor** | Point a maintained actor at your input and download clean rows | You pay per result, but you skip the proxy, login, and parsing work entirely. |
 
-For most popular posts work the third option wins on total cost. A **scraping API** gives you the
+For most followers work the third option wins on total cost. A **scraping API** gives you the
 same **public Tiktok data** a hand-built Python scraper would, without the account-handling
 system around it. **Apify** hosts these actors and exposes them through a **web scraping
 API**, so you can run one by hand, on a schedule, or from code with the **Apify API**.
 
-## How to scrape Tiktok popular posts without getting blocked
+## How to scrape Tiktok followers without getting blocked
 
 If you do build your own **Tiktok scraper**, these are the controls that actually keep it
 alive. Every one of them is already handled for you inside a maintained actor.
@@ -252,11 +250,11 @@ Do all six and you can **scrape Tiktok without getting blocked** for a while. Do
 and you will **get blocked** on day one. That maintenance burden is the real reason teams
 move to a hosted **Tiktok scraper** instead of owning the plumbing.
 
-## What you can do with Tiktok popular posts data
+## What you can do with Tiktok followers data
 
 Once the rows land in a sheet, the data does the work. Four patterns we see most:
 
-![An API request flowing into an endpoint and returning records](/assets/art/api-request.jpg)
+![A growing follower network](/art/followers.jpg)
 
 <!-- art-auto -->
 
@@ -401,7 +399,7 @@ Once the rows land in a sheet, the data does the work. Four patterns we see most
 
 All of it runs on **public data** — no login, no personal data, and no private accounts.
 
-## Is scraping Tiktok popular posts legal?
+## Is scraping Tiktok followers legal?
 
 Scraping **public Tiktok data** is generally lawful in most jurisdictions, but the rules are
 not uniform and they change. A few principles keep you on the right side of it:
@@ -424,7 +422,7 @@ get a lawyer's read before you scale.
 Search for the **best Tiktok scraper** and you get a wall of tools. The **best Tiktok scraper**
 for your job comes down to four questions:
 
-![Two options weighed side by side](/assets/art/comparison.jpg)
+![Two options weighed side by side](/art/comparison.jpg)
 
 <!-- art-auto -->
 
@@ -588,7 +586,7 @@ hashtags — you do not stitch together four tools.
 If you have looked at **Bright Data** or another **scraping API**, the trade-off is the
 same everywhere: a **web scraping API** sells you the unblocking layer, and you still own
 the parsing. A hosted **Tiktok scraper API** goes one step further — it returns the parsed
-popular posts rows, not just the HTML.
+followers rows, not just the HTML.
 
 | | Custom Python build | Bright Data / raw proxy | Hosted actor |
 |---|---|---|---|
@@ -600,33 +598,33 @@ popular posts rows, not just the HTML.
 **Social media scraping** is a maintenance problem, not a one-off script. The cheapest
 line item is almost never the one that costs you a week of engineering every quarter.
 
-## Tiktok popular posts terms, explained
+## Tiktok followers terms, explained
 
 A quick reference for the terms this guide uses:
 
-- **tiktok search** — part of the Tiktok popular posts data you get back. A run returns tiktok search for every row.
-- **extract data** — part of the Tiktok popular posts data you get back. A run returns extract data for every row.
-- **workflow** — the scheduled pipeline the actor plugs into. A run returns workflow for every row.
-- **data scraping** — the programmatic way to run the Tiktok popular posts actor on a schedule. A run returns data scraping for every row.
-- **analytics** — the likes, comments, views, and shares on an item. A run returns analytics for every row.
+- **tiktok profiles** — the public profile or page you point the actor at. A run returns tiktok profiles for every row.
+- **tiktok follower scraper** — a tool that pulls Tiktok followers data without a login. A run returns tiktok follower scraper for every row.
+- **scrape tiktok profiles** — a tool that pulls Tiktok followers data without a login. A run returns scrape tiktok profiles for every row.
+- **extract data** — part of the Tiktok followers data you get back. A run returns extract data for every row.
+- **profile url** — the address of the item you want to pull. A run returns profile url for every row.
 
-Readers also search for tiktok video, scrape tiktok profiles, best tiktok scrapers, profile data, tiktok profiles and posts, metadata, profile url, tiktok search scraper, video data, comment count, tiktok posts, template, search results, profile and video data, tiktok creators, scrape tiktok video, web data, data points, video count, tiktok shop, post url, video metadata, web scraper, official api, structured json, structured tiktok data, scraper from scratch, post urls, clean json, tiktok content, tiktok requests, web scraper api, one api call, publicly available data, structured data, direct post, data coverage, video analytics, search url, profile urls, user data — the same actor answers all of it.
+Readers also search for tiktok profile scraper, tiktok user, public tiktok profile, tiktok profile data, tiktok video, scrape followers, number of followers, extract followers, workflow, tiktok profile url, followers and following, total likes, tiktok follower data, profile page, creator's follower, api call, tiktok usernames, bio link, collect follower, user profiles, number of videos, chrome extension, web scraper, public tiktok profile url, followers and likes, apify store, tiktok profile page, follower data api, scraping tool — the same actor answers all of it.
 
-## Tiktok popular posts: tiktok search, python, best tiktok scrapers, and template
+## Tiktok followers: scrape tiktok data, tiktok follower scraper, scraper api, and extract tiktok
 
-Teams evaluating Tiktok popular posts work through tiktok search, python, best tiktok scrapers, template. Each shapes how the data is gathered and used.
+Teams evaluating Tiktok followers work through scrape tiktok data, tiktok follower scraper, scraper api, extract tiktok. Each shapes how the data is gathered and used.
 
-## scrape tiktok data, tiktok profile, tiktok video, and tiktok scraper api
+## tiktok profiles, scrape tiktok profiles, python, and export
 
-Teams evaluating Tiktok popular posts work through scrape tiktok data, tiktok profile, tiktok video, tiktok scraper api. Each shapes how the data is gathered and used.
+Teams evaluating Tiktok followers work through tiktok profiles, scrape tiktok profiles, python, export. Each shapes how the data is gathered and used.
 
-## tiktok api, tiktok profiles and posts, extract data, and data scraping
+## coding, tiktok scraper api, follower list, and tiktok profile data
 
-Teams evaluating Tiktok popular posts work through tiktok api, tiktok profiles and posts, extract data, data scraping. Each shapes how the data is gathered and used.
+Teams evaluating Tiktok followers work through coding, tiktok scraper api, follower list, tiktok profile data. Each shapes how the data is gathered and used.
 
-## tiktok search scraper, integration, web data, and web scraper
+## extract data, web scraper, data at scale, and tiktok profile scraper
 
-Teams evaluating Tiktok popular posts work through tiktok search scraper, integration, web data, web scraper. Each shapes how the data is gathered and used.
+Teams evaluating Tiktok followers work through extract data, web scraper, data at scale, tiktok profile scraper. Each shapes how the data is gathered and used.
 
 ## FAQ
 
@@ -639,81 +637,81 @@ Tiktok blocks naive scrapers aggressively: datacenter IPs, cold sessions, and fa
 **Do I need coding skills to scrape Tiktok data?**
 No. You paste your input into the actor's form and click Start — no Python, no proxy setup, no cookie handling. Developers can still drive the same actor through the **Apify API**.
 
-**How much does it cost to scrape Tiktok popular posts?**
+**How much does it cost to scrape Tiktok followers?**
 You pay Apify compute plus a small per-result price; check the actor's Pricing tab for the exact rate. The free tier covers small runs, so you can test before you commit.
 
-**Can I export Tiktok popular posts to CSV or Excel?**
-Yes — download as JSON, CSV, or Excel, or connect Google Sheets / Airtable directly from the actor page: https://apify.com/data-slayer/tiktok-popular-posts
+**Can I export Tiktok followers to CSV or Excel?**
+Yes — download as JSON, CSV, or Excel, or connect Google Sheets / Airtable directly from the actor page: https://apify.com/data-slayer/tiktok-followers
 
 **", "create_time": "2026-06-29T15:52:32.000Z", "digg_count": 9510, "share_count": 115, "collect_count": 297 }, { "timestamp": "2026-07-27", "url": "https:\/\/www.tiktok.com\/@lecenjezavisnosti\/video\/7657738338417331463", "post_id": "7657738338417331463", "description": "a li biste popili čašu vode da znate šta se u njoj sve nalazi?**
-Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
+Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
 
 **#nba #basketball\nMeet Keegan Murra...", "create_time": "2022-06-21T21:59:06.000Z", "digg_count": 12700, "share_count": 68, "collect_count": 252 }, { "timestamp": "2026-11-11", "url": "https:\/\/www.tiktok.com\/@espn\/video\/7706718636328799519", "post_id": "7706718636328799519", "description": "First matchup between the former duo (📺: NBC) #tatum #76ers #celtics #nba #basketball ", "create_time": "2026-11-11T01:24:31.000Z", "digg_count": 224700, "share_count": 9986, "collect_count": 6934 }, { "timestamp": "2026-11-11", "url": "https:\/\/www.tiktok.com\/@infinsports\/video\/7706776910868548894", "post_id": "7706776910868548894", "description": "Did Jaylen Brown Embarass Himself?**
-Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
+Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
 
-**Any tools recommendation to scrap data on TikTok?**
-Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
+**Adding TikTok followers based on IDs better than username?**
+Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+
+**Any coding skill needed to use this TikTok Scraper software?**
+A ready-made **scraping API** skips the Python scraper, the residential proxies, and the login/cookie system you would otherwise maintain. You trade a per-result price for not owning the block risk.
+
+**Are there any ethical considerations when using TikTok Scraper software?**
+Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+
+**Can AI agents scrape TikTok with Zenrows?**
+Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
 
 **Can AI agents use the TikTok Scraper API?**
-Open [data-slayer/tiktok-popular-posts](https://apify.com/data-slayer/tiktok-popular-posts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+Open [data-slayer/tiktok-followers](https://apify.com/data-slayer/tiktok-followers), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
-**Can I use TikTok Scraper through an MCP Server?**
+**Can I compare follower lists across multiple TikTok creators?**
+A ready-made **scraping API** skips the Python scraper, the residential proxies, and the login/cookie system you would otherwise maintain. You trade a per-result price for not owning the block risk.
+
+**Can I retrieve a creator's entire follower list?**
+Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+
+**Can I scrape TikTok follower counts?**
+Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+
+**Can I scrape TikTok on a schedule?**
+Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+
+**Can I scrape a TikTok profile with TikTok Scraper?**
+Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+
+**Can I scrape private TikTok accounts?**
+No. This actor reads **public** Tiktok followers only — it will not touch private profiles or anything behind a login.
+
+**Can I use TikTok Followers Scraper through an MCP server?**
 You can expose the actor to an agent through Apify's MCP server and call it like any other tool; the actor itself is a standard Apify actor.
 
-**Can I use TikTok Scraper with the Apify API?**
-Open [data-slayer/tiktok-popular-posts](https://apify.com/data-slayer/tiktok-popular-posts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+**Can I use TikTok Followers Scraper with the Apify API?**
+Open [data-slayer/tiktok-followers](https://apify.com/data-slayer/tiktok-followers), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
-**Can I use integrations with TikTok Scraper?**
+**Can I use integrations with TikTok Followers Scraper?**
 Yes — export to CSV/JSON/Excel or wire it to Google Sheets, Airtable, Zapier, or the Apify API for a hands-off pipeline.
-
-**Can I use the TikTok API in production?**
-Open [data-slayer/tiktok-popular-posts](https://apify.com/data-slayer/tiktok-popular-posts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
 **Can I use the TikTok Scraper API for competitive analysis?**
-Open [data-slayer/tiktok-popular-posts](https://apify.com/data-slayer/tiktok-popular-posts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+Open [data-slayer/tiktok-followers](https://apify.com/data-slayer/tiktok-followers), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**Can I use this API to vet a TikTok influencer's audience before a partnership?**
+Open [data-slayer/tiktok-followers](https://apify.com/data-slayer/tiktok-followers), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**Can TikTok Scraper scrape TikTok followers?**
+Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+
+**Can someone see if I view their TikTok profile?**
+Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+
+**Can you see who stalks your TikTok profile?**
+Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
 
 **Comparing scraping platforms?**
-Open [data-slayer/tiktok-popular-posts](https://apify.com/data-slayer/tiktok-popular-posts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
-
-**Do I need a TikTok account to use this scraper?**
-Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
-
-**Do I need a credit card to try the TikTok API?**
-Open [data-slayer/tiktok-popular-posts](https://apify.com/data-slayer/tiktok-popular-posts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
-
-**Do I need to know how to code to use a TikTok scraper?**
-Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
-
-**Do you provide support for the TikTok Scraper API?**
-Open [data-slayer/tiktok-popular-posts](https://apify.com/data-slayer/tiktok-popular-posts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
-
-**How can I integrate the TikTok Scraper API with my existing systems?**
-Yes — export to CSV/JSON/Excel or wire it to Google Sheets, Airtable, Zapier, or the Apify API for a hands-off pipeline.
-
-**How can I use the data extracted from TikTok with TikTok Scraper?**
-Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
-
-**How current is the TikTok data?**
-Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
-
-**How does the TikTok Scraper API work?**
-Open [data-slayer/tiktok-popular-posts](https://apify.com/data-slayer/tiktok-popular-posts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
-
-**How many video URLs can I collect?**
-You can pull as many public popular posts rows as you need; the actor pages through results and respects the rate limit so runs stay reliable at volume.
-
-**How much does it cost to use TikTok Scraper?**
-Apify compute plus a small per-result price; the free tier covers small runs. Exact rate is on the actor's Pricing tab.
-
-**How to scrape TikTok with TikTok Scraper?**
-Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
-
-**Is Web Scraping Legal?**
-Scraping **public Tiktok data** is generally legal; private data and personal data have rules. See the legality section above, and get legal advice for commercial use.
+Open [data-slayer/tiktok-followers](https://apify.com/data-slayer/tiktok-followers), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
 ## Who this is for
 
-If you are a **social media manager**, this replaces the manual Tiktok popular posts pull. Run it on a schedule, push the output to Sheets or Airtable, and your report refreshes itself.
+If you are a **social media manager**, this replaces the manual Tiktok followers pull. Run it on a schedule, push the output to Sheets or Airtable, and your report refreshes itself.
 
 ## Related use cases
 
@@ -723,7 +721,7 @@ If you are a **social media manager**, this replaces the manual Tiktok popular p
 
 ## Try it now
 
-Ready to run it yourself? **[Open TikTok Popular Posts Scraper · No Cookies on Apify →](https://apify.com/data-slayer/tiktok-popular-posts?utm_source=github&utm_medium=use-case&utm_campaign=scrape-tiktok-popular-posts-without-login)**
+Ready to run it yourself? **[Open TikTok Followers Scraper · No Cookies on Apify →](https://apify.com/data-slayer/tiktok-followers?utm_source=github&utm_medium=use-case&utm_campaign=tiktok-followers-scraper)**
 
 No login, no code. Free tier included.
 

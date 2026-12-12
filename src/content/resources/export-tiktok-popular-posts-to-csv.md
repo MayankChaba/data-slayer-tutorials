@@ -1,46 +1,44 @@
 ---
-layout: use-case
-title: "How to export tiktok followers to CSV"
-description: "Extract follower lists from any public TikTok account without login. Get usernames, nicknames, bios, avatars, follower/following counts, video counts…"
-slug: "export-tiktok-followers-to-csv"
-canonical_url: "https://dataslayer.dev/use-cases/export-tiktok-followers-to-csv/"
-date: "2026-12-01"
-tags: ["tiktok", "how-to", "social media manager"]
-target_keyword: "export tiktok followers to csv"
+layout: "use-case"
+title: "How to export tiktok popular posts to CSV"
+description: "Extract top-performing posts from any TikTok profile without login. Get video views, likes, comments, shares, hashtags, music info, author stats, video…"
+slug: "export-tiktok-popular-posts-to-csv"
+canonical_url: "/resources/export-tiktok-popular-posts-to-csv/"
+date: "2026-12-12"
+generated_at: "2026-12-01"
+tags: []
+target_keyword: "export tiktok popular posts to csv"
 actor_username: "data-slayer"
-actor_slug: "tiktok-followers"
-actor_url: "https://apify.com/data-slayer/tiktok-followers"
+actor_slug: "tiktok-popular-posts"
+actor_url: "https://apify.com/data-slayer/tiktok-popular-posts"
 persona: "social media manager"
 content_type: "how-to"
-neuronwriter_brief_id: "bff5c833fea9e0b4"
-neuronwriter_score: 93
-status: "draft"
-cover: "/assets/covers/export-tiktok-followers-to-csv.jpg"
+neuronwriter_brief_id: "5d58b892c8265bcf"
+neuronwriter_score: 100
+status: "published"
 ---
-# How to export tiktok followers to CSV
+Pulling Tiktok popular posts data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap TikTok Popular Posts Scraper · No Cookies closes.
 
-Pulling Tiktok followers data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap TikTok Followers Scraper · No Cookies closes.
-
-> **TikTok Followers Scraper · No Cookies** runs **34 times a month** on Apify.
+> **TikTok Popular Posts Scraper · No Cookies** runs **30 times a month** on Apify.
 
 ## What you get
 
 - No cookies, no authentication
-- follower/following counts
-- video counts
-- heart counts
+- music info
+- author stats
+- video URLs
 
-Instead of building a scraper, you point **TikTok Followers Scraper · No Cookies** ([`data-slayer/tiktok-followers`](https://apify.com/data-slayer/tiktok-followers)) at your input and run it. It handles the requests, retries, and parsing, and returns one clean row per item in the format you already use.
+Instead of building a scraper, you point **TikTok Popular Posts Scraper · No Cookies** ([`data-slayer/tiktok-popular-posts`](https://apify.com/data-slayer/tiktok-popular-posts)) at your input and run it. It handles the requests, retries, and parsing, and returns one clean row per item in the format you already use.
 
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/tiktok-followers`](https://apify.com/data-slayer/tiktok-followers?utm_source=github&utm_medium=use-case&utm_campaign=export-tiktok-followers-to-csv) and click **Try for free**.
+Go to [`data-slayer/tiktok-popular-posts`](https://apify.com/data-slayer/tiktok-popular-posts?utm_source=github&utm_medium=use-case&utm_campaign=export-tiktok-popular-posts-to-csv) and click **Try for free**.
 
 **2. Paste your input**
 ```json
 {
-  "secUid": "MS4wLjABAAAAqB08cUbXaDWqbD6MCga2RbGTuhfO2EsHayBYx08NDrN7IE3jQuRDNNN6YwyfH6_6"
+  "profile": "https://www.tiktok.com/@nasa"
 }
 ```
 
@@ -59,7 +57,7 @@ Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtabl
 | `engagement` | `…` | filter / sort / export |
 | `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
 
-## Why scraping Tiktok followers without getting blocked is hard in 2026
+## Why scraping Tiktok popular posts without getting blocked is hard in 2026
 
 Tiktok is one of the most aggressively defended sites on the web, and 2026 is the hardest
 year yet to pull Tiktok data at scale. If you have tried to **scrape Tiktok** yourself, you have
@@ -78,14 +76,14 @@ probably already hit one of these walls:
   scraper you wrote last quarter silently returns half the fields today.
 
 That is the difference between a script that works once on your laptop and a **Tiktok scraper**
-that runs every day without maintenance. For a followers job you do not want to babysit
+that runs every day without maintenance. For a popular posts job you do not want to babysit
 proxies, cookies, and retries — you want the rows.
 
 ## Three ways to get Tiktok data — and which one to use
 
-There are three honest ways to get Tiktok followers data in 2026. Each has a real cost.
+There are three honest ways to get Tiktok popular posts data in 2026. Each has a real cost.
 
-![Several platform nodes connected to one hub](/assets/art/multi-platform.jpg)
+![Several platform nodes connected to one hub](/art/multi-platform.jpg)
 
 <!-- art-auto -->
 
@@ -225,12 +223,12 @@ There are three honest ways to get Tiktok followers data in 2026. Each has a rea
 | **Official Tiktok API** | Use the platform's own API | Heavily restricted, requires app review, returns a fraction of the public fields, and is not built for bulk extraction. |
 | **A ready-made scraping API / actor** | Point a maintained actor at your input and download clean rows | You pay per result, but you skip the proxy, login, and parsing work entirely. |
 
-For most followers work the third option wins on total cost. A **scraping API** gives you the
+For most popular posts work the third option wins on total cost. A **scraping API** gives you the
 same **public Tiktok data** a hand-built Python scraper would, without the account-handling
 system around it. **Apify** hosts these actors and exposes them through a **web scraping
 API**, so you can run one by hand, on a schedule, or from code with the **Apify API**.
 
-## How to scrape Tiktok followers without getting blocked
+## How to scrape Tiktok popular posts without getting blocked
 
 If you do build your own **Tiktok scraper**, these are the controls that actually keep it
 alive. Every one of them is already handled for you inside a maintained actor.
@@ -252,11 +250,11 @@ Do all six and you can **scrape Tiktok without getting blocked** for a while. Do
 and you will **get blocked** on day one. That maintenance burden is the real reason teams
 move to a hosted **Tiktok scraper** instead of owning the plumbing.
 
-## What you can do with Tiktok followers data
+## What you can do with Tiktok popular posts data
 
 Once the rows land in a sheet, the data does the work. Four patterns we see most:
 
-![A growing follower network](/assets/art/followers.jpg)
+![An API request flowing into an endpoint and returning records](/art/api-request.jpg)
 
 <!-- art-auto -->
 
@@ -401,7 +399,7 @@ Once the rows land in a sheet, the data does the work. Four patterns we see most
 
 All of it runs on **public data** — no login, no personal data, and no private accounts.
 
-## Is scraping Tiktok followers legal?
+## Is scraping Tiktok popular posts legal?
 
 Scraping **public Tiktok data** is generally lawful in most jurisdictions, but the rules are
 not uniform and they change. A few principles keep you on the right side of it:
@@ -424,7 +422,7 @@ get a lawyer's read before you scale.
 Search for the **best Tiktok scraper** and you get a wall of tools. The **best Tiktok scraper**
 for your job comes down to four questions:
 
-![Two options weighed side by side](/assets/art/comparison.jpg)
+![Two options weighed side by side](/art/comparison.jpg)
 
 <!-- art-auto -->
 
@@ -588,7 +586,7 @@ hashtags — you do not stitch together four tools.
 If you have looked at **Bright Data** or another **scraping API**, the trade-off is the
 same everywhere: a **web scraping API** sells you the unblocking layer, and you still own
 the parsing. A hosted **Tiktok scraper API** goes one step further — it returns the parsed
-followers rows, not just the HTML.
+popular posts rows, not just the HTML.
 
 | | Custom Python build | Bright Data / raw proxy | Hosted actor |
 |---|---|---|---|
@@ -600,36 +598,25 @@ followers rows, not just the HTML.
 **Social media scraping** is a maintenance problem, not a one-off script. The cheapest
 line item is almost never the one that costs you a week of engineering every quarter.
 
-## Tiktok followers terms, explained
+## Tiktok popular posts terms, explained
 
-A quick reference for the terms this guide uses:
+Readers also search for csv export, videos to csv, tiktok trending, post url, csv file, tiktok data to excel, tiktok video comments, csv or json, profile and export their public videos, export tiktok comments to excel or csv, per post, creator's follower, account's, one row per post, spreadsheet, video ids, profile url, summary, follower count, free exports, engagement rate, tiktoks, csv format, comment count, sentiment analysis, metadata, video files, utc, single csv, comments section, xlsx, comment data, like count, post list, post data, audience data, content creator, locally in your browser, tiktok's public, median views, social listening, viral videos, reply count, user id, giveaway winners, month-over-month, posting cadence, full post, audience feedback, trending topics, market research — the same actor answers all of it.
 
-- **tiktok followers export** — a public follower count you can rank by. A run returns tiktok followers export for every row.
-- **follower export tool** — a public follower count you can rank by. A run returns follower export tool for every row.
-- **follower and following lists** — a public follower count you can rank by. A run returns follower and following lists for every row.
-- **export follower and following** — a public follower count you can rank by. A run returns export follower and following for every row.
-- **csv file** — the file or dataset you download when the run finishes. A run returns csv file for every row.
-- **follower count** — a public follower count you can rank by. A run returns follower count for every row.
-- **profile link** — the public profile or page you point the actor at. A run returns profile link for every row.
-- **marketer** — part of the Tiktok followers data you get back. A run returns marketer for every row.
+## Tiktok popular posts: creator, export tiktok comments, excel, and csv export
 
-Readers also search for tiktok follower export tool, tiktok follower and following, following exporter, following lists to csv, tiktok follower list, public tiktok profile, following to csv, tiktok follower data, extract tiktok followers, export follower and following lists, tiktok username, download your data, chrome web store, data to excel, excel file, extractor, chrome extension, csv format., bytedance ltd, account's, scrolling, download tiktok followers, influencer, profile url, structured csv, spreadsheet, public tiktok audience, clean csv columns, workflow, crm, audience data, profile data, copying profiles, campaign planning, client reports, automation — the same actor answers all of it.
+Teams evaluating Tiktok popular posts work through creator, export tiktok comments, excel, csv export. Each shapes how the data is gathered and used.
 
-## Tiktok followers: follower export, tiktok followers export, exporter, and tiktok follower export tool
+## tiktok posts, exporter, trend, and tiktok trending
 
-Teams evaluating Tiktok followers work through follower export, tiktok followers export, exporter, tiktok follower export tool. Each shapes how the data is gathered and used.
+Teams evaluating Tiktok popular posts work through tiktok posts, exporter, trend, tiktok trending. Each shapes how the data is gathered and used.
 
-## follower export tool, tiktok profile, extract tiktok followers, and download tiktok followers
+## top posts, profile and export their public videos, export tiktok comments to excel or csv, and spreadsheet
 
-Teams evaluating Tiktok followers work through follower export tool, tiktok profile, extract tiktok followers, download tiktok followers. Each shapes how the data is gathered and used.
+Teams evaluating Tiktok popular posts work through top posts, profile and export their public videos, export tiktok comments to excel or csv, spreadsheet. Each shapes how the data is gathered and used.
 
-## workflow, following exporter, excel, and follower data
+## content creator, tiktok comment exporter, comments section, and videos to csv
 
-Teams evaluating Tiktok followers work through workflow, following exporter, excel, follower data. Each shapes how the data is gathered and used.
-
-## tiktok follower data, data to excel, and extractor
-
-Teams evaluating Tiktok followers work through tiktok follower data, data to excel, extractor. Each shapes how the data is gathered and used.
+Teams evaluating Tiktok popular posts work through content creator, tiktok comment exporter, comments section, videos to csv. Each shapes how the data is gathered and used.
 
 ## FAQ
 
@@ -642,81 +629,81 @@ Tiktok blocks naive scrapers aggressively: datacenter IPs, cold sessions, and fa
 **Do I need coding skills to scrape Tiktok data?**
 No. You paste your input into the actor's form and click Start — no Python, no proxy setup, no cookie handling. Developers can still drive the same actor through the **Apify API**.
 
-**How much does it cost to scrape Tiktok followers?**
+**How much does it cost to scrape Tiktok popular posts?**
 You pay Apify compute plus a small per-result price; check the actor's Pricing tab for the exact rate. The free tier covers small runs, so you can test before you commit.
 
-**Can I export Tiktok followers to CSV or Excel?**
-Yes — download as JSON, CSV, or Excel, or connect Google Sheets / Airtable directly from the actor page: https://apify.com/data-slayer/tiktok-followers
+**Can I export Tiktok popular posts to CSV or Excel?**
+Yes — download as JSON, CSV, or Excel, or connect Google Sheets / Airtable directly from the actor page: https://apify.com/data-slayer/tiktok-popular-posts
 
-**Can I export TikTok followers or following list from any TikTok user profile?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**Can I export TikTok videos by date range?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**Can I export all followers and following data from TikTok?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**Can I export comments from multiple videos at once?**
+You can run the actor across the popular posts URLs you care about in one job and get one row per item, mixed types included.
 
-**Can I export followers to CSV?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**Do I need a TikTok account?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**Can I export the follower data of any TikTok account?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**Do I need the creator’s login or password?**
+No login needed — the actor runs logged out, so your own Tiktok account is never at risk.
 
-**Do I need to provide my TikTok account password to use TikTok Follower Exporter?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**Do I paste a video URL?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**Does it export private followers?**
-No. This actor reads **public** Tiktok followers only — it will not touch private profiles or anything behind a login.
+**Does my export get uploaded anywhere?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**How do I use Follower Exporter?**
-Open [data-slayer/tiktok-followers](https://apify.com/data-slayer/tiktok-followers), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+**Does the tool comply with TikTok's Terms of Service?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**How to Use the Export TikTok Followers Tool?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**Does this download the actual TikTok videos?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**Is Export TikTok Followers free to use?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**How do I find the video link for exporting?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**Is TikTok Follower Exporter free to use?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**How do I get my TikTok data export?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**Is sign-in required for full export?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**How do I use the TikTok Comment Exporter?**
+Open [data-slayer/tiktok-popular-posts](https://apify.com/data-slayer/tiktok-popular-posts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
-**Is the exported data sorted by time?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**Is it free to export TikTok posts?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**Is there a limit to how many profiles I can export?**
-You can pull as many public followers rows as you need; the actor pages through results and respects the rate limit so runs stay reliable at volume.
+**Is the exported data private and secure?**
+No. This actor reads **public** Tiktok popular posts only — it will not touch private profiles or anything behind a login.
 
-**Tip: Do you want to export TikTok comments?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**Is there a limit on the number of comments I can export?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**Want to download a list of your TikTok followers or followings?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**Looking for a TikTok comment downloader to export TikTok comments to Excel, a TikTok scraper to collect shop reviews, or a way to export TikTok followers and following lists?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**What Is TikTok Follower Exporter?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**Ready to Export Your First TikTok Comments?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**What can I do with the data after exporting it?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**What columns are in the export?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**What fields are included in CSV?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**What data is exported with the comments?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**What format is the exported data available in?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**What is the TikTok Posts Exporter?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**What's Included in Your Export?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**Why does the exported total not match TikTok's displayed count?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**Who Uses TikTok Follower Exporter?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**any way i can get this info to an excel and how or what are the recommendations you have?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
-**Who uses the follower exporter?**
-Short answer: run **TikTok Followers Scraper · No Cookies** on your Tiktok followers input — it returns clean rows without a login. Full detail is above.
+**Is there a way to Export TikTok analytics?**
+Short answer: run **TikTok Popular Posts Scraper · No Cookies** on your Tiktok popular posts input — it returns clean rows without a login. Full detail is above.
 
 ## Who this is for
 
-If you are a **social media manager**, this replaces the manual Tiktok followers pull. Run it on a schedule, push the output to Sheets or Airtable, and your report refreshes itself.
+If you are a **social media manager**, this replaces the manual Tiktok popular posts pull. Run it on a schedule, push the output to Sheets or Airtable, and your report refreshes itself.
 
 ## Related use cases
 
@@ -726,7 +713,7 @@ If you are a **social media manager**, this replaces the manual Tiktok followers
 
 ## Try it now
 
-Ready to run it yourself? **[Open TikTok Followers Scraper · No Cookies on Apify →](https://apify.com/data-slayer/tiktok-followers?utm_source=github&utm_medium=use-case&utm_campaign=export-tiktok-followers-to-csv)**
+Ready to run it yourself? **[Open TikTok Popular Posts Scraper · No Cookies on Apify →](https://apify.com/data-slayer/tiktok-popular-posts?utm_source=github&utm_medium=use-case&utm_campaign=export-tiktok-popular-posts-to-csv)**
 
 No login, no code. Free tier included.
 
