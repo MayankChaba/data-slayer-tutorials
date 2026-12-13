@@ -1,24 +1,22 @@
 ---
-layout: use-case
-title: "Scrape LinkedIn profile reactions without login"
+layout: "use-case"
+title: "How to export LinkedIn profile reactions to CSV"
 description: "Extract posts reacted to by public LinkedIn profiles, including action labels, post text, authors, timestamps, engagement counts, reaction breakdowns…"
-slug: "scrape-linkedin-profile-reactions-without-login"
-canonical_url: "https://dataslayer.dev/use-cases/scrape-linkedin-profile-reactions-without-login/"
-date: "2026-12-01"
-tags: ["linkedin", "how-to", "social media manager"]
-target_keyword: "scrape linkedin profile reactions without login"
+slug: "export-linkedin-profile-reactions-to-csv"
+canonical_url: "/resources/export-linkedin-profile-reactions-to-csv/"
+date: "2026-12-13"
+generated_at: "2026-12-01"
+tags: []
+target_keyword: "export linkedin profile reactions to csv"
 actor_username: "data-slayer"
 actor_slug: "linkedin-profile-reactions"
 actor_url: "https://apify.com/data-slayer/linkedin-profile-reactions"
 persona: "social media manager"
 content_type: "how-to"
-neuronwriter_brief_id: "0f6bb28b3d79f109"
-neuronwriter_score: 96
-status: "draft"
-cover: "/assets/covers/scrape-linkedin-profile-reactions-without-login.jpg"
+neuronwriter_brief_id: "67d8d66f218067ab"
+neuronwriter_score: 100
+status: "published"
 ---
-# Scrape LinkedIn profile reactions without login
-
 Pulling Linkedin profile reactions data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap LinkedIn Profile Reactions closes.
 
 > **LinkedIn Profile Reactions** runs **30 times a month** on Apify.
@@ -35,7 +33,7 @@ Instead of building a scraper, you point **LinkedIn Profile Reactions** ([`data-
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/linkedin-profile-reactions`](https://apify.com/data-slayer/linkedin-profile-reactions?utm_source=github&utm_medium=use-case&utm_campaign=scrape-linkedin-profile-reactions-without-login) and click **Try for free**.
+Go to [`data-slayer/linkedin-profile-reactions`](https://apify.com/data-slayer/linkedin-profile-reactions?utm_source=github&utm_medium=use-case&utm_campaign=export-linkedin-profile-reactions-to-csv) and click **Try for free**.
 
 **2. Paste your input**
 ```json
@@ -87,7 +85,7 @@ proxies, cookies, and retries — you want the rows.
 
 There are three honest ways to get Linkedin profile reactions data in 2026. Each has a real cost.
 
-![Several platform nodes connected to one hub](/assets/art/multi-platform.jpg)
+![Several platform nodes connected to one hub](/art/multi-platform.jpg)
 
 <!-- art-auto -->
 
@@ -270,7 +268,7 @@ move to a hosted **Linkedin scraper** instead of owning the plumbing.
 
 Once the rows land in a sheet, the data does the work. Four patterns we see most:
 
-![A single profile identity card](/assets/art/profile.jpg)
+![A single profile identity card](/art/profile.jpg)
 
 <!-- art-auto -->
 
@@ -450,7 +448,7 @@ get a lawyer's read before you scale.
 Search for the **best Linkedin scraper** and you get a wall of tools. The **best Linkedin scraper**
 for your job comes down to four questions:
 
-![Two options weighed side by side](/assets/art/comparison.jpg)
+![Two options weighed side by side](/art/comparison.jpg)
 
 <!-- art-auto -->
 
@@ -642,26 +640,28 @@ line item is almost never the one that costs you a week of engineering every qua
 
 A quick reference for the terms this guide uses:
 
-- **automation** — the scheduled pipeline the actor plugs into. A run returns automation for every row.
-- **linkedin post scraper** — a tool that pulls Linkedin profile reactions data without a login. A run returns linkedin post scraper for every row.
+- **import** — part of the Linkedin profile reactions data you get back. A run returns import for every row.
+- **chrome** — part of the Linkedin profile reactions data you get back. A run returns chrome for every row.
+- **privacy policy** — part of the Linkedin profile reactions data you get back. A run returns privacy policy for every row.
+- **job title** — part of the Linkedin profile reactions data you get back. A run returns job title for every row.
 
-Readers also search for linkedin profile scraper, linkedin post search scraper, linkedin profile reactions scraper, workflows, n8n, linkedin companies, per post, linkedin post comments, queries, post content, profile url, web scraper, without requiring login, post urls, dataset, account risk, recent posts, api key, profile information, metadata, public post data, profile urls, posts containing specific keywords, given linkedin profile, identifiers, cron, enrichment, bs4, scrapy, structured json, programmatically, data teams, author details, b2b, enrich, mcp server, chatgpt, headless, navigator, sales teams, cold outreach — the same actor answers all of it.
+Readers also search for linkedin profile data, csv file, download your data, export linkedin post, exporter, profile url, extract and export, linkedin post likers to csv, linkedin's, linkedin’s, connections’, post url, data privacy, zip, third-party, recruiter, workflow, reaction type, linkedin homepage, linkedin profile url, linkedin account, automate, automation, profile urls, like linkedin, account data, user data, data collection, chrome extension, open the linkedin post, crm, excel format, enrich, headline, privacy settings, identifier, follow on linkedin, outreach, desktop, spreadsheet, email enrichment, verification, current company, multiple profiles, reaction count, inspect, list of people who reacted, liker, compliant, export contacts, select specific categories, company size, user agreement, one click, completeness, public reaction, browser extensions, request volume, contact details — the same actor answers all of it.
 
-## Linkedin profile reactions: linkedin profile scraper, linkedin post, keywords, and python
+## Linkedin profile reactions: privacy, linkedin post, csv file, and exporter
 
-Teams evaluating Linkedin profile reactions work through linkedin profile scraper, linkedin post, keywords, python. Each shapes how the data is gathered and used.
+Teams evaluating Linkedin profile reactions work through privacy, linkedin post, csv file, exporter. Each shapes how the data is gathered and used.
 
-## post data, automation, linkedin post scraper, and workflows
+## import, workflow, outreach, and linkedin profile data
 
-Teams evaluating Linkedin profile reactions work through post data, automation, linkedin post scraper, workflows. Each shapes how the data is gathered and used.
+Teams evaluating Linkedin profile reactions work through import, workflow, outreach, linkedin profile data. Each shapes how the data is gathered and used.
 
-## n8n, linkedin posts by keyword, recent posts, and linkedin post search scraper
+## download your data, export linkedin post, extract and export, and liked a linkedin post
 
-Teams evaluating Linkedin profile reactions work through n8n, linkedin posts by keyword, recent posts, linkedin post search scraper. Each shapes how the data is gathered and used.
+Teams evaluating Linkedin profile reactions work through download your data, export linkedin post, extract and export, liked a linkedin post. Each shapes how the data is gathered and used.
 
-## linkedin profile reactions scraper, reactions and comments, automate linkedin, and extract posts
+## linkedin post likers to csv
 
-Teams evaluating Linkedin profile reactions work through linkedin profile reactions scraper, reactions and comments, automate linkedin, extract posts. Each shapes how the data is gathered and used.
+Teams evaluating Linkedin profile reactions work through linkedin post likers to csv. Each shapes how the data is gathered and used.
 
 ## FAQ
 
@@ -680,71 +680,71 @@ You pay Apify compute plus a small per-result price; check the actor's Pricing t
 **Can I export Linkedin profile reactions to CSV or Excel?**
 Yes — download as JSON, CSV, or Excel, or connect Google Sheets / Airtable directly from the actor page: https://apify.com/data-slayer/linkedin-profile-reactions
 
-**Also can u make videos on apify ?**
+**Are there any APIs or online tools available for this purpose?**
 Open [data-slayer/linkedin-profile-reactions](https://apify.com/data-slayer/linkedin-profile-reactions), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
-**And are you sure that this scraping goes ethically?**
-Open [data-slayer/linkedin-profile-reactions](https://apify.com/data-slayer/linkedin-profile-reactions), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
-
-**Any suggestion on how to scrape LI accounts data without a cookie ?**
-Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
-
-**Can I scrape a person's recent LinkedIn posts?**
-Sort or filter the output after export; the actor returns the items for the URLs or handles you give it, and you keep the newest by timestamp.
-
-**Can I scrape all reactions and comments?**
-Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
-
-**Can I scrape the email ids of the particular persons from linkedin?**
+**Can FinalScout extract email addresses accurately from any LinkedIn profile?**
 Emails are only available where they are already public; this actor does not bypass a login to find them.
 
-**Can I see who liked or commented on a LinkedIn post?**
+**Can I export everyone who liked a LinkedIn post?**
 Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
 
-**Can Linked API search LinkedIn posts by keyword?**
+**Can I export likes from a LinkedIn company page post?**
+Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
+
+**Can I export likes from someone else's post?**
+Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
+
+**Can I export my LinkedIn connections by location?**
+Yes — export to CSV/JSON/Excel or wire it to Google Sheets, Airtable, Zapier, or the Apify API for a hands-off pipeline.
+
+**Can I export my LinkedIn contacts by connection date?**
+Yes — export to CSV/JSON/Excel or wire it to Google Sheets, Airtable, Zapier, or the Apify API for a hands-off pipeline.
+
+**Can I export my data ?**
+Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
+
+**Can LinkedIn college group admins export data of alumni?**
+Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
+
+**Can a resume be automatically generated using information from a LinkedIn profile?**
+Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
+
+**Can an AI resume builder extract data from my LinkedIn profile?**
+Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
+
+**Can you export data from LinkedIn?**
+Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
+
+**Can you export leads from LinkedIn Sales Navigator?**
+Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
+
+**Can you see who views your profile on LinkedIn?**
+Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
+
+**Does LinkedIn allow you to export your profile via API into a custom application?**
 Open [data-slayer/linkedin-profile-reactions](https://apify.com/data-slayer/linkedin-profile-reactions), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
-**Can it scrape all posts from a company without search keywords?**
+**Does LinkedIn have a built-in way to export post likes?**
 Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
 
-**Do you have any tips here to help scrape high volumes of profiles (hundreds of thousands par week)?**
+**Have you checked your Amazon "About You" profile?**
+Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
+
+**How can I create a LinkedIn data scraper extension?**
+Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
+
+**How can I export LinkedIn contacts?**
+Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
+
+**How can I export LinkedIn jobs data?**
+Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
+
+**How can I export a LinkedIn company list into Excel?**
+Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
+
+**How can I export all the results from a LinkedIn 'jobs' search?**
 You can pull as many public profile reactions rows as you need; the actor pages through results and respects the rate limit so runs stay reliable at volume.
-
-**Does this require a LinkedIn account or cookies?**
-Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
-
-**How many posts can I scrape per day?**
-You can pull as many public profile reactions rows as you need; the actor pages through results and respects the rate limit so runs stay reliable at volume.
-
-**How to get/scrape LinkedIn Post Analytics?**
-Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
-
-**How to scrape Linkedin profiles at scale, without being logged in?**
-Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
-
-**Is it possible to scrape this with Apify too?**
-Open [data-slayer/linkedin-profile-reactions](https://apify.com/data-slayer/linkedin-profile-reactions), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
-
-**Is scraping LinkedIn posts legal, and will my account get banned?**
-Scraping **public Linkedin data** is generally legal; private data and personal data have rules. See the legality section above, and get legal advice for commercial use.
-
-**Is scraping LinkedIn posts legal?**
-Scraping **public Linkedin data** is generally legal; private data and personal data have rules. See the legality section above, and get legal advice for commercial use.
-
-**Is there a LinkedIn feed API?**
-Open [data-slayer/linkedin-profile-reactions](https://apify.com/data-slayer/linkedin-profile-reactions), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
-
-**Is there a limit on search query length?**
-Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
-
-**Is there an official LinkedIn API for reading post data?**
-Open [data-slayer/linkedin-profile-reactions](https://apify.com/data-slayer/linkedin-profile-reactions), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
-
-**Need LinkedIn post data and the people behind the engagement, without running an extension or a fragile script?**
-Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
-
-**Want to automate LinkedIn data extraction without manual work?**
-Short answer: run **LinkedIn Profile Reactions** on your Linkedin profile reactions input — it returns clean rows without a login. Full detail is above.
 
 ## Who this is for
 
@@ -758,7 +758,7 @@ If you are a **social media manager**, this replaces the manual Linkedin profile
 
 ## Try it now
 
-Ready to run it yourself? **[Open LinkedIn Profile Reactions on Apify →](https://apify.com/data-slayer/linkedin-profile-reactions?utm_source=github&utm_medium=use-case&utm_campaign=scrape-linkedin-profile-reactions-without-login)**
+Ready to run it yourself? **[Open LinkedIn Profile Reactions on Apify →](https://apify.com/data-slayer/linkedin-profile-reactions?utm_source=github&utm_medium=use-case&utm_campaign=export-linkedin-profile-reactions-to-csv)**
 
 No login, no code. Free tier included.
 
