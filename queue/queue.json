@@ -1,14 +1,5 @@
 [
  {
-  "slug": "how-to-get-tiktok-followers-data",
-  "priority": "P2",
-  "runs_30d": 34,
-  "target_query": "how to get tiktok followers data",
-  "actor_account": "data-slayer",
-  "actor_slug": "tiktok-followers",
-  "actor_title": "TikTok Followers Scraper \u00b7 No Cookies"
- },
- {
   "slug": "tiktok-followers-data-extraction-tool",
   "priority": "P2",
   "runs_30d": 34,
@@ -16,15 +7,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "tiktok-followers",
   "actor_title": "TikTok Followers Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "linkedin-post-reposts-api-alternative",
-  "priority": "P2",
-  "runs_30d": 32,
-  "target_query": "linkedin post reposts api alternative",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-reposts",
-  "actor_title": "LinkedIn Post Reposts"
  },
  {
   "slug": "how-to-get-linkedin-post-reposts-data",
@@ -43,15 +25,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "linkedin-post-reposts",
   "actor_title": "LinkedIn Post Reposts"
- },
- {
-  "slug": "tiktok-popular-posts-scraper",
-  "priority": "P2",
-  "runs_30d": 30,
-  "target_query": "tiktok popular posts scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "tiktok-popular-posts",
-  "actor_title": "TikTok Popular Posts Scraper \u00b7 No Cookies"
  },
  {
   "slug": "tiktok-popular-posts-api-alternative",
@@ -90,15 +63,6 @@
   "actor_title": "LinkedIn Profile Reactions"
  },
  {
-  "slug": "how-to-get-linkedin-profile-reactions-data",
-  "priority": "P2",
-  "runs_30d": 30,
-  "target_query": "how to get linkedin profile reactions data",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-profile-reactions",
-  "actor_title": "LinkedIn Profile Reactions"
- },
- {
   "slug": "linkedin-profile-reactions-data-extraction-tool",
   "priority": "P2",
   "runs_30d": 30,
@@ -106,15 +70,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "linkedin-profile-reactions",
   "actor_title": "LinkedIn Profile Reactions"
- },
- {
-  "slug": "how-to-scrape-linkedin-post-comments-without-getting-blocked",
-  "priority": "P2",
-  "runs_30d": 29,
-  "target_query": "how to scrape linkedin post comments without getting blocked",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-comments",
-  "actor_title": "LinkedIn Post Comments"
  },
  {
   "slug": "scrape-linkedin-post-comments-without-login",

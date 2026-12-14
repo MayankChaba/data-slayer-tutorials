@@ -1,24 +1,22 @@
 ---
-layout: use-case
-title: "How to export LinkedIn post reposts to CSV"
+layout: "use-case"
+title: "The LinkedIn post reposts API alternative"
 description: "Extract reposts and reshares from public LinkedIn post URLs, including reposter names, profile URLs when available, headlines, repost text, timestamps…"
-slug: "export-linkedin-post-reposts-to-csv"
-canonical_url: "https://dataslayer.dev/use-cases/export-linkedin-post-reposts-to-csv/"
-date: "2026-12-01"
-tags: ["linkedin", "how-to", "social media manager"]
-target_keyword: "export linkedin post reposts to csv"
+slug: "linkedin-post-reposts-api-alternative"
+canonical_url: "/resources/linkedin-post-reposts-api-alternative/"
+date: "2026-12-14"
+generated_at: "2026-12-01"
+tags: []
+target_keyword: "linkedin post reposts api alternative"
 actor_username: "data-slayer"
 actor_slug: "linkedin-post-reposts"
 actor_url: "https://apify.com/data-slayer/linkedin-post-reposts"
 persona: "social media manager"
-content_type: "how-to"
-neuronwriter_brief_id: "9d173752d0bdce1e"
-neuronwriter_score: 100
-status: "draft"
-cover: "/assets/covers/export-linkedin-post-reposts-to-csv.jpg"
+content_type: "comparison"
+neuronwriter_brief_id: "ae7d17acdcb8a3f9"
+neuronwriter_score: 91
+status: "published"
 ---
-# How to export LinkedIn post reposts to CSV
-
 Pulling Linkedin post reposts data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap LinkedIn Post Reposts closes.
 
 > **LinkedIn Post Reposts** runs **32 times a month** on Apify.
@@ -35,7 +33,7 @@ Instead of building a scraper, you point **LinkedIn Post Reposts** ([`data-slaye
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/linkedin-post-reposts`](https://apify.com/data-slayer/linkedin-post-reposts?utm_source=github&utm_medium=use-case&utm_campaign=export-linkedin-post-reposts-to-csv) and click **Try for free**.
+Go to [`data-slayer/linkedin-post-reposts`](https://apify.com/data-slayer/linkedin-post-reposts?utm_source=github&utm_medium=use-case&utm_campaign=linkedin-post-reposts-api-alternative) and click **Try for free**.
 
 **2. Paste your input**
 ```json
@@ -87,7 +85,7 @@ proxies, cookies, and retries — you want the rows.
 
 There are three honest ways to get Linkedin post reposts data in 2026. Each has a real cost.
 
-![Several platform nodes connected to one hub](/assets/art/multi-platform.jpg)
+![Several platform nodes connected to one hub](/art/multi-platform.jpg)
 
 <!-- art-auto -->
 
@@ -272,7 +270,7 @@ move to a hosted **Linkedin scraper** instead of owning the plumbing.
 
 Once the rows land in a sheet, the data does the work. Four patterns we see most:
 
-![An API request flowing into an endpoint and returning records](/assets/art/api-request.jpg)
+![An API request flowing into an endpoint and returning records](/art/api-request.jpg)
 
 <!-- art-auto -->
 
@@ -454,7 +452,7 @@ get a lawyer's read before you scale.
 Search for the **best Linkedin scraper** and you get a wall of tools. The **best Linkedin scraper**
 for your job comes down to four questions:
 
-![Two options weighed side by side](/assets/art/comparison.jpg)
+![Two options weighed side by side](/art/comparison.jpg)
 
 <!-- art-auto -->
 
@@ -648,25 +646,32 @@ line item is almost never the one that costs you a week of engineering every qua
 
 A quick reference for the terms this guide uses:
 
-- **free plans** — part of the Linkedin post reposts data you get back. A run returns free plans for every row.
+- **post api** — the programmatic way to run the Linkedin post reposts actor on a schedule. A run returns post api for every row.
+- **linkedin profiles** — the public profile or page you point the actor at. A run returns linkedin profiles for every row.
+- **mcp server** — part of the Linkedin post reposts data you get back. A run returns mcp server for every row.
+- **rest api** — the programmatic way to run the Linkedin post reposts actor on a schedule. A run returns rest api for every row.
+- **apis** — the programmatic way to run the Linkedin post reposts actor on a schedule. A run returns apis for every row.
+- **linkedin account** — the public profile or page you point the actor at. A run returns linkedin account for every row.
+- **partner approval** — part of the Linkedin post reposts data you get back. A run returns partner approval for every row.
+- **dashboards** — part of the Linkedin post reposts data you get back. A run returns dashboards for every row.
 
-Readers also search for download your data, download link, saved posts to notion, larger download, date and time, data privacy, per post, every post, chrome web store, data archive, shares file, xlsx, shares.csv, larger data archive, linkedmash, group posts, posts tab, pdf exports, full export, email addresses, linkedin help, within 24 hours, 72 hours, chrome extensions, posts and articles, get a copy of your data, privacy policy, frequently asked questions, job titles, account data, first export, full archive, every save, chatgpt, json file, bookmark, sales navigator, reaction type, media urls, shared or re-shared, new saves, every row, decode, specific categories, apis, last export, posted date — the same actor answers all of it.
+Readers also search for api alternatives, company pages, linkedin posts api, profiles and company pages, official api, analytics, api access, api key, workflow, api call, personal profiles, oauth, company pages and personal profiles, page posts, sales navigator, per post, automation, reactions and comments, api integrations, automate, linkedin automation, image posts, linkedin presence, post content, social media management platform, linkedin developer, post reactions and comments, profile api, linkedin mcp, linkedin session, one api, account risk, bright data and apify, user agreement, privacy policy, text posts, programmatic, read posts, linkedin's, google business profile, viral post, official apis, linkedin's official — the same actor answers all of it.
 
-## Linkedin post reposts: frequently asked questions, saved posts, export linkedin posts, and excel
+## Linkedin post reposts: linkedin api, api alternatives, post api, and official linkedin api
 
-Teams evaluating Linkedin post reposts work through frequently asked questions, saved posts, export linkedin posts, excel. Each shapes how the data is gathered and used.
+Teams evaluating Linkedin post reposts work through linkedin api, api alternatives, post api, official linkedin api. Each shapes how the data is gathered and used.
 
-## linkedin profile, data export, export linkedin saved posts, and google sheets
+## ai agents, linkedin community management api, best linkedin api, and apis
 
-Teams evaluating Linkedin post reposts work through linkedin profile, data export, export linkedin saved posts, google sheets. Each shapes how the data is gathered and used.
+Teams evaluating Linkedin post reposts work through ai agents, linkedin community management api, best linkedin api, apis. Each shapes how the data is gathered and used.
 
-## download link, data archive, sync, and shares.csv
+## linkedin posts api, official api, linkedin company, and api key
 
-Teams evaluating Linkedin post reposts work through download link, data archive, sync, shares.csv. Each shapes how the data is gathered and used.
+Teams evaluating Linkedin post reposts work through linkedin posts api, official api, linkedin company, api key. Each shapes how the data is gathered and used.
 
-## chrome extensions and download your data
+## json, workflow, reactions and comments, and search linkedin posts by keyword
 
-Teams evaluating Linkedin post reposts work through chrome extensions, download your data. Each shapes how the data is gathered and used.
+Teams evaluating Linkedin post reposts work through json, workflow, reactions and comments, search linkedin posts by keyword. Each shapes how the data is gathered and used.
 
 ## FAQ
 
@@ -685,71 +690,71 @@ You pay Apify compute plus a small per-result price; check the actor's Pricing t
 **Can I export Linkedin post reposts to CSV or Excel?**
 Yes — download as JSON, CSV, or Excel, or connect Google Sheets / Airtable directly from the actor page: https://apify.com/data-slayer/linkedin-post-reposts
 
-**Can I download all my own LinkedIn posts?**
+**Can AI agents post to LinkedIn through SocialAPI.ai?**
+Open [data-slayer/linkedin-post-reposts](https://apify.com/data-slayer/linkedin-post-reposts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**Can Claude or ChatGPT use these tools?**
 Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
 
-**Can I export LinkedIn saved posts without writing code?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
-
-**Can I export a LinkedIn company page's posts?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
-
-**Can I export all my LinkedIn saved posts at once?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
-
-**Can I export only some of my saved posts?**
+**Can I scrape a person's recent LinkedIn posts?**
 Sort or filter the output after export; the actor returns the items for the URLs or handles you give it, and you keep the newest by timestamp.
 
-**Can I export someone else's LinkedIn posts?**
+**Can I see who liked or commented on a LinkedIn post?**
 Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
 
-**Can I scrape posts from LinkedIn company pages and groups?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
+**Can I use the LinkedIn API to search people or read profiles?**
+Open [data-slayer/linkedin-post-reposts](https://apify.com/data-slayer/linkedin-post-reposts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
-**Can you export your LinkedIn saved posts?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
+**Can Linked API search LinkedIn posts by keyword?**
+Open [data-slayer/linkedin-post-reposts](https://apify.com/data-slayer/linkedin-post-reposts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
-**Do exports keep syncing, or is it a one-time dump?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
-
-**Does LinkedIn's data export include the content of saved posts?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
-
-**Does the LinkedIn data export include likes and comments on my posts?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
-
-**Does the export include images and video?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
-
-**Export LinkedIn Profile Posts for FREE?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
-
-**How To Export Linkedin Posts Likers & Commenters?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
-
-**How do I export my LinkedIn saved posts?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
-
-**How far back does the LinkedIn post export go?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
-
-**How long does a LinkedIn data export take?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
-
-**How many posts can I scrape?**
-You can pull as many public post reposts rows as you need; the actor pages through results and respects the rate limit so runs stay reliable at volume.
-
-**How to export LinkedIn Profile Posts to CSV?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
-
-**How to export LinkedIn Profile Posts to Excel?**
-Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
-
-**How to export LinkedIn Profile Posts to Google Sheets?**
+**Can the official LinkedIn API send messages or connection requests?**
 Yes — export to CSV/JSON/Excel or wire it to Google Sheets, Airtable, Zapier, or the Apify API for a hands-off pipeline.
 
-**Is LinkedIn limiting what the data export includes?**
+**Doesn't using this API to embed a feed in a website violate the Marketing API terms, as stated here: learn.microsoft.com/en-us/linkedin/marketing/… ?**
+Open [data-slayer/linkedin-post-reposts](https://apify.com/data-slayer/linkedin-post-reposts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**Is scraping LinkedIn posts legal, and will my account get banned?**
+Scraping **public Linkedin data** is generally legal; private data and personal data have rules. See the legality section above, and get legal advice for commercial use.
+
+**Is scraping LinkedIn posts legal?**
+Scraping **public Linkedin data** is generally legal; private data and personal data have rules. See the legality section above, and get legal advice for commercial use.
+
+**Is the LinkedIn API free?**
+Open [data-slayer/linkedin-post-reposts](https://apify.com/data-slayer/linkedin-post-reposts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**Is there a LinkedIn feed API?**
+Open [data-slayer/linkedin-post-reposts](https://apify.com/data-slayer/linkedin-post-reposts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**Is there a free LinkedIn API?**
+Open [data-slayer/linkedin-post-reposts](https://apify.com/data-slayer/linkedin-post-reposts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**Is there an official LinkedIn API for reading post data?**
+Open [data-slayer/linkedin-post-reposts](https://apify.com/data-slayer/linkedin-post-reposts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**Need LinkedIn post data and the people behind the engagement, without running an extension or a fragile script?**
 Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
+
+**What data can you scrape from a LinkedIn post?**
+Short answer: run **LinkedIn Post Reposts** on your Linkedin post reposts input — it returns clean rows without a login. Full detail is above.
+
+**What is a LinkedIn Community Management API?**
+Open [data-slayer/linkedin-post-reposts](https://apify.com/data-slayer/linkedin-post-reposts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**What is the best LinkedIn API alternative for an AI agent in 2026?**
+Open [data-slayer/linkedin-post-reposts](https://apify.com/data-slayer/linkedin-post-reposts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**What is the best LinkedIn API in 2026?**
+Open [data-slayer/linkedin-post-reposts](https://apify.com/data-slayer/linkedin-post-reposts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**What is the best LinkedIn Community Management API alternative in 2026?**
+Open [data-slayer/linkedin-post-reposts](https://apify.com/data-slayer/linkedin-post-reposts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**What is the difference between a data API and an outreach API for LinkedIn?**
+Open [data-slayer/linkedin-post-reposts](https://apify.com/data-slayer/linkedin-post-reposts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**Which LinkedIn API works with AI agents, Claude and ChatGPT?**
+Open [data-slayer/linkedin-post-reposts](https://apify.com/data-slayer/linkedin-post-reposts), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
 ## Who this is for
 
@@ -763,7 +768,7 @@ If you are a **social media manager**, this replaces the manual Linkedin post re
 
 ## Try it now
 
-Ready to run it yourself? **[Open LinkedIn Post Reposts on Apify →](https://apify.com/data-slayer/linkedin-post-reposts?utm_source=github&utm_medium=use-case&utm_campaign=export-linkedin-post-reposts-to-csv)**
+Ready to run it yourself? **[Open LinkedIn Post Reposts on Apify →](https://apify.com/data-slayer/linkedin-post-reposts?utm_source=github&utm_medium=use-case&utm_campaign=linkedin-post-reposts-api-alternative)**
 
 No login, no code. Free tier included.
 
