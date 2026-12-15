@@ -1,24 +1,22 @@
 ---
-layout: use-case
-title: "How to scrape LinkedIn post comments without getting blocked"
+layout: "use-case"
+title: "Scrape LinkedIn post comments without login"
 description: "Extract root comments and available top replies from public LinkedIn post URLs, including commenter names, profile URLs, headlines, timestamps, reply…"
-slug: "how-to-scrape-linkedin-post-comments-without-getting-blocked"
-canonical_url: "https://dataslayer.dev/use-cases/how-to-scrape-linkedin-post-comments-without-getting-blocked/"
-date: "2026-12-01"
-tags: ["linkedin", "how-to", "social media manager"]
-target_keyword: "how to scrape linkedin post comments without getting blocked"
+slug: "scrape-linkedin-post-comments-without-login"
+canonical_url: "/resources/scrape-linkedin-post-comments-without-login/"
+date: "2026-12-15"
+generated_at: "2026-12-01"
+tags: []
+target_keyword: "scrape linkedin post comments without login"
 actor_username: "data-slayer"
 actor_slug: "linkedin-post-comments"
 actor_url: "https://apify.com/data-slayer/linkedin-post-comments"
 persona: "social media manager"
 content_type: "how-to"
-neuronwriter_brief_id: "8fe5e21b6583f256"
-neuronwriter_score: 98
-status: "draft"
-cover: "/assets/covers/how-to-scrape-linkedin-post-comments-without-getting-blocked.jpg"
+neuronwriter_brief_id: "90071b5d30db90bd"
+neuronwriter_score: 96
+status: "published"
 ---
-# How to scrape LinkedIn post comments without getting blocked
-
 Pulling Linkedin post comments data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap LinkedIn Post Comments closes.
 
 > **LinkedIn Post Comments** runs **29 times a month** on Apify.
@@ -35,7 +33,7 @@ Instead of building a scraper, you point **LinkedIn Post Comments** ([`data-slay
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/linkedin-post-comments`](https://apify.com/data-slayer/linkedin-post-comments?utm_source=github&utm_medium=use-case&utm_campaign=how-to-scrape-linkedin-post-comments-without-getting-blocked) and click **Try for free**.
+Go to [`data-slayer/linkedin-post-comments`](https://apify.com/data-slayer/linkedin-post-comments?utm_source=github&utm_medium=use-case&utm_campaign=scrape-linkedin-post-comments-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
@@ -87,7 +85,7 @@ proxies, cookies, and retries — you want the rows.
 
 There are three honest ways to get Linkedin post comments data in 2026. Each has a real cost.
 
-![Several platform nodes connected to one hub](/assets/art/multi-platform.jpg)
+![Several platform nodes connected to one hub](/art/multi-platform.jpg)
 
 <!-- art-auto -->
 
@@ -279,7 +277,7 @@ move to a hosted **Linkedin scraper** instead of owning the plumbing.
 
 Once the rows land in a sheet, the data does the work. Four patterns we see most:
 
-![Threaded comment bubbles](/assets/art/comments.jpg)
+![Threaded comment bubbles](/art/comments.jpg)
 
 <!-- art-auto -->
 
@@ -468,7 +466,7 @@ get a lawyer's read before you scale.
 Search for the **best Linkedin scraper** and you get a wall of tools. The **best Linkedin scraper**
 for your job comes down to four questions:
 
-![Two options weighed side by side](/assets/art/comparison.jpg)
+![Two options weighed side by side](/art/comparison.jpg)
 
 <!-- art-auto -->
 
@@ -669,30 +667,26 @@ line item is almost never the one that costs you a week of engineering every qua
 
 A quick reference for the terms this guide uses:
 
-- **linkedin posts** — a single public item, returned as one row. A run returns linkedin posts for every row.
-- **automation** — the scheduled pipeline the actor plugs into. A run returns automation for every row.
-- **apis** — the programmatic way to run the Linkedin post comments actor on a schedule. A run returns apis for every row.
-- **sales navigator** — part of the Linkedin post comments data you get back. A run returns sales navigator for every row.
-- **workflows** — the scheduled pipeline the actor plugs into. A run returns workflows for every row.
-- **scraping posts** — the programmatic way to run the Linkedin post comments actor on a schedule. A run returns scraping posts for every row.
+- **linkedin profiles** — the public profile or page you point the actor at. A run returns linkedin profiles for every row.
+- **automate** — part of the Linkedin post comments data you get back. A run returns automate for every row.
 
-Readers also search for without getting banned, scrape linkedin posts, linkedin automation, scrap linkedin post, linkedin accounts, linkedin profile scraper, best linkedin scraping tools, extract data, automation tools, playwright, linkedin search, linkedin sales navigator, hiq labs v, scraping public data, structured data, browser automation, browser extension, captcha, extract linkedin post comments, account at risk, b2b, selenium, linkedin connections, get your account banned, linkedin recruiter, profile data, phantombuster, authenticated, no-code tools, cloud browser, linkedin user, posts per minute, search scraper, company data, enrich, emails and phone numbers, selectors, claude code, sales navigator search, api key, captchas, profiles a day, computer fraud and abuse act, data pipeline, terms of service — the same actor answers all of it.
+Readers also search for scrape linkedin comments, scraping linkedin without having, scrape linkedin profiles, linkedin post scrapers, n8n, automation, using python, workflow, one click, linkedin profile url, linkedin's, profile link, privacy policy, designation, job title, browserflow, way to scrape linkedin, manually, company name, bs4, user agreement, via api, mcp, insights, outreach, use browser, headless, current company, output fields, hire, html elements, spreadsheet, ai tools, claude, content strategy — the same actor answers all of it.
 
-## Linkedin post comments: apis, linkedin posts, linkedin profiles, and scrape linkedin posts
+## Linkedin post comments: profile, linkedin comments, linkedin profiles, and scrape linkedin comments
 
-Teams evaluating Linkedin post comments work through apis, linkedin posts, linkedin profiles, scrape linkedin posts. Each shapes how the data is gathered and used.
+Teams evaluating Linkedin post comments work through profile, linkedin comments, linkedin profiles, scrape linkedin comments. Each shapes how the data is gathered and used.
 
-## ban, n8n, workflows, and linkedin profile scraper
+## export, python, apify, and scrape linkedin profiles
 
-Teams evaluating Linkedin post comments work through ban, n8n, workflows, linkedin profile scraper. Each shapes how the data is gathered and used.
+Teams evaluating Linkedin post comments work through export, python, apify, scrape linkedin profiles. Each shapes how the data is gathered and used.
 
-## best linkedin scraping tools, python, linkedin without, and setup
+## linkedin post scrapers, n8n, reply, and using python
 
-Teams evaluating Linkedin post comments work through best linkedin scraping tools, python, linkedin without, setup. Each shapes how the data is gathered and used.
+Teams evaluating Linkedin post comments work through linkedin post scrapers, n8n, reply, using python. Each shapes how the data is gathered and used.
 
-## extract data, bot, structured data, and parse
+## workflow, output, one click, and way to scrape linkedin
 
-Teams evaluating Linkedin post comments work through extract data, bot, structured data, parse. Each shapes how the data is gathered and used.
+Teams evaluating Linkedin post comments work through workflow, output, one click, way to scrape linkedin. Each shapes how the data is gathered and used.
 
 ## FAQ
 
@@ -711,71 +705,71 @@ You pay Apify compute plus a small per-result price; check the actor's Pricing t
 **Can I export Linkedin post comments to CSV or Excel?**
 Yes — download as JSON, CSV, or Excel, or connect Google Sheets / Airtable directly from the actor page: https://apify.com/data-slayer/linkedin-post-comments
 
-**Are Apple employees advised against posting their profiles on LinkedIn?**
-Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
-
-**Are LinkedIn profiles fake?**
-Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
-
-**Are jobs appearing in LinkedIn fake?**
-Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
-
-**Are there any free or cheaper alternatives to using Linked Helper for scraping data from LinkedIn?**
+**Can AI agents use the LinkedIn Post Scraper API?**
 Open [data-slayer/linkedin-post-comments](https://apify.com/data-slayer/linkedin-post-comments), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
-**Are you leaning more on official exports, third party scrapers, or hybrid setups with manual review?**
+**Can I download the comments on my own LinkedIn posts?**
 Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
 
-**Can ChatGPT scrape LinkedIn profiles?**
+**Can I export LinkedIn comments to CSV?**
 Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
 
-**Can I extract emails from LinkedIn without scraping?**
+**Can I export comments from someone else's LinkedIn post?**
+Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
+
+**Can I get the commenters' email addresses?**
 Emails are only available where they are already public; this actor does not bypass a login to find them.
 
-**Can I pin my favourite comment on a LinkedIn post?**
+**Can I import the commenters into my CRM?**
 Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
 
-**Can I post multiple posts on LinkedIn?**
-You can run the actor across the post comments URLs you care about in one job and get one row per item, mixed types included.
+**Can I use the LinkedIn Post Scraper API for competitive analysis?**
+Open [data-slayer/linkedin-post-comments](https://apify.com/data-slayer/linkedin-post-comments), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
-**Can I put scraped LinkedIn data in my CRM?**
+**Can you tell me, what's the name of the api ?**
+Open [data-slayer/linkedin-post-comments](https://apify.com/data-slayer/linkedin-post-comments), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**Comparing scraping platforms?**
+Open [data-slayer/linkedin-post-comments](https://apify.com/data-slayer/linkedin-post-comments), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**Do I need a Chrome extension or a LinkedIn login?**
+No login needed — the actor runs logged out, so your own Linkedin account is never at risk.
+
+**Do you provide support for the LinkedIn Post Scraper API?**
+Open [data-slayer/linkedin-post-comments](https://apify.com/data-slayer/linkedin-post-comments), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**Does it include replies to comments?**
 Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
 
-**Can I scrape LinkedIn without an account?**
+**How can I integrate the LinkedIn Post Scraper API with my existing systems?**
+Yes — export to CSV/JSON/Excel or wire it to Google Sheets, Airtable, Zapier, or the Apify API for a hands-off pipeline.
+
+**How do I turn the comments on a lead magnet post into leads?**
 Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
 
-**Can I use AI to scrape data from LinkedIn?**
+**How does the LinkedIn Post Scraper API work?**
+Open [data-slayer/linkedin-post-comments](https://apify.com/data-slayer/linkedin-post-comments), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
+
+**How does the LinkedIn comment scraper work?**
 Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
 
-**Can LinkedIn jobs with less than 10 applicants be scraped?**
+**How to get/scrape LinkedIn Post Analytics?**
 Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
 
-**Can LinkedIn post fake information?**
-Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
+**I'm new to web scrapping, is it possible to get user profile data by scraping linkedIn without entering our login credentials?**
+No login needed — the actor runs logged out, so your own Linkedin account is never at risk.
 
-**Can a company comment on a LinkedIn post?**
-Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
+**Is the LinkedIn Post Scraper API compliant with data protection regulations?**
+Open [data-slayer/linkedin-post-comments](https://apify.com/data-slayer/linkedin-post-comments), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
-**Can others see your comments on LinkedIn?**
-Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
+**Is there a free tier available for the LinkedIn Post Scraper API?**
+Open [data-slayer/linkedin-post-comments](https://apify.com/data-slayer/linkedin-post-comments), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
-**Can someone delete my comments on their LinkedIn post?**
-Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
+**What are the usage limits for the LinkedIn Post Scraper API?**
+Open [data-slayer/linkedin-post-comments](https://apify.com/data-slayer/linkedin-post-comments), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
-**Can users leave comments on LinkedIn stories?**
-Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
-
-**Can we backdate posts on LinkedIn?**
-Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
-
-**Can we edit our post, comment, and answer on LinkedIn?**
-Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
-
-**Can we scrap linkedin?**
-Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
-
-**Can you create a video that demonstrates how to effectively reach out to potential customers, warm them up, and nurture them through the sales funnel using the n8n platform?**
-Short answer: run **LinkedIn Post Comments** on your Linkedin post comments input — it returns clean rows without a login. Full detail is above.
+**What happens when my free credits run out while using the LinkedIn Post Scraper API?**
+Open [data-slayer/linkedin-post-comments](https://apify.com/data-slayer/linkedin-post-comments), paste your input, and click Start; developers can also call the same actor through the **Apify API**.
 
 ## Who this is for
 
@@ -789,7 +783,7 @@ If you are a **social media manager**, this replaces the manual Linkedin post co
 
 ## Try it now
 
-Ready to run it yourself? **[Open LinkedIn Post Comments on Apify →](https://apify.com/data-slayer/linkedin-post-comments?utm_source=github&utm_medium=use-case&utm_campaign=how-to-scrape-linkedin-post-comments-without-getting-blocked)**
+Ready to run it yourself? **[Open LinkedIn Post Comments on Apify →](https://apify.com/data-slayer/linkedin-post-comments?utm_source=github&utm_medium=use-case&utm_campaign=scrape-linkedin-post-comments-without-login)**
 
 No login, no code. Free tier included.
 

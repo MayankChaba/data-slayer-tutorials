@@ -1,23 +1,5 @@
 [
  {
-  "slug": "tiktok-followers-data-extraction-tool",
-  "priority": "P2",
-  "runs_30d": 34,
-  "target_query": "tiktok followers data extraction tool",
-  "actor_account": "data-slayer",
-  "actor_slug": "tiktok-followers",
-  "actor_title": "TikTok Followers Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "how-to-get-linkedin-post-reposts-data",
-  "priority": "P2",
-  "runs_30d": 32,
-  "target_query": "how to get linkedin post reposts data",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-reposts",
-  "actor_title": "LinkedIn Post Reposts"
- },
- {
   "slug": "linkedin-post-reposts-data-extraction-tool",
   "priority": "P2",
   "runs_30d": 32,
@@ -25,15 +7,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "linkedin-post-reposts",
   "actor_title": "LinkedIn Post Reposts"
- },
- {
-  "slug": "tiktok-popular-posts-api-alternative",
-  "priority": "P2",
-  "runs_30d": 30,
-  "target_query": "tiktok popular posts api alternative",
-  "actor_account": "data-slayer",
-  "actor_slug": "tiktok-popular-posts",
-  "actor_title": "TikTok Popular Posts Scraper \u00b7 No Cookies"
  },
  {
   "slug": "tiktok-popular-posts-data-extraction-tool",
@@ -72,15 +45,6 @@
   "actor_title": "LinkedIn Profile Reactions"
  },
  {
-  "slug": "scrape-linkedin-post-comments-without-login",
-  "priority": "P2",
-  "runs_30d": 29,
-  "target_query": "scrape linkedin post comments without login",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-comments",
-  "actor_title": "LinkedIn Post Comments"
- },
- {
   "slug": "linkedin-post-comments-api-alternative",
   "priority": "P2",
   "runs_30d": 29,
@@ -115,15 +79,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "linkedin-post-comments",
   "actor_title": "LinkedIn Post Comments"
- },
- {
-  "slug": "how-to-scrape-twitter-community-members-without-getting-blocked",
-  "priority": "P2",
-  "runs_30d": 27,
-  "target_query": "how to scrape twitter community members without getting blocked",
-  "actor_account": "data-slayer",
-  "actor_slug": "twitter-community-members",
-  "actor_title": "Twitter/X Community Members Scraper \u00b7 No Cookies"
  },
  {
   "slug": "twitter-community-members-scraper",
