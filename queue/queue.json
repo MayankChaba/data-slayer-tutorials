@@ -1,23 +1,5 @@
 [
  {
-  "slug": "linkedin-post-reposts-data-extraction-tool",
-  "priority": "P2",
-  "runs_30d": 32,
-  "target_query": "linkedin post reposts data extraction tool",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-reposts",
-  "actor_title": "LinkedIn Post Reposts"
- },
- {
-  "slug": "tiktok-popular-posts-data-extraction-tool",
-  "priority": "P2",
-  "runs_30d": 30,
-  "target_query": "tiktok popular posts data extraction tool",
-  "actor_account": "data-slayer",
-  "actor_slug": "tiktok-popular-posts",
-  "actor_title": "TikTok Popular Posts Scraper \u00b7 No Cookies"
- },
- {
   "slug": "linkedin-profile-reactions-scraper",
   "priority": "P2",
   "runs_30d": 30,
@@ -54,15 +36,6 @@
   "actor_title": "LinkedIn Post Comments"
  },
  {
-  "slug": "export-linkedin-post-comments-to-csv",
-  "priority": "P2",
-  "runs_30d": 29,
-  "target_query": "export linkedin post comments to csv",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-comments",
-  "actor_title": "LinkedIn Post Comments"
- },
- {
   "slug": "how-to-get-linkedin-post-comments-data",
   "priority": "P2",
   "runs_30d": 29,
@@ -85,15 +58,6 @@
   "priority": "P2",
   "runs_30d": 27,
   "target_query": "twitter community members scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "twitter-community-members",
-  "actor_title": "Twitter/X Community Members Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "scrape-twitter-community-members-without-login",
-  "priority": "P2",
-  "runs_30d": 27,
-  "target_query": "scrape twitter community members without login",
   "actor_account": "data-slayer",
   "actor_slug": "twitter-community-members",
   "actor_title": "Twitter/X Community Members Scraper \u00b7 No Cookies"
@@ -148,15 +112,6 @@
   "priority": "P2",
   "runs_30d": 22,
   "target_query": "facebook post scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "facebook-post-search",
-  "actor_title": "Facebook Keyword Post Search \u00b7 Public Posts"
- },
- {
-  "slug": "scrape-facebook-post-without-login",
-  "priority": "P2",
-  "runs_30d": 22,
-  "target_query": "scrape facebook post without login",
   "actor_account": "data-slayer",
   "actor_slug": "facebook-post-search",
   "actor_title": "Facebook Keyword Post Search \u00b7 Public Posts"
