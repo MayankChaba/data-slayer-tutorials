@@ -1,14 +1,5 @@
 [
  {
-  "slug": "linkedin-profile-reactions-api-alternative",
-  "priority": "P2",
-  "runs_30d": 30,
-  "target_query": "linkedin profile reactions api alternative",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-profile-reactions",
-  "actor_title": "LinkedIn Profile Reactions"
- },
- {
   "slug": "linkedin-profile-reactions-data-extraction-tool",
   "priority": "P2",
   "runs_30d": 30,
@@ -18,15 +9,6 @@
   "actor_title": "LinkedIn Profile Reactions"
  },
  {
-  "slug": "how-to-get-linkedin-post-comments-data",
-  "priority": "P2",
-  "runs_30d": 29,
-  "target_query": "how to get linkedin post comments data",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-comments",
-  "actor_title": "LinkedIn Post Comments"
- },
- {
   "slug": "linkedin-post-comments-data-extraction-tool",
   "priority": "P2",
   "runs_30d": 29,
@@ -34,15 +16,6 @@
   "actor_account": "data-slayer",
   "actor_slug": "linkedin-post-comments",
   "actor_title": "LinkedIn Post Comments"
- },
- {
-  "slug": "twitter-community-members-scraper",
-  "priority": "P2",
-  "runs_30d": 27,
-  "target_query": "twitter community members scraper",
-  "actor_account": "data-slayer",
-  "actor_slug": "twitter-community-members",
-  "actor_title": "Twitter/X Community Members Scraper \u00b7 No Cookies"
  },
  {
   "slug": "twitter-community-members-api-alternative",
@@ -79,14 +52,5 @@
   "actor_account": "data-slayer",
   "actor_slug": "twitter-community-members",
   "actor_title": "Twitter/X Community Members Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "facebook-post-api-alternative",
-  "priority": "P2",
-  "runs_30d": 22,
-  "target_query": "facebook post api alternative",
-  "actor_account": "data-slayer",
-  "actor_slug": "facebook-post-search",
-  "actor_title": "Facebook Keyword Post Search \u00b7 Public Posts"
  }
 ]

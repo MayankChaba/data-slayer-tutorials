@@ -371,3 +371,7 @@ linkedin-post-reposts-data-extraction-tool,2026-12-16
 scrape-facebook-post-without-login,2026-12-16
 scrape-twitter-community-members-without-login,2026-12-16
 tiktok-popular-posts-data-extraction-tool,2026-12-16
+export-twitter-community-members-to-csv,2026-12-18
+facebook-post-scraper,2026-12-18
+linkedin-post-comments-api-alternative,2026-12-18
+linkedin-profile-reactions-scraper,2026-12-18
