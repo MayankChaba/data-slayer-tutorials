@@ -1,36 +1,9 @@
 [
  {
-  "slug": "linkedin-profile-reactions-data-extraction-tool",
-  "priority": "P2",
-  "runs_30d": 30,
-  "target_query": "linkedin profile reactions data extraction tool",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-profile-reactions",
-  "actor_title": "LinkedIn Profile Reactions"
- },
- {
-  "slug": "linkedin-post-comments-data-extraction-tool",
-  "priority": "P2",
-  "runs_30d": 29,
-  "target_query": "linkedin post comments data extraction tool",
-  "actor_account": "data-slayer",
-  "actor_slug": "linkedin-post-comments",
-  "actor_title": "LinkedIn Post Comments"
- },
- {
   "slug": "twitter-community-members-api-alternative",
   "priority": "P2",
   "runs_30d": 27,
   "target_query": "twitter community members api alternative",
-  "actor_account": "data-slayer",
-  "actor_slug": "twitter-community-members",
-  "actor_title": "Twitter/X Community Members Scraper \u00b7 No Cookies"
- },
- {
-  "slug": "find-buying-signal-contacts-on-twitter-for-lead-gen-marketers",
-  "priority": "P2",
-  "runs_30d": 27,
-  "target_query": "find buying-signal contacts on Twitter for lead-gen marketers",
   "actor_account": "data-slayer",
   "actor_slug": "twitter-community-members",
   "actor_title": "Twitter/X Community Members Scraper \u00b7 No Cookies"
