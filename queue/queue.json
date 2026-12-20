@@ -1,14 +1,5 @@
 [
  {
-  "slug": "twitter-community-members-api-alternative",
-  "priority": "P2",
-  "runs_30d": 27,
-  "target_query": "twitter community members api alternative",
-  "actor_account": "data-slayer",
-  "actor_slug": "twitter-community-members",
-  "actor_title": "Twitter/X Community Members Scraper \u00b7 No Cookies"
- },
- {
   "slug": "how-to-get-twitter-community-members-data",
   "priority": "P2",
   "runs_30d": 27,
