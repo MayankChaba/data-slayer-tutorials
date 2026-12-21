@@ -1,14 +1,5 @@
 [
  {
-  "slug": "how-to-get-twitter-community-members-data",
-  "priority": "P2",
-  "runs_30d": 27,
-  "target_query": "how to get twitter community members data",
-  "actor_account": "data-slayer",
-  "actor_slug": "twitter-community-members",
-  "actor_title": "Twitter/X Community Members Scraper \u00b7 No Cookies"
- },
- {
   "slug": "twitter-community-members-data-extraction-tool",
   "priority": "P2",
   "runs_30d": 27,
