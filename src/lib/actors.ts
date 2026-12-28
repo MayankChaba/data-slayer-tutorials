@@ -97,8 +97,29 @@ const PLATFORM_ORDER: PlatformId[] = [
   "facebook",
   "tiktok",
   "reddit",
+  "youtube",
+  "threads",
+  "amazon",
+  "jobs",
   "other",
 ];
+
+export function isAgentReady(actor: Actor): boolean {
+  return (
+    actor.categories.includes("AGENTS") ||
+    Boolean(actor.input?.fields.some((f) => f.key === "compactOutput"))
+  );
+}
+
+export function hasCompactOutput(actor: Actor): boolean {
+  return Boolean(actor.input?.fields.some((f) => f.key === "compactOutput"));
+}
+
+export function getAgentReadyActors(actors: Actor[] = getActors()): Actor[] {
+  return actors
+    .filter((actor) => isAgentReady(actor))
+    .sort((a, b) => b.stats.runs30 - a.stats.runs30);
+}
 
 export function getPlatformGroups(actors: Actor[] = getActors()): PlatformGroup[] {
   return PLATFORM_ORDER.map((id) => {

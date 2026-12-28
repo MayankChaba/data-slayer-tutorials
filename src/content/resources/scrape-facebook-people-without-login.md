@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Facebook people without login"
 description: "Search and find Facebook profiles by keyword without login. Get profile names, URLs, Facebook IDs, verification status, and profile pictures. Build…"
 slug: "scrape-facebook-people-without-login"
-canonical_url: "/resources/scrape-facebook-people-without-login/"
 date: "2026-11-26"
 generated_at: "2026-11-01"
 tags: []
@@ -16,10 +15,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "null"
 neuronwriter_score: null
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Facebook search people data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Facebook People Search Scraper · No Cookies closes.
-
-> **Facebook People Search Scraper · No Cookies** runs **55 times a month** on Apify.
 
 ## What you get
 
@@ -33,7 +31,7 @@ Instead of building a scraper, you point **Facebook People Search Scraper · No 
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/facebook-search-people`](https://apify.com/data-slayer/facebook-search-people?utm_source=github&utm_medium=use-case&utm_campaign=scrape-facebook-people-without-login) and click **Try for free**.
+Go to [`data-slayer/facebook-search-people`](https://apify.com/data-slayer/facebook-search-people?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-facebook-people-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
@@ -48,14 +46,17 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `url` | `https://…/item/ABC123` | link back to the source |
-| `caption` | `"…"` | content analysis |
-| `engagement` | `…` | filter / sort / export |
-| `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
+| `type` | `string` | Structured field returned per record |
+| `profile_id` | `string` | Structured field returned per record |
+| `url` | `string` | Structured field returned per record |
+| `name` | `string` | Structured field returned per record |
+| `is_verified` | `boolean` | Structured field returned per record |
+| `profile_picture` | `object` | Structured field returned per record |
+
 
 ## Why scraping Facebook search people without getting blocked is hard in 2026
 
@@ -1092,7 +1093,7 @@ If you are a **social media manager**, this replaces the manual Facebook search 
 
 ## Try it now
 
-Ready to run it yourself? **[Open Facebook People Search Scraper · No Cookies on Apify →](https://apify.com/data-slayer/facebook-search-people?utm_source=github&utm_medium=use-case&utm_campaign=scrape-facebook-people-without-login)**
+Ready to run it yourself? **[Open Facebook People Search Scraper · No Cookies on Apify →](https://apify.com/data-slayer/facebook-search-people?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-facebook-people-without-login)**
 
 No login, no code. Free tier included.
 

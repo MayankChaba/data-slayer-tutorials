@@ -1,11 +1,11 @@
 ---
 import Base from "../layouts/Base.astro";
-import { site } from "../lib/site";
+import { site, apifyProfileUrl } from "../lib/site";
 import { getPlatformGroups, getTotals } from "../lib/actors";
 import { formatUsd, formatCount } from "../lib/format";
 
 const totals = getTotals();
-const groups = getPlatformGroups();
+const groups = getPlatformGroups().filter((g) => g.id !== "other");
 const fromPrice = totals.priceMin !== null ? formatUsd(totals.priceMin) : "—";
 
 const faqs = [
@@ -45,7 +45,7 @@ const faqs = [
       <div class="-mb-px border-b border-line p-6 sm:border-b-0 sm:border-r">
         <p class="label">Scrapers</p>
         <p class="mt-2 font-mono text-3xl font-medium tracking-tight">{totals.count}</p>
-        <p class="mt-1 text-sm text-muted">across six platforms</p>
+        <p class="mt-1 text-sm text-muted">across {groups.length} platforms</p>
       </div>
       <div class="-mb-px border-b border-line p-6 sm:border-b-0 sm:border-r">
         <p class="label">Entry price</p>
@@ -64,7 +64,7 @@ const faqs = [
     <h2 class="h-section">Price by platform</h2>
     <p class="mt-3 max-w-2xl text-[0.9375rem] text-muted">
       Entry price per 1,000 results, from the lowest-tier scraper on each platform. Exact rates are
-      published on every scraper page.
+      published on every scraper page and in machine-readable <a href="/pricing.md" class="text-link">/pricing.md</a> for AI agents.
     </p>
     <div class="panel mt-6 overflow-x-auto">
       <table class="data-table min-w-[32rem]">
@@ -116,7 +116,7 @@ const faqs = [
         </p>
         <div class="mt-8 flex flex-wrap gap-3">
           <a href="/scrapers/" class="btn btn-primary">Browse scrapers</a>
-          <a href={site.apifyProfileUrl} target="_blank" rel="noopener" class="btn btn-secondary">View on Apify</a>
+          <a href={apifyProfileUrl({ medium: "pricing", campaign: "start_free_run" })} target="_blank" rel="noopener" class="btn btn-secondary">View on Apify ↗</a>
         </div>
       </div>
     </div>

@@ -1,11 +1,12 @@
 // Generate dist/_redirects after the Astro build.
-// Legacy Jekyll hub URLs and the old /resources/* paths are 301'd to their new
-// homes in /playbooks/ or /blogs/ (decided by each article's content_type).
+// Handles legacy Jekyll URLs, /resources/* paths, and 301 consolidation of
+// merged doorway clones (staying well within Cloudflare Pages' 2,000-rule limit).
 import fs from "node:fs";
 import path from "node:path";
 
 const ROOT = process.cwd();
 const CONTENT = path.join(ROOT, "src/content/resources");
+const CONSOLIDATED = path.join(ROOT, "src/data/consolidated-redirects.json");
 const OUT = path.join(ROOT, "dist/_redirects");
 
 const PLAYBOOK_TYPES = new Set(["how-to", "use-case"]);
@@ -27,17 +28,32 @@ const lines = [
   "/resources/    /playbooks/  301",
 ];
 
+const seen = new Set();
+const addRule = (from, to) => {
+  if (!from || !to || from === to || seen.has(from)) return;
+  seen.add(from);
+  lines.push(`${from}  ${to}  301`);
+};
+
 let n = 0;
 for (const f of fs.readdirSync(CONTENT).filter((f) => f.endsWith(".md"))) {
   const slug = f.replace(/\.md$/, "");
   const src = fs.readFileSync(path.join(CONTENT, f), "utf8");
   const m = src.match(/^content_type:\s*"?([^"\n]*)"?/m);
   const section = sectionFor(m ? m[1].trim() : "");
-  lines.push(`/resources/${slug}   /${section}/${slug}/  301`);
-  lines.push(`/resources/${slug}/  /${section}/${slug}/  301`);
+  addRule(`/resources/${slug}`, `/${section}/${slug}/`);
+  addRule(`/resources/${slug}/`, `/${section}/${slug}/`);
   n += 1;
+}
+
+if (fs.existsSync(CONSOLIDATED)) {
+  const consolidated = JSON.parse(fs.readFileSync(CONSOLIDATED, "utf8"));
+  lines.push("", "# Consolidated duplicate guides & retired actors");
+  for (const rule of consolidated) {
+    addRule(rule.from, rule.to);
+  }
 }
 
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 fs.writeFileSync(OUT, lines.join("\n") + "\n");
-console.log(`gen-redirects: ${n} articles -> dist/_redirects (${lines.length} lines)`);
+console.log(`gen-redirects: ${n} live guides + ${seen.size} 301 rules -> dist/_redirects (${lines.length} lines)`);

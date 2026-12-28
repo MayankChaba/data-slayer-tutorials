@@ -38,15 +38,22 @@ jobs:
         run: |
           git config user.name "dataslayer-drip"
           git config user.email "drip@dataslayer.dev"
-          git add -A
+          git add src/content/resources public/covers queue ledger
           if git diff --cached --quiet; then
             echo "nothing to publish"
             echo "published=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          git commit -m "Publish articles to /resources (cadence drip)"
-          git push
-          echo "published=true" >> "$GITHUB_OUTPUT"
+          if git diff --cached --name-only | grep -qv '^queue/health\.json$'; then
+            git commit -m "Publish articles to /resources (cadence drip)"
+            git push
+            echo "published=true" >> "$GITHUB_OUTPUT"
+          else
+            git reset -- queue/health.json
+            git checkout -- queue/health.json
+            echo "only queue/health.json changed - skipping empty deploy"
+            echo "published=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Setup Node
         if: steps.commit.outputs.published == 'true'

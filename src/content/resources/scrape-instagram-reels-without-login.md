@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Instagram reels without login"
 description: ""
 slug: "scrape-instagram-reels-without-login"
-canonical_url: "/resources/scrape-instagram-reels-without-login/"
 date: "2026-10-13"
 tags: ["instagram", "how-to", "social media manager"]
 target_keyword: "scrape instagram reels without login"
@@ -15,10 +14,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "8cb071d1e6c4d29c"
 neuronwriter_score: 82
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Instagram search reels data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Instagram Reels Search & Trend Discovery · No Login closes.
-
-> **Instagram Reels Search & Trend Discovery · No Login** runs **29,725 times a month** on Apify.
 
 ## What you get
 
@@ -34,7 +32,7 @@ Go to [`data-slayer/instagram-search-reels`](https://apify.com/data-slayer/insta
 **2. Paste your input**
 ```json
 {
-  "query": "trending"
+  "query": ""
 }
 ```
 
@@ -44,14 +42,25 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `url` | `https://…/item/ABC123` | link back to the source |
-| `caption` | `"…"` | content analysis |
-| `engagement` | `…` | filter / sort / export |
-| `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
+| `code` | `string` | Structured field returned per record |
+| `permalink` | `string` | Structured field returned per record |
+| `caption` | `string` | Structured field returned per record |
+| `ig_play_count` | `integer` | Structured field returned per record |
+| `play_count` | `integer` | Structured field returned per record |
+| `like_count` | `integer` | Structured field returned per record |
+| `comment_count` | `integer` | Structured field returned per record |
+| `share_count` | `integer` | Structured field returned per record |
+| `repost_count` | `integer` | Structured field returned per record |
+| `video_duration` | `number` | Structured field returned per record |
+| `taken_at_date` | `string` | Structured field returned per record |
+| `thumbnail_url` | `string` | Structured field returned per record |
+
+*Plus 8 additional documented fields. See the full schema on [`/scrapers/instagram-search-reels/`](/scrapers/instagram-search-reels/).*
+
 
 ## Why scraping Instagram search reels without getting blocked is hard in 2026
 

@@ -4,6 +4,9 @@ title: "How to build an Instagram creator lead list from keywords"
 date: 2026-09-29 13:00:00 +0000
 description: "Turn niche keywords and hashtags into a qualified Instagram creator outreach list — with source posts, follower counts, public contact signals, and transparent pass/reject reasons."
 categories: instagram
+actor_slug: "instagram-creator-lead-finder"
+content_type: "how-to"
+updated: "2026-12-28"
 ---
 
 You want creators for a campaign — micro-influencers in specialty coffee, fitness

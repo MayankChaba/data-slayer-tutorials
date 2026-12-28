@@ -1,13 +1,13 @@
 ---
 import Base from "../layouts/Base.astro";
 import JsonLd from "../components/JsonLd.astro";
-import { site } from "../lib/site";
+import { site, apifyProfileUrl } from "../lib/site";
 import { getActors, getTotals, getPlatformGroups } from "../lib/actors";
 import { formatCount } from "../lib/format";
 import { graph, organizationSchema, websiteSchema, breadcrumbSchema } from "../lib/seo";
 
 const totals = getTotals();
-const groups = getPlatformGroups();
+const groups = getPlatformGroups().filter((g) => g.id !== "other");
 const actors = getActors();
 const platforms = groups.map((g) => g.label.replace(" (Twitter)", ""));
 ---
@@ -68,8 +68,8 @@ const platforms = groups.map((g) => g.label.replace(" (Twitter)", ""));
         </li>
       </ul>
       <div class="mt-8 flex flex-wrap gap-3">
-        <a href={site.apifyProfileUrl} target="_blank" rel="noopener" class="btn btn-primary">Apify profile</a>
-        <a href="/contact" class="btn btn-secondary">Contact</a>
+        <a href={apifyProfileUrl({ medium: "about", campaign: "profile_cta" })} target="_blank" rel="noopener" class="btn btn-primary">Apify profile ↗</a>
+        <a href="/contact/" class="btn btn-secondary">Contact</a>
       </div>
     </div>
   </section>

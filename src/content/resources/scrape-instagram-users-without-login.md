@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Instagram users without login"
 description: "Type any keyword and get every Instagram profile Instagram surfaces for that topic — usernames, verification status, and profile data. Enriched tier adds…"
 slug: "scrape-instagram-users-without-login"
-canonical_url: "/resources/scrape-instagram-users-without-login/"
 date: "2026-10-02"
 tags: []
 target_keyword: "scrape instagram users without login"
@@ -15,10 +14,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "463701b7c751b8ff"
 neuronwriter_score: 82
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Instagram search users data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a lead-gen marketer, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Instagram User Search · Find Leads by Keyword · No Login closes.
-
-> **Instagram User Search · Find Leads by Keyword · No Login** runs **8,427 times a month** on Apify.
 
 ## What you get
 
@@ -32,12 +30,14 @@ Instead of building a scraper, you point **Instagram User Search · Find Leads b
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/instagram-search-users`](https://apify.com/data-slayer/instagram-search-users?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-users-without-login) and click **Try for free**.
+Go to [`data-slayer/instagram-search-users`](https://apify.com/data-slayer/instagram-search-users?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-users-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
 {
-  "query": "marketing"
+  "query": "marketing",
+  "mode": "basic",
+  "maxItems": 5
 }
 ```
 
@@ -47,14 +47,25 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `url` | `https://…/item/ABC123` | link back to the source |
-| `caption` | `"…"` | content analysis |
-| `engagement` | `…` | filter / sort / export |
-| `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
+| `username` | `string` | Structured field returned per record |
+| `full_name` | `string` | Structured field returned per record |
+| `is_verified` | `boolean` | Structured field returned per record |
+| `is_private` | `boolean` | Structured field returned per record |
+| `follower_count` | `integer \| string` | Structured field returned per record |
+| `following_count` | `integer \| string` | Structured field returned per record |
+| `media_count` | `integer \| string` | Structured field returned per record |
+| `biography` | `string` | Structured field returned per record |
+| `external_url` | `string` | Structured field returned per record |
+| `category` | `string` | Structured field returned per record |
+| `email_found` | `string` | Structured field returned per record |
+| `email_verified` | `string` | Structured field returned per record |
+
+*Plus 1 additional documented fields. See the full schema on [`/scrapers/instagram-search-users/`](/scrapers/instagram-search-users/).*
+
 
 ## Why scraping Instagram search users without getting blocked is hard in 2026
 
@@ -372,7 +383,7 @@ If you are a **lead-gen marketer**, this replaces the manual Instagram search us
 
 ## Try it now
 
-Ready to run it yourself? **[Open Instagram User Search · Find Leads by Keyword · No Login on Apify →](https://apify.com/data-slayer/instagram-search-users?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-users-without-login)**
+Ready to run it yourself? **[Open Instagram User Search · Find Leads by Keyword · No Login on Apify →](https://apify.com/data-slayer/instagram-search-users?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-users-without-login)**
 
 No login, no code. Free tier included.
 

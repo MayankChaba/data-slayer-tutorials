@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Instagram reposts without login"
 description: "Extract everything from any public Instagram profile's Reposts tab — reposted content, original creator data, captions, engagement metrics, and video…"
 slug: "scrape-instagram-reposts-without-login"
-canonical_url: "/resources/scrape-instagram-reposts-without-login/"
 date: "2026-10-02"
 tags: []
 target_keyword: "scrape instagram reposts without login"
@@ -15,10 +14,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "a3e86af3e90c7c3b"
 neuronwriter_score: 83
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Instagram reposts data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Instagram Reposts Scraper · Profile Repost History · No Login closes.
-
-> **Instagram Reposts Scraper · Profile Repost History · No Login** runs **3,793 times a month** on Apify.
 
 ## What you get
 
@@ -31,12 +29,13 @@ Instead of building a scraper, you point **Instagram Reposts Scraper · Profile 
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/instagram-reposts`](https://apify.com/data-slayer/instagram-reposts?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-reposts-without-login) and click **Try for free**.
+Go to [`data-slayer/instagram-reposts`](https://apify.com/data-slayer/instagram-reposts?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-reposts-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
 {
-  "username": "cristiano"
+  "username": "cristiano",
+  "maxResults": 25
 }
 ```
 
@@ -46,11 +45,25 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `per result` | `…` | filter / sort / export |
+| `creator_username` | `string` | Public handle that originally posted the reposted content (from upstream user.username). |
+| `creator_id` | `string` | Stable Instagram user id of the original creator. |
+| `creator_full_name` | `string` | Structured field returned per record |
+| `creator_verified` | `boolean` | Structured field returned per record |
+| `creator_profile_pic_url` | `string` | Structured field returned per record |
+| `creator_follower_count` | `integer` | Structured field returned per record |
+| `caption_text` | `string` | Full caption text of the original post (from upstream caption.text). |
+| `hashtags` | `array` | Hashtags extracted from the caption. |
+| `mentions` | `array` | Accounts tagged in the caption. |
+| `post_url` | `string` | Canonical https://www.instagram.com/p/<code>/ (or /reel/<code>/ for Reels) URL. |
+| `post_type` | `string` | Structured field returned per record |
+| `media_url` | `string` | Direct image URL (or video URL for video posts). |
+
+*Plus 34 additional documented fields. See the full schema on [`/scrapers/instagram-reposts/`](/scrapers/instagram-reposts/).*
+
 
 ## Why scraping Instagram reposts without getting blocked is hard in 2026
 
@@ -368,7 +381,7 @@ If you are a **social media manager**, this replaces the manual Instagram repost
 
 ## Try it now
 
-Ready to run it yourself? **[Open Instagram Reposts Scraper · Profile Repost History · No Login on Apify →](https://apify.com/data-slayer/instagram-reposts?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-reposts-without-login)**
+Ready to run it yourself? **[Open Instagram Reposts Scraper · Profile Repost History · No Login on Apify →](https://apify.com/data-slayer/instagram-reposts?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-reposts-without-login)**
 
 No login, no code. Free tier included.
 

@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Facebook pages without login"
 description: "Search and discover Facebook pages by keyword without login. Get page names, URLs, Facebook IDs, verification status, and profile images. Build prospect…"
 slug: "scrape-facebook-pages-without-login"
-canonical_url: "/resources/scrape-facebook-pages-without-login/"
 date: "2026-10-02"
 tags: ["facebook", "how-to", "lead-gen marketer"]
 target_keyword: "scrape facebook pages without login"
@@ -15,10 +14,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "57430fffd0f9f90e"
 neuronwriter_score: 85
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Facebook search pages data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a lead-gen marketer, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Facebook Page Search Scraper · No Cookies closes.
-
-> **Facebook Page Search Scraper · No Cookies** runs **13,860 times a month** on Apify.
 
 ## What you get
 
@@ -37,7 +35,7 @@ Go to [`data-slayer/facebook-search-pages`](https://apify.com/data-slayer/facebo
 **2. Paste your input**
 ```json
 {
-  "query": "new york"
+  "query": ""
 }
 ```
 
@@ -47,14 +45,18 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `url` | `https://…/item/ABC123` | link back to the source |
-| `caption` | `"…"` | content analysis |
-| `engagement` | `…` | filter / sort / export |
-| `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
+| `type` | `string` | Entity type returned by page search, normally page. |
+| `profile_url` | `string` | Public Facebook page URL when available. |
+| `url` | `string` | Canonical Facebook page URL when available. |
+| `name` | `string` | Public page display name when available. |
+| `facebook_id` | `string` | Stable page identifier when returned. Stored as text to preserve precision. |
+| `is_verified` | `boolean` | Verification flag when returned by search. |
+| `image` | `object` | Public page image metadata when available. |
+
 
 ## Why scraping Facebook search pages without getting blocked is hard in 2026
 

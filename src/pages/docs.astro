@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import RequestWindow from "../components/RequestWindow.astro";
-import { site } from "../lib/site";
+import { site, apifyProfileUrl } from "../lib/site";
 import { getActors, getExampleInput } from "../lib/actors";
 import { buildCodeSamples, buildRowShape } from "../lib/requests";
 import { formatCount } from "../lib/format";
@@ -114,8 +114,24 @@ const steps = [
         </tbody>
       </table>
     </div>
-    <div class="mt-8">
+  </section>
+
+  <section class="wrap pb-16">
+    <h2 class="h-section">Connect AI agents via Apify MCP</h2>
+    <p class="mt-3 max-w-2xl text-[0.9375rem] text-muted">
+      Every Data Slayer actor works natively with <code class="font-mono text-brand">@apify/actors-mcp-server</code> so Claude Desktop, Cursor, ChatGPT, or custom agents can fetch live data without logins or cookies.
+    </p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a href="/mcp/" class="btn btn-primary">Open MCP setup guide</a>
+      <a href="/llms-full.txt" class="btn btn-secondary">Read /llms-full.txt</a>
+      <a href="/pricing.md" class="btn btn-secondary">Read /pricing.md</a>
+    </div>
+  </section>
+
+  <section class="wrap pb-16">
+    <div class="flex flex-wrap items-center justify-between gap-4">
       <a href="/scrapers/" class="btn btn-secondary">Browse all scrapers →</a>
+      <a href={apifyProfileUrl({ medium: "docs", campaign: "footer_apify" })} target="_blank" rel="noopener" class="btn btn-primary">Get free Apify token ↗</a>
     </div>
   </section>
 </Base>

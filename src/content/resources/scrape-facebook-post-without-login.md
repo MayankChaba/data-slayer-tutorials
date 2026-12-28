@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Facebook post without login"
 description: "Find public Facebook posts by keyword or phrase. Export deduplicated post text, URLs, authors, timestamps, engagement and available media as structured…"
 slug: "scrape-facebook-post-without-login"
-canonical_url: "/resources/scrape-facebook-post-without-login/"
 date: "2026-12-16"
 generated_at: "2026-12-01"
 tags: []
@@ -16,10 +15,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "714cbf73a4e22f35"
 neuronwriter_score: 92
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Facebook post search data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Facebook Keyword Post Search · Public Posts closes.
-
-> **Facebook Keyword Post Search · Public Posts** runs **22 times a month** on Apify.
 
 ## What you get
 
@@ -33,12 +31,13 @@ Instead of building a scraper, you point **Facebook Keyword Post Search · Publi
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/facebook-post-search`](https://apify.com/data-slayer/facebook-post-search?utm_source=github&utm_medium=use-case&utm_campaign=scrape-facebook-post-without-login) and click **Try for free**.
+Go to [`data-slayer/facebook-post-search`](https://apify.com/data-slayer/facebook-post-search?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-facebook-post-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
 {
-  "query": "electric vehicles"
+  "query": "",
+  "maxItems": 100
 }
 ```
 
@@ -48,14 +47,22 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `url` | `https://…/item/ABC123` | link back to the source |
-| `caption` | `"…"` | content analysis |
-| `engagement` | `…` | filter / sort / export |
-| `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
+| `postId` | `string` | Structured field returned per record |
+| `url` | `string` | Structured field returned per record |
+| `text` | `string` | Structured field returned per record |
+| `publishedAt` | `string` | Structured field returned per record |
+| `type` | `string` | Structured field returned per record |
+| `author` | `object` | Structured field returned per record |
+| `engagement` | `object` | Structured field returned per record |
+| `taggedLocation` | `object` | Structured field returned per record |
+| `media` | `array` | Structured field returned per record |
+| `externalUrl` | `string` | Structured field returned per record |
+| `retrievedAt` | `string` | Structured field returned per record |
+
 
 ## Why scraping Facebook post search without getting blocked is hard in 2026
 
@@ -799,7 +806,7 @@ If you are a **social media manager**, this replaces the manual Facebook post se
 
 ## Try it now
 
-Ready to run it yourself? **[Open Facebook Keyword Post Search · Public Posts on Apify →](https://apify.com/data-slayer/facebook-post-search?utm_source=github&utm_medium=use-case&utm_campaign=scrape-facebook-post-without-login)**
+Ready to run it yourself? **[Open Facebook Keyword Post Search · Public Posts on Apify →](https://apify.com/data-slayer/facebook-post-search?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-facebook-post-without-login)**
 
 No login, no code. Free tier included.
 

@@ -1,0 +1,164 @@
+---
+import Base from "../layouts/Base.astro";
+import ScraperCard from "../components/ScraperCard.astro";
+import StatStrip from "../components/StatStrip.astro";
+import JsonLd from "../components/JsonLd.astro";
+import { site, apifyProfileUrl } from "../lib/site";
+import { getActors, getAgentReadyActors, hasCompactOutput } from "../lib/actors";
+import { formatCount } from "../lib/format";
+import { graph, organizationSchema, websiteSchema, breadcrumbSchema, faqSchema, collectionSchema } from "../lib/seo";
+
+const allActors = getActors();
+const agentActors = getAgentReadyActors(allActors);
+const compactCount = agentActors.filter((a) => hasCompactOutput(a)).length;
+const runs30 = agentActors.reduce((sum, a) => sum + a.stats.runs30, 0);
+
+const mcpSnippet = `{
+  "mcpServers": {
+    "apify-dataslayer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "data-slayer/instagram-post-details,data-slayer/instagram-search-reels,data-slayer/linkedin-profile-scraper,data-slayer/reddit-scraper,data-slayer/youtube-scraper,data-slayer/amazon-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}`;
+
+const faqs = [
+  {
+    q: "How do I connect Data Slayer scrapers to Claude Desktop or Cursor?",
+    a: "Add @apify/actors-mcp-server to your MCP config with your APIFY_TOKEN and pass any Data Slayer actor IDs in --actors. Every actor's input schema is exposed automatically as an MCP tool.",
+  },
+  {
+    q: "What is compactOutput and why does it matter for AI agents?",
+    a: "Standard scraper responses contain dozens of nested URLs and metadata arrays meant for data warehouses. Setting compactOutput: true returns lean, token-efficient JSON (up to 80–95% smaller) designed for LLM context windows.",
+  },
+  {
+    q: "Do AI agents need Instagram, LinkedIn, or X logins to run these MCP tools?",
+    a: "No. Every Data Slayer actor reads public data without cookies or user accounts, so autonomous agents never hit login walls or risk account bans.",
+  },
+  {
+    q: "Where can AI agents read machine-readable catalog and pricing data?",
+    a: "Point any agent at https://dataslayer.dev/llms.txt, https://dataslayer.dev/llms-full.txt, or https://dataslayer.dev/pricing.md for plain-text, zero-JS catalog, schema, and pricing specs.",
+  },
+];
+---
+
+<Base
+  title="MCP & AI Agents — Connect Social & Web Scrapers to Claude, Cursor & ChatGPT"
+  description={`Connect ${agentActors.length} MCP-ready cookieless Data Slayer Apify actors to Claude Desktop, Cursor, ChatGPT and custom AI agents with lean compactOutput JSON.`}
+>
+  <JsonLd
+    data={graph([
+      organizationSchema(),
+      websiteSchema(),
+      breadcrumbSchema([
+        { name: "Home", path: "/" },
+        { name: "MCP & Agents", path: "/mcp/" },
+      ]),
+      collectionSchema({
+        name: "Data Slayer MCP & AI-Agent Ready Scrapers",
+        description: "Cookieless social and web data Apify actors optimized for Model Context Protocol (MCP) and AI agents.",
+        path: "/mcp/",
+        actors: agentActors,
+      }),
+      faqSchema(faqs),
+    ])}
+  />
+
+  <section class="px-3 pt-3 sm:px-4 sm:pt-4">
+    <div class="surface-vivid hero-surface grid-backdrop rounded-[1.75rem]">
+      <div class="wrap py-16 sm:py-20">
+        <p class="pill">
+          <span aria-hidden="true" class="size-1.5 rounded-full bg-brand"></span>
+          Model Context Protocol (MCP) · Zero cookies
+        </p>
+        <h1 class="h-display mt-6 max-w-[20ch]">
+          Live social &amp; web data for <span class="gradient-text">AI agents via Apify MCP</span>
+        </h1>
+        <p class="lead mt-5 max-w-2xl">
+          Connect {agentActors.length} agent-ready Data Slayer actors to Claude Desktop, Cursor, Windsurf,
+          or your own LLM stack in 60 seconds. One Apify token, pay per result, no logins or proxies.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#mcp-setup" class="btn btn-primary">Copy MCP config</a>
+          <a href={apifyProfileUrl({ medium: "mcp_hub", campaign: "hero_apify" })} target="_blank" rel="noopener" class="btn btn-secondary">Open on Apify ↗</a>
+          <a href="/llms-full.txt" class="btn btn-secondary">llms-full.txt</a>
+          <a href="/pricing.md" class="btn btn-secondary">pricing.md</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap py-10">
+    <StatStrip
+      stats={[
+        { value: String(agentActors.length), label: "MCP & agent-ready actors" },
+        { value: String(compactCount), label: "with compactOutput mode" },
+        { value: formatCount(runs30), label: "30-day runs on these tools" },
+        { value: "1 token", label: "works across all 109 actors" },
+      ]}
+    />
+  </section>
+
+  <section id="mcp-setup" class="wrap py-12">
+    <div class="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)] lg:items-start">
+      <div>
+        <h2 class="h-section">60-second setup for Claude &amp; Cursor</h2>
+        <p class="mt-3 text-[0.9375rem] leading-relaxed text-muted">
+          Data Slayer actors run natively inside Apify's official MCP server
+          (<code class="font-mono text-brand">@apify/actors-mcp-server</code>). Paste the config on
+          the right into <code class="font-mono text-text">claude_desktop_config.json</code> or
+          <code class="font-mono text-text">.cursor/mcp.json</code> and swap in any actor slugs you need.
+        </p>
+        <ul class="mt-6 space-y-3 text-[0.9375rem] text-muted">
+          <li><strong class="text-text">Token-safe payloads:</strong> Pass <code class="font-mono text-brand">compactOutput: true</code> on supported actors to trim payload size by 80–95%.</li>
+          <li><strong class="text-text">No cookie bans:</strong> Public endpoints only — autonomous agent loops never trip session locks.</li>
+          <li><strong class="text-text">Machine-readable specs:</strong> Agents can inspect <a href="/llms-full.txt" class="text-link">/llms-full.txt</a> and <a href="/pricing.md" class="text-link">/pricing.md</a> directly.</li>
+        </ul>
+      </div>
+      <div class="panel overflow-hidden">
+        <div class="flex items-center justify-between border-b border-line bg-raised/40 px-4 py-2.5">
+          <span class="label">claude_desktop_config.json / .cursor/mcp.json</span>
+        </div>
+        <pre class="code overflow-x-auto p-5 text-xs"><code>{mcpSnippet}</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap py-12">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <h2 class="h-section">{agentActors.length} MCP &amp; agent-ready scrapers</h2>
+        <p class="mt-2 max-w-2xl text-[0.9375rem] text-muted">
+          Sorted by 30-day production volume. Click any scraper for its individual MCP config, input schema, and output fields.
+        </p>
+      </div>
+      <a href="/scrapers/" class="btn btn-secondary">All {allActors.length} scrapers</a>
+    </div>
+    <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {agentActors.map((actor) => <ScraperCard actor={actor} />)}
+    </ul>
+  </section>
+
+  <section class="wrap py-12">
+    <h2 class="h-section">Frequently asked questions</h2>
+    <div class="mt-6 border-y border-line">
+      {faqs.map((f) => (
+        <details class="group border-b border-line py-4 last:border-b-0">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 text-[0.9375rem] font-medium">
+            {f.q}
+            <span class="text-faint transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3 max-w-2xl text-[0.9375rem] leading-relaxed text-muted">{f.a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+</Base>

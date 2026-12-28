@@ -6,6 +6,10 @@ export type PlatformId =
   | "facebook"
   | "tiktok"
   | "reddit"
+  | "youtube"
+  | "threads"
+  | "amazon"
+  | "jobs"
   | "other";
 
 /** An input parameter, normalized from the actor's input schema. */

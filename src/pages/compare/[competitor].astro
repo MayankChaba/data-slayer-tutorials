@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import JsonLd from "../../components/JsonLd.astro";
-import { site } from "../../lib/site";
+import { site, apifyProfileUrl } from "../../lib/site";
 import { getTotals } from "../../lib/actors";
 import { formatUsd } from "../../lib/format";
 import { COMPETITORS, type Competitor } from "../../lib/competitors";
@@ -102,8 +102,9 @@ const title = `${competitor.name} alternative — ${site.wordmark}`;
           {totals.count} prebuilt scrapers, priced per result from {fromPrice} per 1,000.
         </p>
         <div class="mt-8 flex flex-wrap gap-3">
-          <a href="/scrapers/" class="btn btn-primary">Browse scrapers</a>
-          <a href={competitor.url} target="_blank" rel="noopener" class="btn btn-secondary">{competitor.name} ↗</a>
+          <a href={apifyProfileUrl({ medium: "compare", campaign: competitor.slug })} target="_blank" rel="noopener" class="btn btn-primary">Try Data Slayer on Apify ↗</a>
+          <a href="/scrapers/" class="btn btn-secondary">Browse scrapers</a>
+          <a href="/mcp/" class="btn btn-secondary">MCP &amp; Agents</a>
         </div>
       </div>
     </div>

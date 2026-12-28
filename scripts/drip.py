@@ -240,9 +240,7 @@ def main() -> None:
 
     batch = pick(queue, due) if due > 0 else []
     if not batch:
-        write_health(state, queue, per_day, published=0, dry=True)
-        print("::warning::drip queue is empty - nothing to publish (see queue/health.json)")
-        print("nothing due - exiting")
+        print("drip queue is empty or nothing due - skipping without mutating queue/health.json")
         return
 
     os.makedirs(CONTENT, exist_ok=True)

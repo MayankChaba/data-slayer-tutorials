@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Instagram stories without login"
 description: "Capture Instagram Stories from any public profile before they disappear — no login. Get story media URLs, timestamps, stickers, mentions, music info…"
 slug: "scrape-instagram-stories-without-login"
-canonical_url: "/resources/scrape-instagram-stories-without-login/"
 date: "2026-10-02"
 tags: ["instagram", "how-to", "social media manager"]
 target_keyword: "scrape instagram stories without login"
@@ -15,10 +14,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "c938b0477b994c87"
 neuronwriter_score: 87
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Instagram stories data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Instagram Stories Scraper · No Login closes.
-
-> **Instagram Stories Scraper · No Login** runs **16,774 times a month** on Apify.
 
 ## What you get
 
@@ -38,7 +36,7 @@ Go to [`data-slayer/instagram-stories-scraper`](https://apify.com/data-slayer/in
 ```json
 {
   "usernames": [
-    "nike"
+    "nba"
   ]
 }
 ```
@@ -49,14 +47,25 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `url` | `https://…/item/ABC123` | link back to the source |
-| `caption` | `"…"` | content analysis |
-| `engagement` | `…` | filter / sort / export |
-| `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
+| `creator_username` | `string` | Public handle that posted the story (from the upstream user.username). |
+| `creator_id` | `string` | Stable Instagram user id of the creator. |
+| `creator_full_name` | `string` | Structured field returned per record |
+| `creator_verified` | `boolean` | Structured field returned per record |
+| `creator_profile_pic_url` | `string` | Structured field returned per record |
+| `caption_text` | `string` | Story caption text when present. |
+| `media_url` | `string` | Direct media URL for the story (image or video). |
+| `story_type` | `string` | Structured field returned per record |
+| `thumbnail_url` | `string` | Structured field returned per record |
+| `story_link_url` | `string` | Target of the link sticker (swipe-up) when the story has one. |
+| `has_link` | `boolean` | Structured field returned per record |
+| `story_permalink` | `string` | Canonical https://www.instagram.com/stories/<user>/<id>/ URL. |
+
+*Plus 32 additional documented fields. See the full schema on [`/scrapers/instagram-stories-scraper/`](/scrapers/instagram-stories-scraper/).*
+
 
 ## Why scraping Instagram stories without getting blocked is hard in 2026
 

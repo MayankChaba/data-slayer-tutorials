@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Facebook page reviews without login"
 description: "Extract customer reviews from any Facebook page without login. Get review text, recommendation status, reviewer profiles, reaction counts, photos, and…"
 slug: "scrape-facebook-page-reviews-without-login"
-canonical_url: "/resources/scrape-facebook-page-reviews-without-login/"
 date: "2026-11-29"
 generated_at: "2026-11-01"
 tags: []
@@ -16,10 +15,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "null"
 neuronwriter_score: null
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Facebook page reviews data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Facebook Page Reviews Scraper · No Cookies closes.
-
-> **Facebook Page Reviews Scraper · No Cookies** runs **44 times a month** on Apify.
 
 ## What you get
 
@@ -33,18 +31,13 @@ Instead of building a scraper, you point **Facebook Page Reviews Scraper · No C
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/facebook-page-reviews`](https://apify.com/data-slayer/facebook-page-reviews?utm_source=github&utm_medium=use-case&utm_campaign=scrape-facebook-page-reviews-without-login) and click **Try for free**.
+Go to [`data-slayer/facebook-page-reviews`](https://apify.com/data-slayer/facebook-page-reviews?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-facebook-page-reviews-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
 {
-  "pageUrls": [
-    "https://www.facebook.com/McDonalds/reviews",
-    "https://www.facebook.com/Dominos/reviews",
-    "https://www.facebook.com/KFC/reviews",
-    "https://www.facebook.com/PizzaHut/reviews",
-    "https://www.facebook.com/Wendys/reviews"
-  ]
+  "pageUrls": [],
+  "maxItems": 1000
 }
 ```
 
@@ -54,14 +47,25 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `url` | `https://…/item/ABC123` | link back to the source |
-| `caption` | `"…"` | content analysis |
-| `engagement` | `…` | filter / sort / export |
-| `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
+| `type` | `string` | Structured field returned per record |
+| `post_id` | `string` | Structured field returned per record |
+| `id` | `string` | Structured field returned per record |
+| `story_id` | `string` | Structured field returned per record |
+| `recommend` | `boolean \| string` | Structured field returned per record |
+| `message` | `string` | Structured field returned per record |
+| `author` | `object` | Structured field returned per record |
+| `rating` | `number \| string` | Structured field returned per record |
+| `reactions_count` | `integer \| number \| string` | Structured field returned per record |
+| `comments_count` | `integer \| number \| string` | Structured field returned per record |
+| `share` | `integer \| number \| string` | Structured field returned per record |
+| `photos` | `array` | Structured field returned per record |
+
+*Plus 6 additional documented fields. See the full schema on [`/scrapers/facebook-page-reviews/`](/scrapers/facebook-page-reviews/).*
+
 
 ## Why scraping Facebook page reviews without getting blocked is hard in 2026
 
@@ -1221,7 +1225,7 @@ If you are a **social media manager**, this replaces the manual Facebook page re
 
 ## Try it now
 
-Ready to run it yourself? **[Open Facebook Page Reviews Scraper · No Cookies on Apify →](https://apify.com/data-slayer/facebook-page-reviews?utm_source=github&utm_medium=use-case&utm_campaign=scrape-facebook-page-reviews-without-login)**
+Ready to run it yourself? **[Open Facebook Page Reviews Scraper · No Cookies on Apify →](https://apify.com/data-slayer/facebook-page-reviews?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-facebook-page-reviews-without-login)**
 
 No login, no code. Free tier included.
 

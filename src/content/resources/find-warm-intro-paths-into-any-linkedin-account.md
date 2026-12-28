@@ -4,6 +4,9 @@ title: "Finding warm intro paths into any LinkedIn account"
 date: 2026-09-29 12:00:00 +0000
 description: "Stop cold-emailing targets you have connections to. Enter your team's LinkedIn profiles and your target accounts — get ranked warm-intro paths with the best connector to ask."
 categories: linkedin
+actor_slug: "linkedin-warm-path-finder"
+content_type: "how-to"
+updated: "2026-12-28"
 ---
 
 Cold outreach to a company you have zero connection with converts badly. The

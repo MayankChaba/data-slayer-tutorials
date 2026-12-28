@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Instagram email phone without login"
 description: "Find publicly listed email, phone, and WhatsApp contact details from Instagram profiles and up to two linked pages. Every deduplicated contact includes…"
 slug: "scrape-instagram-email-phone-without-login"
-canonical_url: "/resources/scrape-instagram-email-phone-without-login/"
 date: "2026-12-05"
 generated_at: "2026-12-01"
 tags: []
@@ -16,10 +15,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "af972eb4d3efef41"
 neuronwriter_score: 100
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Instagram email phone data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Instagram Public Contact Finder closes.
-
-> **Instagram Public Contact Finder** runs **36 times a month** on Apify.
 
 ## What you get
 
@@ -32,7 +30,7 @@ Instead of building a scraper, you point **Instagram Public Contact Finder** ([`
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/instagram-email-phone-scraper`](https://apify.com/data-slayer/instagram-email-phone-scraper?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-email-phone-without-login) and click **Try for free**.
+Go to [`data-slayer/instagram-email-phone-scraper`](https://apify.com/data-slayer/instagram-email-phone-scraper?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-email-phone-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
@@ -49,14 +47,25 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `url` | `https://…/item/ABC123` | link back to the source |
-| `caption` | `"…"` | content analysis |
-| `engagement` | `…` | filter / sort / export |
-| `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
+| `profileInput` | `string` | Structured field returned per record |
+| `username` | `string` | Structured field returned per record |
+| `profileUrl` | `string` | Structured field returned per record |
+| `displayName` | `string` | Structured field returned per record |
+| `biography` | `string` | Structured field returned per record |
+| `isPrivate` | `boolean` | Structured field returned per record |
+| `isVerified` | `boolean` | Structured field returned per record |
+| `externalUrl` | `string` | Structured field returned per record |
+| `status` | `string` | Structured field returned per record |
+| `outcome` | `string` | Structured field returned per record |
+| `contacts` | `array` | Structured field returned per record |
+| `contactCount` | `integer` | Structured field returned per record |
+
+*Plus 15 additional documented fields. See the full schema on [`/scrapers/instagram-email-phone-scraper/`](/scrapers/instagram-email-phone-scraper/).*
+
 
 ## Why scraping Instagram email phone without getting blocked is hard in 2026
 
@@ -532,7 +541,7 @@ If you are a **social media manager**, this replaces the manual Instagram email 
 
 ## Try it now
 
-Ready to run it yourself? **[Open Instagram Public Contact Finder on Apify →](https://apify.com/data-slayer/instagram-email-phone-scraper?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-email-phone-without-login)**
+Ready to run it yourself? **[Open Instagram Public Contact Finder on Apify →](https://apify.com/data-slayer/instagram-email-phone-scraper?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-email-phone-without-login)**
 
 No login, no code. Free tier included.
 

@@ -6,16 +6,17 @@ import ScraperCard from "../components/ScraperCard.astro";
 import RequestWindow from "../components/RequestWindow.astro";
 import PlatformLogo from "../components/PlatformLogo.astro";
 import JsonLd from "../components/JsonLd.astro";
-import { site } from "../lib/site";
-import { getActors, getTotals, getPlatformGroups, getFeaturedActors, getExampleInput } from "../lib/actors";
+import { site, apifyProfileUrl } from "../lib/site";
+import { getActors, getTotals, getPlatformGroups, getFeaturedActors, getExampleInput, getAgentReadyActors } from "../lib/actors";
 import { buildCodeSamples, buildRowShape } from "../lib/requests";
-import { formatCount, formatUsd, formatPercent } from "../lib/format";
+import { formatCount, formatUsd, formatPercent, formatDate } from "../lib/format";
 import { PLATFORM_CONTENT, type HubPlatformId } from "../lib/platformContent";
 import { graph, organizationSchema, websiteSchema, faqSchema } from "../lib/seo";
 
 const actors = getActors();
 const totals = getTotals();
-const groups = getPlatformGroups();
+const groups = getPlatformGroups().filter((g) => g.id !== "other");
+const agentReady = getAgentReadyActors(actors);
 const featured = getFeaturedActors(9);
 const featuredSlugs = featured.map((a) => a.slug);
 
@@ -29,7 +30,7 @@ const isHub = (id: string): id is HubPlatformId => id in PLATFORM_CONTENT;
 const hubHref = (id: string) =>
   isHub(id) ? `/${PLATFORM_CONTENT[id].slug}/` : `/scrapers/?platform=${id}`;
 
-const promises = ["No login or cookies needed", "Pay per result", "JSON, CSV or Excel"];
+const promises = ["No login or cookies needed", "Pay per result", "REST API + Apify MCP"];
 
 const steps = [
   {
@@ -56,18 +57,22 @@ const comparison = [
 ];
 
 const integrations = [
+  { name: "Apify MCP Server", note: "Claude, Cursor & ChatGPT" },
   { name: "REST API", note: "One POST request per run" },
   { name: "JavaScript client", note: "apify-client on npm" },
   { name: "Python client", note: "apify-client on PyPI" },
-  { name: "n8n", note: "Apify node" },
-  { name: "Make", note: "Apify app" },
-  { name: "Zapier", note: "Apify app" },
+  { name: "n8n", note: "Official Apify node" },
+  { name: "Make & Zapier", note: "No-code Apify apps" },
 ];
 
 const faqs = [
   {
-    q: "What is dataslayer?",
-    a: `${site.wordmark} is a catalog of ${totals.count} scraper APIs that return structured JSON from public social-media data across ${platformLabels.join(", ")}. Each scraper is an Apify actor: send one JSON request and read typed records back, paying per result.`,
+    q: "What is Data Slayer (dataslayer.dev)?",
+    a: `${site.wordmark} (${site.name}) is a catalog of ${totals.count} cookieless scraper APIs and Apify MCP tools that return structured JSON from public web and social data across ${platformLabels.join(", ")}. Each scraper runs on Apify: send one JSON request or connect via MCP, and pay per result.`,
+  },
+  {
+    q: "Can AI agents like Claude, Cursor, or ChatGPT call Data Slayer scrapers?",
+    a: `Yes. Every Data Slayer actor works with the official Apify MCP Server (@apify/actors-mcp-server), and ${agentReady.length} high-demand scrapers include opt-in compactOutput mode to shrink JSON payloads for LLM context windows.`,
   },
   {
     q: "Do I need a login or cookies to use the scrapers?",
@@ -83,11 +88,11 @@ const faqs = [
   },
   {
     q: "Which platforms are supported?",
-    a: `Instagram, LinkedIn, X (Twitter), Facebook, TikTok and Reddit, across ${totals.count} scrapers in total.`,
+    a: `${platformLabels.join(", ")}, across ${totals.count} production scrapers in total.`,
   },
   {
     q: "How do I get started?",
-    a: "Create an Apify account, copy your API token, then POST a JSON body to the scraper's run endpoint. The documentation walks through the whole loop in three steps.",
+    a: "Create a free Apify account, copy your API token, then POST a JSON body to the scraper's run endpoint or paste the MCP config into Claude Desktop or Cursor.",
   },
 ];
 ---
@@ -113,7 +118,8 @@ const faqs = [
           </p>
           <div class="mt-8 flex flex-wrap gap-3">
             <a href="/scrapers/" class="btn btn-primary">Browse all {totals.count} scrapers</a>
-            <a href={site.apifyProfileUrl} target="_blank" rel="noopener" class="btn btn-secondary">View on Apify</a>
+            <a href="/mcp/" class="btn btn-secondary">Connect via MCP</a>
+            <a href={apifyProfileUrl({ medium: "hero", campaign: "home_view_apify" })} target="_blank" rel="noopener" class="btn btn-secondary">View on Apify ↗</a>
           </div>
           <ul class="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium">
             {promises.map((promise) => (
@@ -153,7 +159,7 @@ const faqs = [
         { value: `from ${fromPrice}`, label: "per 1,000 results" },
       ]}
     />
-    <p class="label mt-3">Live figures from Apify's public API, refreshed every hour.</p>
+    <p class="label mt-3">Live figures synced from Apify's public API (updated {formatDate(totals.generatedAt) ?? totals.generatedAt.slice(0, 10)}).</p>
   </section>
 
   <!-- Platform hubs -->
@@ -314,7 +320,8 @@ const faqs = [
         </p>
         <div class="mt-8 flex flex-wrap gap-3">
           <a href="/scrapers/" class="btn btn-primary">Browse all {totals.count} scrapers</a>
-          <a href={site.apifyProfileUrl} target="_blank" rel="noopener" class="btn btn-secondary">Open {site.wordmark} on Apify</a>
+          <a href="/mcp/" class="btn btn-secondary">Connect via MCP</a>
+          <a href={apifyProfileUrl({ medium: "home_footer_cta", campaign: "find_scraper" })} target="_blank" rel="noopener" class="btn btn-secondary">Open {site.wordmark} on Apify ↗</a>
         </div>
       </div>
     </div>

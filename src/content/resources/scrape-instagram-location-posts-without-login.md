@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Instagram location posts without login"
 description: "Extract Instagram posts tagged at any location — no login. Get captions, hashtags, likes, comments, GPS coordinates, street addresses, author profiles…"
 slug: "scrape-instagram-location-posts-without-login"
-canonical_url: "/resources/scrape-instagram-location-posts-without-login/"
 date: "2026-12-03"
 generated_at: "2026-12-01"
 tags: []
@@ -16,10 +15,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "c86dd48a50c72574"
 neuronwriter_score: 99
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Instagram location posts data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Instagram Location Posts Scraper · No Login closes.
-
-> **Instagram Location Posts Scraper · No Login** runs **41 times a month** on Apify.
 
 ## What you get
 
@@ -33,7 +31,7 @@ Instead of building a scraper, you point **Instagram Location Posts Scraper · N
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/instagram-location-posts`](https://apify.com/data-slayer/instagram-location-posts?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-location-posts-without-login) and click **Try for free**.
+Go to [`data-slayer/instagram-location-posts`](https://apify.com/data-slayer/instagram-location-posts?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-location-posts-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
@@ -48,11 +46,6 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
-
-| Field | Example | Use it for |
-|---|---|---|
-| `per post` | `…` | filter / sort / export |
 
 ## Why scraping Instagram location posts without getting blocked is hard in 2026
 
@@ -429,7 +422,7 @@ If you are a **social media manager**, this replaces the manual Instagram locati
 
 ## Try it now
 
-Ready to run it yourself? **[Open Instagram Location Posts Scraper · No Login on Apify →](https://apify.com/data-slayer/instagram-location-posts?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-location-posts-without-login)**
+Ready to run it yourself? **[Open Instagram Location Posts Scraper · No Login on Apify →](https://apify.com/data-slayer/instagram-location-posts?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-location-posts-without-login)**
 
 No login, no code. Free tier included.
 

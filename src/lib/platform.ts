@@ -3,15 +3,12 @@ import type { PlatformId } from "./types";
 /**
  * Per-platform visual metadata for the dark theme: a readable tint (for card
  * price strips and dots), the Font Awesome brand icon, and the tile background.
- * Instagram/TikTok carry brand gradients; the rest are flat brand colours.
  */
 export interface PlatformVisual {
   tint: string;
   icon: string;
   background: string;
-  /** Icon size as a fraction of the tile. */
   scale: number;
-  /** TikTok-style two-colour offset glyphs. */
   offsets?: [string, string];
 }
 
@@ -53,6 +50,30 @@ export const PLATFORM_VISUAL: Record<PlatformId, PlatformVisual> = {
     icon: "fa6-brands:reddit-alien",
     background: "#ff4500",
     scale: 0.6,
+  },
+  youtube: {
+    tint: "var(--color-youtube)",
+    icon: "fa6-brands:youtube",
+    background: "#ff0000",
+    scale: 0.56,
+  },
+  threads: {
+    tint: "var(--color-threads)",
+    icon: "fa6-brands:threads",
+    background: "#101010",
+    scale: 0.56,
+  },
+  amazon: {
+    tint: "var(--color-amazon)",
+    icon: "fa6-brands:amazon",
+    background: "#ff9900",
+    scale: 0.56,
+  },
+  jobs: {
+    tint: "var(--color-jobs)",
+    icon: "fa6-solid:briefcase",
+    background: "#2563eb",
+    scale: 0.52,
   },
   other: {
     tint: "var(--color-other)",

@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Facebook marketplace without login"
 description: "Extract detailed Facebook Marketplace listing data without login. Get title, price, condition, location (with coordinates), seller details, delivery…"
 slug: "scrape-facebook-marketplace-without-login"
-canonical_url: "/resources/scrape-facebook-marketplace-without-login/"
 date: "2026-11-03"
 generated_at: "2026-11-01"
 tags: []
@@ -16,10 +15,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "ce2a48aa58e64928"
 neuronwriter_score: 88
 status: "published"
+updated: "2026-12-28"
 ---
-Pulling Facebook marketplace data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a ecommerce operator, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Facebook Marketplace Listing Scraper · No Cookies closes.
-
-> **Facebook Marketplace Listing Scraper · No Cookies** runs **700 times a month** on Apify.
+Pulling Facebook marketplace data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For an ecommerce operator, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Facebook Marketplace Listing Scraper · No Cookies closes.
 
 ## What you get
 
@@ -33,29 +31,40 @@ Instead of building a scraper, you point **Facebook Marketplace Listing Scraper 
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/facebook-marketplace-details`](https://apify.com/data-slayer/facebook-marketplace-details?utm_source=github&utm_medium=use-case&utm_campaign=scrape-facebook-marketplace-without-login) and click **Try for free**.
+Go to [`data-slayer/facebook-marketplace-details`](https://apify.com/data-slayer/facebook-marketplace-details?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-facebook-marketplace-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
 {
-  "searchQuery": "road bike"
+  "listingId": "1656586118821988"
 }
 ```
 
 **3. Run it**
-Click **Start**. A typical run finishes in under a minute and returns one row per marketplace.
+Click **Start**. A typical run finishes in under a minute and returns one row per listing.
 
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `url` | `https://…/item/ABC123` | link back to the source |
-| `caption` | `"…"` | content analysis |
-| `engagement` | `…` | filter / sort / export |
-| `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
+| `id` | `string` | Numeric Facebook Marketplace listing id (same id as in the item URL). |
+| `marketplace_listing_title` | `string` | Structured field returned per record |
+| `base_marketplace_listing_title` | `string` | Structured field returned per record |
+| `custom_title` | `string` | Structured field returned per record |
+| `listing_price` | `object` | Structured price object: amount (string), currency (ISO code), and human-formatted amount when present. |
+| `strikethrough_price` | `object` | Structured field returned per record |
+| `condition` | `string` | Structured field returned per record |
+| `attribute_data` | `array` | Category-specific attributes (e.g. Condition, Bicycle type, Material) as {attribute_name, value, label}. |
+| `redacted_description` | `object` | Listing description object; the text lives at redacted_description.text. |
+| `location_text` | `object` | Human-readable location; the text lives at location_text.text. |
+| `location` | `object` | Geographic coordinates (latitude, longitude) and, when present, reverse-geocode details. |
+| `item_location` | `object` | Structured field returned per record |
+
+*Plus 21 additional documented fields. See the full schema on [`/scrapers/facebook-marketplace-details/`](/scrapers/facebook-marketplace-details/).*
+
 
 ## Why scraping Facebook marketplace without getting blocked is hard in 2026
 
@@ -391,7 +400,7 @@ If you are a **ecommerce operator**, this replaces the manual Facebook marketpla
 
 ## Try it now
 
-Ready to run it yourself? **[Open Facebook Marketplace Listing Scraper · No Cookies on Apify →](https://apify.com/data-slayer/facebook-marketplace-details?utm_source=github&utm_medium=use-case&utm_campaign=scrape-facebook-marketplace-without-login)**
+Ready to run it yourself? **[Open Facebook Marketplace Listing Scraper · No Cookies on Apify →](https://apify.com/data-slayer/facebook-marketplace-details?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-facebook-marketplace-without-login)**
 
 No login, no code. Free tier included.
 

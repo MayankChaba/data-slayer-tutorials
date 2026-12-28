@@ -17,9 +17,12 @@ export function organizationSchema() {
     "@type": "Organization",
     "@id": `${site.url}/#organization`,
     name: site.publisher,
+    alternateName: ["DataSlayer Apify", "data-slayer"],
+    description:
+      "Data Slayer publishes cookieless social media and web data scraper APIs and Apify MCP tools on Apify Store (distinct from dataslayer.ai marketing ETL and dataslayer.org browser extension).",
     url: site.url,
     logo: `${site.url}/favicon.svg`,
-    sameAs: [site.apifyProfileUrl],
+    sameAs: [site.apifyProfileUrl, site.githubRepoUrl],
   };
 }
 
@@ -27,7 +30,7 @@ export function websiteSchema() {
   return {
     "@type": "WebSite",
     "@id": `${site.url}/#website`,
-    name: site.wordmark,
+    name: `${site.wordmark} (${site.name})`,
     url: site.url,
     description: site.description,
     publisher: { "@id": `${site.url}/#organization` },
@@ -66,7 +69,25 @@ export function softwareAppSchema(actor: Actor) {
     operatingSystem: "Any",
     description: actor.description,
     url: abs(`/scrapers/${actor.slug}/`),
-    offers: price !== null ? { "@type": "Offer", price, priceCurrency: "USD" } : undefined,
+    sameAs: actor.apifyUrl,
+    offers:
+      price !== null
+        ? {
+            "@type": "Offer",
+            price,
+            priceCurrency: "USD",
+            priceSpecification: {
+              "@type": "UnitPriceSpecification",
+              price,
+              priceCurrency: "USD",
+              referenceQuantity: {
+                "@type": "QuantitativeValue",
+                value: 1000,
+                unitText: "results",
+              },
+            },
+          }
+        : undefined,
     isPartOf: { "@id": `${site.url}/#organization` },
   };
 }

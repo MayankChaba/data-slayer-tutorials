@@ -39,7 +39,12 @@ const PLATFORM_PREFIXES = [
   "reddit",
   "youtube",
   "threads",
+  "amazon",
+  "jobs",
 ];
+
+/** Internal / maintenance / test actors that must never appear in the public catalog. */
+const EXCLUDED_ACTORS = new Set(["no-actor"]);
 
 /** Keys whose values are redacted before a sample result is cached. */
 const PII_KEY = /(email|phone|contact|token|secret|password|api[_-]?key)/i;
@@ -73,13 +78,17 @@ async function readToken() {
 /** GET a JSON endpoint with bounded retries on 429/5xx and transient network errors. */
 async function fetchJson(path, token) {
   const url = new URL(`${API}${path}`);
-  url.searchParams.set("token", token);
   let lastStatus = 0;
 
   for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt += 1) {
     let response;
     try {
-      response = await fetch(url, { headers: { accept: "application/json" } });
+      response = await fetch(url, {
+        headers: {
+          accept: "application/json",
+          authorization: `Bearer ${token}`,
+        },
+      });
     } catch (error) {
       lastStatus = 0;
       if (attempt === MAX_ATTEMPTS - 1) {
@@ -121,7 +130,7 @@ function round(value, decimals = 4) {
 function platformOf(apifyName) {
   const name = apifyName.toLowerCase();
   for (const platform of PLATFORM_PREFIXES) {
-    if (name.startsWith(`${platform}-`)) return platform;
+    if (name === platform || name.startsWith(`${platform}-`)) return platform;
   }
   return "other";
 }
@@ -335,6 +344,9 @@ async function fetchObservedFields(actorId, sampleOutput, token) {
 async function buildActor(listItem, token) {
   const id = listItem.id;
   const detail = (await fetchJson(`/acts/${id}`, token))?.data ?? {};
+  if (detail.isPublic === false || detail.isDeprecated === true) {
+    return null;
+  }
   const build = (await fetchJson(`/acts/${id}/builds/default`, token))?.data ?? null;
   const sampleOutput = await fetchSampleOutput(id, token);
 
@@ -398,7 +410,10 @@ async function main() {
   const token = await readToken();
   const list = await fetchJson("/acts?my=1&limit=400", token);
   const listItems = (list?.data?.items ?? []).filter(
-    (item) => item?.username === USERNAME && item?.isPublic !== false,
+    (item) =>
+      item?.username === USERNAME &&
+      item?.isPublic !== false &&
+      !EXCLUDED_ACTORS.has(item?.name),
   );
   if (listItems.length === 0) {
     throw new Error(`No public actors found for "${USERNAME}".`);
@@ -414,7 +429,8 @@ async function main() {
       const item = listItems[cursor];
       cursor += 1;
       try {
-        actors.push(await buildActor(item, token));
+        const built = await buildActor(item, token);
+        if (built) actors.push(built);
       } catch (error) {
         failures += 1;
         console.error(`\n  ! ${item.name}: ${error.message}`);

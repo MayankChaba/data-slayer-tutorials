@@ -1,0 +1,5338 @@
+[
+  {
+    "from": "/playbooks/export-facebook-group-posts-to-csv",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-group-posts-to-csv/",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-group-posts-to-csv",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-group-posts-to-csv/",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-group-posts-scraper",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-group-posts-scraper/",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/resources/facebook-group-posts-scraper",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/resources/facebook-group-posts-scraper/",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-group-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-group-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-group-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-group-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-group-posts-api-alternative",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-group-posts-api-alternative/",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/resources/facebook-group-posts-api-alternative",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/resources/facebook-group-posts-api-alternative/",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-group-posts-data",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-group-posts-data/",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-group-posts-data",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-group-posts-data/",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-group-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-group-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/resources/facebook-group-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/resources/facebook-group-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-group-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-marketplace-to-csv",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-marketplace-to-csv/",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-marketplace-to-csv",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-marketplace-to-csv/",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-marketplace-scraper",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-marketplace-scraper/",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/resources/facebook-marketplace-scraper",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/resources/facebook-marketplace-scraper/",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-marketplace-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-marketplace-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-marketplace-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-marketplace-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-marketplace-api-alternative",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-marketplace-api-alternative/",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/resources/facebook-marketplace-api-alternative",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/resources/facebook-marketplace-api-alternative/",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-marketplace-data",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-marketplace-data/",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-marketplace-data",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-marketplace-data/",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/playbooks/find-product-and-pricing-data-on-facebook-for-ecommerce-operators",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/playbooks/find-product-and-pricing-data-on-facebook-for-ecommerce-operators/",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/resources/find-product-and-pricing-data-on-facebook-for-ecommerce-operators",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/resources/find-product-and-pricing-data-on-facebook-for-ecommerce-operators/",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-marketplace-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-marketplace-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/resources/facebook-marketplace-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/resources/facebook-marketplace-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-marketplace-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-page-to-csv",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-page-to-csv/",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-page-to-csv",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-page-to-csv/",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-scraper",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-scraper/",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-scraper",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-scraper/",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-page-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-page-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-page-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-page-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-page-data",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-page-data/",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-page-data",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-page-data/",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-api-alternative",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-api-alternative/",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-api-alternative",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-api-alternative/",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-page-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-page-posts-to-csv",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-page-posts-to-csv/",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-page-posts-to-csv",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-page-posts-to-csv/",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-posts-scraper",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-posts-scraper/",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-posts-scraper",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-posts-scraper/",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-page-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-page-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-page-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-page-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-page-posts-data",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-page-posts-data/",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-page-posts-data",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-page-posts-data/",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-posts-api-alternative",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-posts-api-alternative/",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-posts-api-alternative",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-posts-api-alternative/",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/find-competitor-and-creator-content-on-facebook-for-social-media-managers",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/find-competitor-and-creator-content-on-facebook-for-social-media-managers/",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/resources/find-competitor-and-creator-content-on-facebook-for-social-media-managers",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/resources/find-competitor-and-creator-content-on-facebook-for-social-media-managers/",
+    "to": "/playbooks/scrape-facebook-page-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-page-reviews-to-csv",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-page-reviews-to-csv/",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-page-reviews-to-csv",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-page-reviews-to-csv/",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-reviews-scraper",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-reviews-scraper/",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-reviews-scraper",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-reviews-scraper/",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-page-reviews-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-page-reviews-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-page-reviews-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-page-reviews-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-reviews-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-reviews-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-reviews-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-reviews-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-reviews-api-alternative",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-page-reviews-api-alternative/",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-reviews-api-alternative",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/resources/facebook-page-reviews-api-alternative/",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-page-reviews-data",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-page-reviews-data/",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-page-reviews-data",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-page-reviews-data/",
+    "to": "/playbooks/scrape-facebook-page-reviews-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-post-scraper",
+    "to": "/playbooks/scrape-facebook-post-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-post-scraper/",
+    "to": "/playbooks/scrape-facebook-post-without-login/"
+  },
+  {
+    "from": "/resources/facebook-post-scraper",
+    "to": "/playbooks/scrape-facebook-post-without-login/"
+  },
+  {
+    "from": "/resources/facebook-post-scraper/",
+    "to": "/playbooks/scrape-facebook-post-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-post-api-alternative",
+    "to": "/playbooks/scrape-facebook-post-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-post-api-alternative/",
+    "to": "/playbooks/scrape-facebook-post-without-login/"
+  },
+  {
+    "from": "/resources/facebook-post-api-alternative",
+    "to": "/playbooks/scrape-facebook-post-without-login/"
+  },
+  {
+    "from": "/resources/facebook-post-api-alternative/",
+    "to": "/playbooks/scrape-facebook-post-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-events-to-csv",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-events-to-csv/",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-events-to-csv",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-events-to-csv/",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-events-scraper",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-events-scraper/",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/resources/facebook-events-scraper",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/resources/facebook-events-scraper/",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-events-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-events-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-events-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-events-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-events-api-alternative",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-events-api-alternative/",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/resources/facebook-events-api-alternative",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/resources/facebook-events-api-alternative/",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-events-data",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-events-data/",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-events-data",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-events-data/",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-events-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-events-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/resources/facebook-events-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/resources/facebook-events-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-events-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-pages-to-csv",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-pages-to-csv/",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-pages-to-csv",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-pages-to-csv/",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-pages-scraper",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-pages-scraper/",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/resources/facebook-pages-scraper",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/resources/facebook-pages-scraper/",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-pages-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-pages-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-pages-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-pages-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-pages-api-alternative",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-pages-api-alternative/",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/resources/facebook-pages-api-alternative",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/resources/facebook-pages-api-alternative/",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-pages-data",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-pages-data/",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-pages-data",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-pages-data/",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-pages-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-pages-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/resources/facebook-pages-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/resources/facebook-pages-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/playbooks/find-buying-signal-contacts-on-facebook-for-lead-gen-marketers",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/playbooks/find-buying-signal-contacts-on-facebook-for-lead-gen-marketers/",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/resources/find-buying-signal-contacts-on-facebook-for-lead-gen-marketers",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/resources/find-buying-signal-contacts-on-facebook-for-lead-gen-marketers/",
+    "to": "/playbooks/scrape-facebook-pages-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-people-to-csv",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/playbooks/export-facebook-people-to-csv/",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-people-to-csv",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/resources/export-facebook-people-to-csv/",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-people-scraper",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-people-scraper/",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/resources/facebook-people-scraper",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/resources/facebook-people-scraper/",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-people-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-facebook-people-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-people-without-getting-blocked",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-facebook-people-without-getting-blocked/",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-people-api-alternative",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-people-api-alternative/",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/resources/facebook-people-api-alternative",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/resources/facebook-people-api-alternative/",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-people-data",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-facebook-people-data/",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-people-data",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-facebook-people-data/",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-people-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/blogs/facebook-people-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/resources/facebook-people-data-extraction-tool",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/resources/facebook-people-data-extraction-tool/",
+    "to": "/playbooks/scrape-facebook-people-without-login/"
+  },
+  {
+    "from": "/playbooks/scrape-instagram-comments-required-without-login",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/scrape-instagram-comments-required-without-login/",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/resources/scrape-instagram-comments-required-without-login",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/resources/scrape-instagram-comments-required-without-login/",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-comments-required-to-csv",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-comments-required-to-csv/",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-comments-required-to-csv",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-comments-required-to-csv/",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-comments-required-scraper",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-comments-required-scraper/",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/resources/instagram-comments-required-scraper",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/resources/instagram-comments-required-scraper/",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-comments-required-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-comments-required-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-comments-required-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-comments-required-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-comments-required-data",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-comments-required-data/",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-comments-required-data",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-comments-required-data/",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-comments-required-api-alternative",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-comments-required-api-alternative/",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/resources/instagram-comments-required-api-alternative",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/resources/instagram-comments-required-api-alternative/",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-comments-required-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-comments-required-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/resources/instagram-comments-required-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/resources/instagram-comments-required-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-email-phone-to-csv",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-email-phone-to-csv/",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-email-phone-to-csv",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-email-phone-to-csv/",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-email-phone-scraper",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-email-phone-scraper/",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/resources/instagram-email-phone-scraper",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/resources/instagram-email-phone-scraper/",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-email-phone-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-email-phone-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-email-phone-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-email-phone-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-email-phone-data",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-email-phone-data/",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-email-phone-data",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-email-phone-data/",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-email-phone-api-alternative",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-email-phone-api-alternative/",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/resources/instagram-email-phone-api-alternative",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/resources/instagram-email-phone-api-alternative/",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-email-phone-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-email-phone-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/resources/instagram-email-phone-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/resources/instagram-email-phone-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-email-phone-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-followers-to-csv",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-followers-to-csv/",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-followers-to-csv",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-followers-to-csv/",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-followers-scraper",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-followers-scraper/",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/resources/instagram-followers-scraper",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/resources/instagram-followers-scraper/",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-followers-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-followers-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-followers-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-followers-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-followers-api-alternative",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-followers-api-alternative/",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/resources/instagram-followers-api-alternative",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/resources/instagram-followers-api-alternative/",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-followers-data",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-followers-data/",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-followers-data",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-followers-data/",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-followers-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-followers-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/resources/instagram-followers-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/resources/instagram-followers-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-following-to-csv",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-following-to-csv/",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-following-to-csv",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-following-to-csv/",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-following-scraper",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-following-scraper/",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/resources/instagram-following-scraper",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/resources/instagram-following-scraper/",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-following-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-following-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-following-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-following-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-following-api-alternative",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-following-api-alternative/",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/resources/instagram-following-api-alternative",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/resources/instagram-following-api-alternative/",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-following-data",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-following-data/",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-following-data",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-following-data/",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-following-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-following-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/resources/instagram-following-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/resources/instagram-following-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-following-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-hashtag-posts-reels-to-csv",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-hashtag-posts-reels-to-csv/",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-hashtag-posts-reels-to-csv",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-hashtag-posts-reels-to-csv/",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-hashtag-posts-reels-scraper",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-hashtag-posts-reels-scraper/",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-hashtag-posts-reels-scraper",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-hashtag-posts-reels-scraper/",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-hashtag-posts-reels-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-hashtag-posts-reels-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-hashtag-posts-reels-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-hashtag-posts-reels-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-hashtag-posts-reels-api-alternative",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-hashtag-posts-reels-api-alternative/",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-hashtag-posts-reels-api-alternative",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-hashtag-posts-reels-api-alternative/",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-hashtag-posts-reels-data",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-hashtag-posts-reels-data/",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-hashtag-posts-reels-data",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-hashtag-posts-reels-data/",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-hashtag-posts-reels-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-hashtag-posts-reels-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-hashtag-posts-reels-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-hashtag-posts-reels-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-hashtag-posts-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/scrape-instagram-hashtags-required-without-login",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/playbooks/scrape-instagram-hashtags-required-without-login/",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/resources/scrape-instagram-hashtags-required-without-login",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/resources/scrape-instagram-hashtags-required-without-login/",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-hashtags-required-to-csv",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-hashtags-required-to-csv/",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-hashtags-required-to-csv",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-hashtags-required-to-csv/",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-hashtags-required-scraper",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-hashtags-required-scraper/",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/resources/instagram-hashtags-required-scraper",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/resources/instagram-hashtags-required-scraper/",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-hashtags-required-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-hashtags-required-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-hashtags-required-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-hashtags-required-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-hashtags-required-data",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-hashtags-required-data/",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-hashtags-required-data",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-hashtags-required-data/",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-hashtags-required-api-alternative",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-hashtags-required-api-alternative/",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/resources/instagram-hashtags-required-api-alternative",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/resources/instagram-hashtags-required-api-alternative/",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-hashtags-required-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-hashtags-required-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/resources/instagram-hashtags-required-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/resources/instagram-hashtags-required-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-hashtags-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-highlights-to-csv",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-highlights-to-csv/",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-highlights-to-csv",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-highlights-to-csv/",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-highlights-scraper",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-highlights-scraper/",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/resources/instagram-highlights-scraper",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/resources/instagram-highlights-scraper/",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-highlights-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-highlights-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-highlights-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-highlights-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-highlights-data",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-highlights-data/",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-highlights-data",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-highlights-data/",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-highlights-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-highlights-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/resources/instagram-highlights-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/resources/instagram-highlights-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-highlights-api-alternative",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-highlights-api-alternative/",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/resources/instagram-highlights-api-alternative",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/resources/instagram-highlights-api-alternative/",
+    "to": "/playbooks/scrape-instagram-highlights-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-keyword-posts-to-csv",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-keyword-posts-to-csv/",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-keyword-posts-to-csv",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-keyword-posts-to-csv/",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-keyword-posts-scraper",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-keyword-posts-scraper/",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-keyword-posts-scraper",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-keyword-posts-scraper/",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-keyword-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-keyword-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-keyword-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-keyword-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-keyword-posts-data",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-keyword-posts-data/",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-keyword-posts-data",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-keyword-posts-data/",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-keyword-posts-api-alternative",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-keyword-posts-api-alternative/",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-keyword-posts-api-alternative",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-keyword-posts-api-alternative/",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-keyword-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-keyword-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-keyword-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-keyword-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-keyword-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-likes-to-csv",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-likes-to-csv/",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-likes-to-csv",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-likes-to-csv/",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-likes-scraper",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-likes-scraper/",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/resources/instagram-likes-scraper",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/resources/instagram-likes-scraper/",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-likes-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-likes-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-likes-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-likes-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-likes-data",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-likes-data/",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-likes-data",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-likes-data/",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-likes-api-alternative",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-likes-api-alternative/",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/resources/instagram-likes-api-alternative",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/resources/instagram-likes-api-alternative/",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-likes-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-likes-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/resources/instagram-likes-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/resources/instagram-likes-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-likes-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-location-posts-to-csv",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-location-posts-to-csv/",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-location-posts-to-csv",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-location-posts-to-csv/",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-location-posts-scraper",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-location-posts-scraper/",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-location-posts-scraper",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-location-posts-scraper/",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-location-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-location-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-location-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-location-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-location-posts-data",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-location-posts-data/",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-location-posts-data",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-location-posts-data/",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-location-posts-api-alternative",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-location-posts-api-alternative/",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-location-posts-api-alternative",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-location-posts-api-alternative/",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-location-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-location-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-location-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-location-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-location-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-post-to-csv",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/playbooks/export-instagram-post-to-csv/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/export-instagram-post-to-csv",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/export-instagram-post-to-csv/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/playbooks/find-competitor-and-creator-content-on-instagram-for-social-media-managers",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/playbooks/find-competitor-and-creator-content-on-instagram-for-social-media-managers/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/find-competitor-and-creator-content-on-instagram-for-social-media-managers",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/find-competitor-and-creator-content-on-instagram-for-social-media-managers/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-post-data",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-post-data/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-post-data",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-post-data/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-post-without-getting-blocked",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-post-without-getting-blocked/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-post-without-getting-blocked",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-post-without-getting-blocked/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-reel-analytics-without-getting-blocked",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-reel-analytics-without-getting-blocked/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-reel-analytics-without-getting-blocked",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-reel-analytics-without-getting-blocked/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/blogs/instagram-post-api-alternative",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/blogs/instagram-post-api-alternative/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/instagram-post-api-alternative",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/instagram-post-api-alternative/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/blogs/instagram-post-data-extraction-tool",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/blogs/instagram-post-data-extraction-tool/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/instagram-post-data-extraction-tool",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/instagram-post-data-extraction-tool/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/blogs/instagram-post-scraper",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/blogs/instagram-post-scraper/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/instagram-post-scraper",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/instagram-post-scraper/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/blogs/instagram-reel-analytics-scraper",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/blogs/instagram-reel-analytics-scraper/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/instagram-reel-analytics-scraper",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/instagram-reel-analytics-scraper/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/playbooks/scrape-instagram-post-without-login",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/playbooks/scrape-instagram-post-without-login/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/scrape-instagram-post-without-login",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/resources/scrape-instagram-post-without-login/",
+    "to": "/playbooks/instagram-post-and-reel-analytics-by-url/"
+  },
+  {
+    "from": "/playbooks/export-instagram-posts-to-csv",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-posts-to-csv/",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-posts-to-csv",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-posts-to-csv/",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-posts-scraper",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-posts-scraper/",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-posts-scraper",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-posts-scraper/",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-posts-data",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-posts-data/",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-posts-data",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-posts-data/",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-posts-api-alternative",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-posts-api-alternative/",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-posts-api-alternative",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-posts-api-alternative/",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-profile-reels-to-csv",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-profile-reels-to-csv/",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-profile-reels-to-csv",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-profile-reels-to-csv/",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-profile-reels-scraper",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-profile-reels-scraper/",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-profile-reels-scraper",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-profile-reels-scraper/",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-profile-reels-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-profile-reels-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-profile-reels-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-profile-reels-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-profile-reels-data",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-profile-reels-data/",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-profile-reels-data",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-profile-reels-data/",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-profile-reels-api-alternative",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-profile-reels-api-alternative/",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-profile-reels-api-alternative",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-profile-reels-api-alternative/",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-profile-reels-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-profile-reels-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-profile-reels-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-profile-reels-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-profile-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-reposts-to-csv",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-reposts-to-csv/",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-reposts-to-csv",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-reposts-to-csv/",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-reposts-scraper",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-reposts-scraper/",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-reposts-scraper",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-reposts-scraper/",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-reposts-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-reposts-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-reposts-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-reposts-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-reposts-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-reposts-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-reposts-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-reposts-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-reposts-api-alternative",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-reposts-api-alternative/",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-reposts-api-alternative",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-reposts-api-alternative/",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-reposts-data",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-reposts-data/",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-reposts-data",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-reposts-data/",
+    "to": "/playbooks/scrape-instagram-reposts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-reels-to-csv",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-reels-to-csv/",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-reels-to-csv",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-reels-to-csv/",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-reels-scraper",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-reels-scraper/",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-reels-scraper",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-reels-scraper/",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-reels-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-reels-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-reels-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-reels-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-reels-data",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-reels-data/",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-reels-data",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-reels-data/",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-reels-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-reels-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-reels-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-reels-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-reels-api-alternative",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-reels-api-alternative/",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-reels-api-alternative",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/resources/instagram-reels-api-alternative/",
+    "to": "/playbooks/scrape-instagram-reels-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-users-to-csv",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-users-to-csv/",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-users-to-csv",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-users-to-csv/",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-users-scraper",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-users-scraper/",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/resources/instagram-users-scraper",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/resources/instagram-users-scraper/",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-users-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-users-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-users-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-users-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-users-data",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-users-data/",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-users-data",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-users-data/",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-users-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-users-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/resources/instagram-users-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/resources/instagram-users-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-users-api-alternative",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-users-api-alternative/",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/resources/instagram-users-api-alternative",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/resources/instagram-users-api-alternative/",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/playbooks/find-buying-signal-contacts-on-instagram-for-lead-gen-marketers",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/playbooks/find-buying-signal-contacts-on-instagram-for-lead-gen-marketers/",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/resources/find-buying-signal-contacts-on-instagram-for-lead-gen-marketers",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/resources/find-buying-signal-contacts-on-instagram-for-lead-gen-marketers/",
+    "to": "/playbooks/scrape-instagram-users-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-stories-to-csv",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-stories-to-csv/",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-stories-to-csv",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-stories-to-csv/",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-stories-scraper",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-stories-scraper/",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/resources/instagram-stories-scraper",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/resources/instagram-stories-scraper/",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-stories-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-stories-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-stories-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-stories-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-stories-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-stories-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/resources/instagram-stories-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/resources/instagram-stories-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-stories-data",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-stories-data/",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-stories-data",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-stories-data/",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-stories-api-alternative",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-stories-api-alternative/",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/resources/instagram-stories-api-alternative",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/resources/instagram-stories-api-alternative/",
+    "to": "/playbooks/scrape-instagram-stories-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-tagged-posts-to-csv",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-tagged-posts-to-csv/",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-tagged-posts-to-csv",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-tagged-posts-to-csv/",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-tagged-posts-scraper",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-tagged-posts-scraper/",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-tagged-posts-scraper",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-tagged-posts-scraper/",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-tagged-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-tagged-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-tagged-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-tagged-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-tagged-posts-data",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-tagged-posts-data/",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-tagged-posts-data",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-tagged-posts-data/",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-tagged-posts-api-alternative",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-tagged-posts-api-alternative/",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-tagged-posts-api-alternative",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-tagged-posts-api-alternative/",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-tagged-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-tagged-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-tagged-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/resources/instagram-tagged-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-tagged-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-user-info-to-csv",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/playbooks/export-instagram-user-info-to-csv/",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-user-info-to-csv",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/resources/export-instagram-user-info-to-csv/",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-user-info-scraper",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-user-info-scraper/",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/resources/instagram-user-info-scraper",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/resources/instagram-user-info-scraper/",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-user-info-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-instagram-user-info-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-user-info-without-getting-blocked",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-instagram-user-info-without-getting-blocked/",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-user-info-data",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-instagram-user-info-data/",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-user-info-data",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-instagram-user-info-data/",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-user-info-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-user-info-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/resources/instagram-user-info-data-extraction-tool",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/resources/instagram-user-info-data-extraction-tool/",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-user-info-api-alternative",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/blogs/instagram-user-info-api-alternative/",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/resources/instagram-user-info-api-alternative",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/resources/instagram-user-info-api-alternative/",
+    "to": "/playbooks/scrape-instagram-user-info-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-audience-email-no-cookies-to-csv",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-audience-email-no-cookies-to-csv/",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-audience-email-no-cookies-to-csv",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-audience-email-no-cookies-to-csv/",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-audience-email-no-cookies-scraper",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-audience-email-no-cookies-scraper/",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-audience-email-no-cookies-scraper",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-audience-email-no-cookies-scraper/",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-audience-email-no-cookies-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-audience-email-no-cookies-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-audience-email-no-cookies-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-audience-email-no-cookies-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-audience-email-no-cookies-data",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-audience-email-no-cookies-data/",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-audience-email-no-cookies-data",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-audience-email-no-cookies-data/",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-audience-email-no-cookies-api-alternative",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-audience-email-no-cookies-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-audience-email-no-cookies-api-alternative",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-audience-email-no-cookies-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-audience-email-no-cookies-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-audience-email-no-cookies-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-audience-email-no-cookies-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-audience-email-no-cookies-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-audience-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-company-posts-to-csv",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-company-posts-to-csv/",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/resources/export-linkedin-company-posts-to-csv",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/resources/export-linkedin-company-posts-to-csv/",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-company-posts-data",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-company-posts-data/",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-company-posts-data",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-company-posts-data/",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-company-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-company-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-company-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-company-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/blogs/linkedin-company-posts-api-alternative",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/blogs/linkedin-company-posts-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/resources/linkedin-company-posts-api-alternative",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/resources/linkedin-company-posts-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/blogs/linkedin-company-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/blogs/linkedin-company-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/resources/linkedin-company-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/resources/linkedin-company-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/blogs/linkedin-company-posts-scraper",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/blogs/linkedin-company-posts-scraper/",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/resources/linkedin-company-posts-scraper",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/resources/linkedin-company-posts-scraper/",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/playbooks/scrape-linkedin-company-posts-without-login",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/playbooks/scrape-linkedin-company-posts-without-login/",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/resources/scrape-linkedin-company-posts-without-login",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/resources/scrape-linkedin-company-posts-without-login/",
+    "to": "/playbooks/scrape-linkedin-company-posts-without-cookies/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-company-to-csv",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-company-to-csv/",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-company-to-csv",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-company-to-csv/",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-company-scraper",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-company-scraper/",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-company-scraper",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-company-scraper/",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-company-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-company-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-company-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-company-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/playbooks/find-prospect-and-company-data-on-linkedin-for-sales-bd-leads",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/playbooks/find-prospect-and-company-data-on-linkedin-for-sales-bd-leads/",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/resources/find-prospect-and-company-data-on-linkedin-for-sales-bd-leads",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/resources/find-prospect-and-company-data-on-linkedin-for-sales-bd-leads/",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-company-api-alternative",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-company-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-company-api-alternative",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-company-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-company-data",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-company-data/",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-company-data",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-company-data/",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-company-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-company-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-company-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-company-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-company-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-people-to-csv",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-people-to-csv/",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-people-to-csv",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-people-to-csv/",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-people-scraper",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-people-scraper/",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-people-scraper",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-people-scraper/",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-people-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-people-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-people-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-people-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-people-data",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-people-data/",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-people-data",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-people-data/",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-people-api-alternative",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-people-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-people-api-alternative",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-people-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-people-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-people-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-people-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-people-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-people-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-post-analytics-to-csv",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-post-analytics-to-csv/",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-post-analytics-to-csv",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-post-analytics-to-csv/",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-analytics-scraper",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-analytics-scraper/",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-analytics-scraper",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-analytics-scraper/",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-post-analytics-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-post-analytics-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-post-analytics-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-post-analytics-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-analytics-api-alternative",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-analytics-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-analytics-api-alternative",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-analytics-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-analytics-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-analytics-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-analytics-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-analytics-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-post-analytics-data",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-post-analytics-data/",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-post-analytics-data",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-post-analytics-data/",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/playbooks/find-competitor-and-creator-content-on-linkedin-for-social-media-managers",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/playbooks/find-competitor-and-creator-content-on-linkedin-for-social-media-managers/",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/resources/find-competitor-and-creator-content-on-linkedin-for-social-media-managers",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/resources/find-competitor-and-creator-content-on-linkedin-for-social-media-managers/",
+    "to": "/playbooks/scrape-linkedin-post-analytics-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-post-comments-to-csv",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-post-comments-to-csv/",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-post-comments-to-csv",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-post-comments-to-csv/",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-comments-scraper",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-comments-scraper/",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-comments-scraper",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-comments-scraper/",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-post-comments-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-post-comments-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-post-comments-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-post-comments-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-comments-api-alternative",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-comments-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-comments-api-alternative",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-comments-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-post-comments-data",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-post-comments-data/",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-post-comments-data",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-post-comments-data/",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-comments-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-comments-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-comments-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-comments-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-post-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-post-engagers-email-no-cookies-to-csv",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-post-engagers-email-no-cookies-to-csv/",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-post-engagers-email-no-cookies-to-csv",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-post-engagers-email-no-cookies-to-csv/",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-engagers-email-no-cookies-scraper",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-engagers-email-no-cookies-scraper/",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-engagers-email-no-cookies-scraper",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-engagers-email-no-cookies-scraper/",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-post-engagers-email-no-cookies-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-post-engagers-email-no-cookies-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-post-engagers-email-no-cookies-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-post-engagers-email-no-cookies-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-post-engagers-email-no-cookies-data",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-post-engagers-email-no-cookies-data/",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-post-engagers-email-no-cookies-data",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-post-engagers-email-no-cookies-data/",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-engagers-email-no-cookies-api-alternative",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-engagers-email-no-cookies-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-engagers-email-no-cookies-api-alternative",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-engagers-email-no-cookies-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-engagers-email-no-cookies-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-engagers-email-no-cookies-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-engagers-email-no-cookies-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-engagers-email-no-cookies-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-post-engagers-email-no-cookies-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-post-reactions-to-csv",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-post-reactions-to-csv/",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-post-reactions-to-csv",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-post-reactions-to-csv/",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-reactions-scraper",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-reactions-scraper/",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-reactions-scraper",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-reactions-scraper/",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-post-reactions-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-post-reactions-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-post-reactions-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-post-reactions-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-post-reactions-data",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-post-reactions-data/",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-post-reactions-data",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-post-reactions-data/",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-reactions-api-alternative",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-reactions-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-reactions-api-alternative",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-reactions-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-reactions-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-reactions-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-reactions-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-reactions-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-post-reactions-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-post-reposts-to-csv",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-post-reposts-to-csv/",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-post-reposts-to-csv",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-post-reposts-to-csv/",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-reposts-scraper",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-reposts-scraper/",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-reposts-scraper",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-reposts-scraper/",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-post-reposts-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-post-reposts-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-post-reposts-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-post-reposts-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-post-reposts-data",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-post-reposts-data/",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-post-reposts-data",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-post-reposts-data/",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-reposts-api-alternative",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-reposts-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-reposts-api-alternative",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-reposts-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-reposts-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-post-reposts-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-reposts-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-post-reposts-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-post-reposts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-profile-posts-to-csv",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-profile-posts-to-csv/",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-profile-posts-to-csv",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-profile-posts-to-csv/",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-posts-scraper",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-posts-scraper/",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-profile-posts-scraper",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-profile-posts-scraper/",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-profile-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-profile-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-profile-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-profile-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-posts-api-alternative",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-posts-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-profile-posts-api-alternative",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-profile-posts-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-profile-posts-data",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-profile-posts-data/",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-profile-posts-data",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-profile-posts-data/",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-profile-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-profile-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-profile-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-profile-reactions-to-csv",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-profile-reactions-to-csv/",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-profile-reactions-to-csv",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/resources/export-linkedin-profile-reactions-to-csv/",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-reactions-scraper",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-reactions-scraper/",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-profile-reactions-scraper",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-profile-reactions-scraper/",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-profile-reactions-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-profile-reactions-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-profile-reactions-without-getting-blocked",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-profile-reactions-without-getting-blocked/",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-profile-reactions-data",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-profile-reactions-data/",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-profile-reactions-data",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-profile-reactions-data/",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-reactions-api-alternative",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-reactions-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-profile-reactions-api-alternative",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-profile-reactions-api-alternative/",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-reactions-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-reactions-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-profile-reactions-data-extraction-tool",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/resources/linkedin-profile-reactions-data-extraction-tool/",
+    "to": "/playbooks/scrape-linkedin-profile-reactions-without-login/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-profile-to-csv",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/playbooks/export-linkedin-profile-to-csv/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/export-linkedin-profile-to-csv",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/export-linkedin-profile-to-csv/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/playbooks/find-buying-signal-contacts-on-linkedin-for-lead-gen-marketers",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/playbooks/find-buying-signal-contacts-on-linkedin-for-lead-gen-marketers/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/find-buying-signal-contacts-on-linkedin-for-lead-gen-marketers",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/find-buying-signal-contacts-on-linkedin-for-lead-gen-marketers/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-profile-data",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/playbooks/how-to-get-linkedin-profile-data/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-profile-data",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/how-to-get-linkedin-profile-data/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-profile-without-getting-blocked",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-linkedin-profile-without-getting-blocked/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-profile-without-getting-blocked",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/how-to-scrape-linkedin-profile-without-getting-blocked/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-api-alternative",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-api-alternative/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/linkedin-profile-api-alternative",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/linkedin-profile-api-alternative/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-data-extraction-tool",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-data-extraction-tool/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/linkedin-profile-data-extraction-tool",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/linkedin-profile-data-extraction-tool/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-scraper",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/blogs/linkedin-profile-scraper/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/linkedin-profile-scraper",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/linkedin-profile-scraper/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/playbooks/scrape-linkedin-profile-without-login",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/playbooks/scrape-linkedin-profile-without-login/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/scrape-linkedin-profile-without-login",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/resources/scrape-linkedin-profile-without-login/",
+    "to": "/playbooks/refresh-your-crm-with-fresh-linkedin-profile-data/"
+  },
+  {
+    "from": "/playbooks/export-tiktok-comments-to-csv",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/export-tiktok-comments-to-csv/",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/resources/export-tiktok-comments-to-csv",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/resources/export-tiktok-comments-to-csv/",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-comments-scraper",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-comments-scraper/",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-comments-scraper",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-comments-scraper/",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-tiktok-comments-without-getting-blocked",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-tiktok-comments-without-getting-blocked/",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-tiktok-comments-without-getting-blocked",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-tiktok-comments-without-getting-blocked/",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-tiktok-comments-data",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-tiktok-comments-data/",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-tiktok-comments-data",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-tiktok-comments-data/",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-comments-api-alternative",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-comments-api-alternative/",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-comments-api-alternative",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-comments-api-alternative/",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-comments-data-extraction-tool",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-comments-data-extraction-tool/",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-comments-data-extraction-tool",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-comments-data-extraction-tool/",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/find-competitor-and-creator-content-on-tiktok-for-social-media-managers",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/find-competitor-and-creator-content-on-tiktok-for-social-media-managers/",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/resources/find-competitor-and-creator-content-on-tiktok-for-social-media-managers",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/resources/find-competitor-and-creator-content-on-tiktok-for-social-media-managers/",
+    "to": "/playbooks/scrape-tiktok-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/export-tiktok-followers-to-csv",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/export-tiktok-followers-to-csv/",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/resources/export-tiktok-followers-to-csv",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/resources/export-tiktok-followers-to-csv/",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-followers-scraper",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-followers-scraper/",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-followers-scraper",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-followers-scraper/",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-tiktok-followers-without-getting-blocked",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-tiktok-followers-without-getting-blocked/",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-tiktok-followers-without-getting-blocked",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-tiktok-followers-without-getting-blocked/",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-followers-api-alternative",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-followers-api-alternative/",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-followers-api-alternative",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-followers-api-alternative/",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-tiktok-followers-data",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-tiktok-followers-data/",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-tiktok-followers-data",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-tiktok-followers-data/",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-followers-data-extraction-tool",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-followers-data-extraction-tool/",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-followers-data-extraction-tool",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-followers-data-extraction-tool/",
+    "to": "/playbooks/scrape-tiktok-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/export-tiktok-popular-posts-to-csv",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-tiktok-popular-posts-to-csv/",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-tiktok-popular-posts-to-csv",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/resources/export-tiktok-popular-posts-to-csv/",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-popular-posts-scraper",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-popular-posts-scraper/",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-popular-posts-scraper",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-popular-posts-scraper/",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-tiktok-popular-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-tiktok-popular-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-tiktok-popular-posts-without-getting-blocked",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-tiktok-popular-posts-without-getting-blocked/",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-tiktok-popular-posts-data",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-tiktok-popular-posts-data/",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-tiktok-popular-posts-data",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-tiktok-popular-posts-data/",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-popular-posts-api-alternative",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-popular-posts-api-alternative/",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-popular-posts-api-alternative",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-popular-posts-api-alternative/",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-popular-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-popular-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-popular-posts-data-extraction-tool",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-popular-posts-data-extraction-tool/",
+    "to": "/playbooks/scrape-tiktok-popular-posts-without-login/"
+  },
+  {
+    "from": "/playbooks/export-tiktok-profile-to-csv",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/playbooks/export-tiktok-profile-to-csv/",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/resources/export-tiktok-profile-to-csv",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/resources/export-tiktok-profile-to-csv/",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-profile-scraper",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-profile-scraper/",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-profile-scraper",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-profile-scraper/",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-tiktok-profile-without-getting-blocked",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-tiktok-profile-without-getting-blocked/",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-tiktok-profile-without-getting-blocked",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-tiktok-profile-without-getting-blocked/",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-tiktok-profile-data",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-tiktok-profile-data/",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-tiktok-profile-data",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-tiktok-profile-data/",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-profile-api-alternative",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-profile-api-alternative/",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-profile-api-alternative",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-profile-api-alternative/",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-profile-data-extraction-tool",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/blogs/tiktok-profile-data-extraction-tool/",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-profile-data-extraction-tool",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/resources/tiktok-profile-data-extraction-tool/",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/playbooks/find-buying-signal-contacts-on-tiktok-for-lead-gen-marketers",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/playbooks/find-buying-signal-contacts-on-tiktok-for-lead-gen-marketers/",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/resources/find-buying-signal-contacts-on-tiktok-for-lead-gen-marketers",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/resources/find-buying-signal-contacts-on-tiktok-for-lead-gen-marketers/",
+    "to": "/playbooks/scrape-tiktok-profile-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-comments-to-csv",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-comments-to-csv/",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-comments-to-csv",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-comments-to-csv/",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-comments-scraper",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-comments-scraper/",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/resources/twitter-comments-scraper",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/resources/twitter-comments-scraper/",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-comments-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-comments-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-comments-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-comments-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/find-competitor-and-creator-content-on-twitter-for-social-media-managers",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/find-competitor-and-creator-content-on-twitter-for-social-media-managers/",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/resources/find-competitor-and-creator-content-on-twitter-for-social-media-managers",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/resources/find-competitor-and-creator-content-on-twitter-for-social-media-managers/",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-comments-api-alternative",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-comments-api-alternative/",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/resources/twitter-comments-api-alternative",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/resources/twitter-comments-api-alternative/",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-comments-data",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-comments-data/",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-comments-data",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-comments-data/",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-comments-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-comments-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/resources/twitter-comments-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/resources/twitter-comments-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-comments-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-community-members-to-csv",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-community-members-to-csv/",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-community-members-to-csv",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-community-members-to-csv/",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-community-members-scraper",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-community-members-scraper/",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/resources/twitter-community-members-scraper",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/resources/twitter-community-members-scraper/",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-community-members-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-community-members-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-community-members-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-community-members-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-community-members-data",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-community-members-data/",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-community-members-data",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-community-members-data/",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-community-members-api-alternative",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-community-members-api-alternative/",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/resources/twitter-community-members-api-alternative",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/resources/twitter-community-members-api-alternative/",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-community-members-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-community-members-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/resources/twitter-community-members-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/resources/twitter-community-members-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/playbooks/find-buying-signal-contacts-on-twitter-for-lead-gen-marketers",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/playbooks/find-buying-signal-contacts-on-twitter-for-lead-gen-marketers/",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/resources/find-buying-signal-contacts-on-twitter-for-lead-gen-marketers",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/resources/find-buying-signal-contacts-on-twitter-for-lead-gen-marketers/",
+    "to": "/playbooks/scrape-twitter-community-members-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-followers-to-csv",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-followers-to-csv/",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-followers-to-csv",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-followers-to-csv/",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-followers-scraper",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-followers-scraper/",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/resources/twitter-followers-scraper",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/resources/twitter-followers-scraper/",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-followers-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-followers-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-followers-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-followers-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-followers-data",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-followers-data/",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-followers-data",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-followers-data/",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-followers-api-alternative",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-followers-api-alternative/",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/resources/twitter-followers-api-alternative",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/resources/twitter-followers-api-alternative/",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-followers-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-followers-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/resources/twitter-followers-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/resources/twitter-followers-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-followers-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-followings-to-csv",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-followings-to-csv/",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-followings-to-csv",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-followings-to-csv/",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-followings-scraper",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-followings-scraper/",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/resources/twitter-followings-scraper",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/resources/twitter-followings-scraper/",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-followings-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-followings-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-followings-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-followings-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-followings-api-alternative",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-followings-api-alternative/",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/resources/twitter-followings-api-alternative",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/resources/twitter-followings-api-alternative/",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-followings-data",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-followings-data/",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-followings-data",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-followings-data/",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-followings-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-followings-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/resources/twitter-followings-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/resources/twitter-followings-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-followings-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-list-members-to-csv",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-list-members-to-csv/",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-list-members-to-csv",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-list-members-to-csv/",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-list-members-scraper",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-list-members-scraper/",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/resources/twitter-list-members-scraper",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/resources/twitter-list-members-scraper/",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-list-members-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-list-members-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-list-members-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-list-members-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-list-members-data",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-list-members-data/",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-list-members-data",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-list-members-data/",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-list-members-api-alternative",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-list-members-api-alternative/",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/resources/twitter-list-members-api-alternative",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/resources/twitter-list-members-api-alternative/",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-list-members-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-list-members-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/resources/twitter-list-members-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/resources/twitter-list-members-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-list-members-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-data-to-csv",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-data-to-csv/",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-data-to-csv",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-data-to-csv/",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-data-scraper",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-data-scraper/",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/resources/twitter-data-scraper",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/resources/twitter-data-scraper/",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-data-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-data-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-data-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-data-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-data-api-alternative",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-data-api-alternative/",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/resources/twitter-data-api-alternative",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/resources/twitter-data-api-alternative/",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-data-data",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-data-data/",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-data-data",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-data-data/",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-data-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-data-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/resources/twitter-data-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/resources/twitter-data-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-data-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-trends-by-location-to-csv",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-trends-by-location-to-csv/",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-trends-by-location-to-csv",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-trends-by-location-to-csv/",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-trends-by-location-scraper",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-trends-by-location-scraper/",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/resources/twitter-trends-by-location-scraper",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/resources/twitter-trends-by-location-scraper/",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-trends-by-location-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-trends-by-location-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-trends-by-location-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-trends-by-location-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-trends-by-location-api-alternative",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-trends-by-location-api-alternative/",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/resources/twitter-trends-by-location-api-alternative",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/resources/twitter-trends-by-location-api-alternative/",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-trends-by-location-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-trends-by-location-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/resources/twitter-trends-by-location-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/resources/twitter-trends-by-location-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-trends-by-location-data",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-trends-by-location-data/",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-trends-by-location-data",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-trends-by-location-data/",
+    "to": "/playbooks/scrape-twitter-trends-by-location-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-user-to-csv",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-user-to-csv/",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-user-to-csv",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-user-to-csv/",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-user-scraper",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-user-scraper/",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/resources/twitter-user-scraper",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/resources/twitter-user-scraper/",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-user-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-user-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-user-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-user-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-user-data",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-user-data/",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-user-data",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-user-data/",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-user-api-alternative",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-user-api-alternative/",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/resources/twitter-user-api-alternative",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/resources/twitter-user-api-alternative/",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-user-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-user-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/resources/twitter-user-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/resources/twitter-user-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-user-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-user-tweets-to-csv",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/playbooks/export-twitter-user-tweets-to-csv/",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-user-tweets-to-csv",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/resources/export-twitter-user-tweets-to-csv/",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-user-tweets-scraper",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-user-tweets-scraper/",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/resources/twitter-user-tweets-scraper",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/resources/twitter-user-tweets-scraper/",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-user-tweets-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-scrape-twitter-user-tweets-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-user-tweets-without-getting-blocked",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/resources/how-to-scrape-twitter-user-tweets-without-getting-blocked/",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-user-tweets-data",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/playbooks/how-to-get-twitter-user-tweets-data/",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-user-tweets-data",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/resources/how-to-get-twitter-user-tweets-data/",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-user-tweets-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-user-tweets-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/resources/twitter-user-tweets-data-extraction-tool",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/resources/twitter-user-tweets-data-extraction-tool/",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-user-tweets-api-alternative",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/blogs/twitter-user-tweets-api-alternative/",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/resources/twitter-user-tweets-api-alternative",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/resources/twitter-user-tweets-api-alternative/",
+    "to": "/playbooks/scrape-twitter-user-tweets-without-login/"
+  },
+  {
+    "from": "/scrapers/no-actor",
+    "to": "/scrapers/"
+  },
+  {
+    "from": "/scrapers/no-actor/",
+    "to": "/scrapers/"
+  }
+]

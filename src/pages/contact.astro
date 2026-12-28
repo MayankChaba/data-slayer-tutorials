@@ -1,64 +1,70 @@
 ---
 import Base from "../layouts/Base.astro";
-import { site } from "../lib/site";
+import { site, apifyProfileUrl } from "../lib/site";
 ---
 
 <Base
   title="Contact"
-  description={`How to reach ${site.wordmark} for support, questions about a scraper, or partnership.`}
+  description={`How to reach ${site.wordmark} for actor support, custom scraping requirements, or partnerships.`}
 >
   <section class="wrap pt-12 pb-10">
     <h1 class="h-page max-w-[24ch]">Get in touch</h1>
     <p class="lead mt-5 max-w-2xl">
-      Questions about a scraper, a custom dataset, or a partnership? Reach us through our Apify
-      profile — that is where runs, issues and support are handled.
+      Questions about a scraper, a bug report, custom volume pricing, or an MCP integration? Pick
+      the fastest channel below.
     </p>
   </section>
 
-  <section class="wrap grid gap-4 pb-16 md:grid-cols-3">
-    <a
-      href={site.apifyProfileUrl}
-      target="_blank"
-      rel="noopener"
-      class="panel panel-hover flex flex-col gap-2 p-6"
-    >
-      <span class="label">Support</span>
-      <h2 class="h-sub">Apify Store profile</h2>
-      <p class="text-[0.9375rem] text-muted">
-        Open an issue on any scraper, or message us from our Apify profile.
+  <section class="wrap grid gap-6 pb-20 md:grid-cols-3">
+    <div class="panel flex flex-col p-6">
+      <p class="label text-brand">Fastest for actor bugs &amp; runs</p>
+      <h2 class="h-sub mt-2">Apify Store Issues</h2>
+      <p class="mt-2 text-[0.9375rem] text-muted">
+        Open an issue directly on the actor's Apify page and include your run ID. Issues are triaged
+        daily directly against run logs.
       </p>
-      <span class="mt-auto pt-3 text-sm font-medium text-brand">Open on Apify →</span>
-    </a>
-    <a href="/docs" class="panel panel-hover flex flex-col gap-2 p-6">
-      <span class="label">Documentation</span>
-      <h2 class="h-sub">Read the docs</h2>
-      <p class="text-[0.9375rem] text-muted">
-        Authentication, the run endpoint, request bodies and typed responses.
-      </p>
-      <span class="mt-auto pt-3 text-sm font-medium text-brand">Go to docs →</span>
-    </a>
-    <a href="/scrapers/" class="panel panel-hover flex flex-col gap-2 p-6">
-      <span class="label">Catalog</span>
-      <h2 class="h-sub">Find a scraper</h2>
-      <p class="text-[0.9375rem] text-muted">
-        Browse all {site.wordmark} scrapers with live usage and price per result.
-      </p>
-      <span class="mt-auto pt-3 text-sm font-medium text-brand">Browse scrapers →</span>
-    </a>
-  </section>
+      <a
+        href={apifyProfileUrl({ medium: "contact", campaign: "apify_issues" })}
+        target="_blank"
+        rel="noopener"
+        class="btn btn-primary mt-6 w-fit"
+      >
+        Open Apify profile ↗
+      </a>
+    </div>
 
-  <section class="wrap pb-16">
-    <div class="panel p-6 md:p-8">
-      <h2 class="h-section">Need something custom?</h2>
-      <p class="mt-3 max-w-2xl text-[0.9375rem] text-muted">
-        If the dataset you need is not in the catalog, tell us what you are trying to collect. We
-        publish new scrapers on Apify Store, so a custom request can become a public actor that
-        anyone can run.
+    <div class="panel flex flex-col p-6">
+      <p class="label">Docs &amp; site feedback</p>
+      <h2 class="h-sub mt-2">GitHub Repository</h2>
+      <p class="mt-2 text-[0.9375rem] text-muted">
+        Spot a missing playbook, schema question, or MCP example? Open an issue on our public
+        tutorials &amp; documentation repo.
       </p>
-      <div class="mt-6 flex flex-wrap gap-3">
-        <a href={site.apifyProfileUrl} target="_blank" rel="noopener" class="btn btn-primary">Message us on Apify</a>
-        <a href="/playbooks" class="btn btn-secondary">Browse playbooks</a>
-      </div>
+      <a
+        href={`${site.githubRepoUrl}/issues`}
+        target="_blank"
+        rel="noopener"
+        class="btn btn-secondary mt-6 w-fit"
+      >
+        Open GitHub issue ↗
+      </a>
+    </div>
+
+    <div class="panel flex flex-col p-6">
+      <p class="label">Custom &amp; high-volume</p>
+      <h2 class="h-sub mt-2">Partnerships &amp; Enterprise</h2>
+      <p class="mt-2 text-[0.9375rem] text-muted">
+        Need custom fields, dedicated volume tiers, or a new platform actor? Message us via Apify
+        Store with your target platform and monthly volume.
+      </p>
+      <a
+        href={apifyProfileUrl({ medium: "contact", campaign: "custom_volume" })}
+        target="_blank"
+        rel="noopener"
+        class="btn btn-secondary mt-6 w-fit"
+      >
+        Message on Apify ↗
+      </a>
     </div>
   </section>
 </Base>

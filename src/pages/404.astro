@@ -1,0 +1,32 @@
+---
+import Base from "../layouts/Base.astro";
+import { apifyProfileUrl } from "../lib/site";
+---
+
+<Base
+  title="Page not found"
+  description="The page you requested does not exist on dataslayer.dev."
+  noindex={true}
+>
+  <section class="wrap py-24 text-center">
+    <p class="label text-brand">404 · Not found</p>
+    <h1 class="h-page mt-4">This page doesn't exist</h1>
+    <p class="lead mx-auto mt-4 max-w-xl">
+      The scraper, guide, or endpoint you're looking for may have moved. Browse the live catalog,
+      MCP setup guide, or playbooks below.
+    </p>
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <a href="/scrapers/" class="btn btn-primary">Browse all scrapers</a>
+      <a href="/mcp/" class="btn btn-secondary">MCP &amp; AI agents</a>
+      <a href="/playbooks/" class="btn btn-secondary">Playbooks</a>
+      <a
+        href={apifyProfileUrl({ medium: "404", campaign: "not-found" })}
+        target="_blank"
+        rel="noopener"
+        class="btn btn-secondary"
+      >
+        Apify Store ↗
+      </a>
+    </div>
+  </section>
+</Base>

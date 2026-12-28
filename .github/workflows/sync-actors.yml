@@ -1,0 +1,75 @@
+name: Sync Apify catalog
+
+# Refreshes src/data/actors.json from Apify's public API so pricing, 30-day run
+# counts, success rates, MCP readiness, and newly launched actors stay live on
+# dataslayer.dev. Requires the APIFY_TOKEN repository secret.
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-actors
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Check APIFY_TOKEN secret
+        id: check
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          if [ -z "$APIFY_TOKEN" ]; then
+            echo "::notice::APIFY_TOKEN secret is not configured; skipping catalog refresh."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Fetch live Apify actors
+        if: steps.check.outputs.ready == 'true'
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: node scripts/fetch-actors.mjs
+
+      - name: Commit updated catalog
+        id: commit
+        if: steps.check.outputs.ready == 'true'
+        run: |
+          git config user.name "dataslayer-sync"
+          git config user.email "sync@dataslayer.dev"
+          git add src/data/actors.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Sync live Apify actor catalog"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Install dependencies
+        if: steps.commit.outputs.changed == 'true'
+        run: npm ci
+
+      - name: Build site
+        if: steps.commit.outputs.changed == 'true'
+        run: npm run build
+
+      - name: Deploy to Cloudflare Pages
+        if: steps.commit.outputs.changed == 'true'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=dataslayer-hub --branch=main

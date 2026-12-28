@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Instagram highlights without login"
 description: "Extract saved Instagram Highlights from any public profile — no login. Get highlight titles, cover images, media counts, creation dates, and profile data…"
 slug: "scrape-instagram-highlights-without-login"
-canonical_url: "/resources/scrape-instagram-highlights-without-login/"
 date: "2026-10-02"
 tags: ["instagram", "how-to", "social media manager"]
 target_keyword: "scrape instagram highlights without login"
@@ -15,10 +14,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "5535d6ac7766d3dc"
 neuronwriter_score: 81
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Instagram highlights data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Instagram Highlights Scraper · No Login closes.
-
-> **Instagram Highlights Scraper · No Login** runs **16,734 times a month** on Apify.
 
 ## What you get
 
@@ -37,7 +35,8 @@ Go to [`data-slayer/instagram-highlights-scraper`](https://apify.com/data-slayer
 **2. Paste your input**
 ```json
 {
-  "username": "nike"
+  "username": "nike",
+  "maxResults": 5
 }
 ```
 
@@ -47,11 +46,19 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `per highlight` | `…` | filter / sort / export |
+| `id` | `string` | Structured field returned per record |
+| `title` | `string` | Structured field returned per record |
+| `media_count` | `integer` | Structured field returned per record |
+| `created_at` | `integer` | Structured field returned per record |
+| `is_pinned_highlight` | `boolean` | Structured field returned per record |
+| `latest_reel_media` | `integer` | Structured field returned per record |
+| `reel_type` | `string` | Structured field returned per record |
+| `is_archived` | `boolean` | Structured field returned per record |
+
 
 ## Why scraping Instagram highlights without getting blocked is hard in 2026
 

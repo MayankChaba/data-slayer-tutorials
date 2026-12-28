@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Instagram posts without login"
 description: ""
 slug: "scrape-instagram-posts-without-login"
-canonical_url: "/resources/scrape-instagram-posts-without-login/"
 date: "2026-10-02"
 tags: ["instagram", "how-to", "social media manager"]
 target_keyword: "scrape instagram posts without login"
@@ -15,10 +14,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "bde87f3f9021e343"
 neuronwriter_score: 86
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Instagram posts data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Instagram Profile Posts & Reels Scraper · No Login closes.
-
-> **Instagram Profile Posts & Reels Scraper · No Login** runs **174,444 times a month** on Apify.
 
 ## What you get
 
@@ -44,14 +42,25 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `url` | `https://…/item/ABC123` | link back to the source |
-| `caption` | `"…"` | content analysis |
-| `engagement` | `…` | filter / sort / export |
-| `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
+| `are_remixes_crosspostable` | `boolean` | Structured field returned per record |
+| `can_modify_carousel` | `any` | Structured field returned per record |
+| `can_reshare` | `boolean` | Structured field returned per record |
+| `can_save` | `boolean` | Structured field returned per record |
+| `caption_is_edited` | `boolean` | Structured field returned per record |
+| `coauthor_producer_can_see_organic_insights` | `boolean` | Structured field returned per record |
+| `collaborator_edit_eligibility` | `boolean` | Structured field returned per record |
+| `comment_likes_enabled` | `boolean` | Structured field returned per record |
+| `creator_is_in_premium_reactions_alpha` | `boolean` | Structured field returned per record |
+| `disable_caption_and_comment` | `boolean` | Structured field returned per record |
+| `has_audio` | `boolean` | Structured field returned per record |
+| `has_high_risk_gen_ai_inform_treatment` | `boolean` | Structured field returned per record |
+
+*Plus 1988 additional documented fields. See the full schema on [`/scrapers/instagram-posts/`](/scrapers/instagram-posts/).*
+
 
 ## Why scraping Instagram posts without getting blocked is hard in 2026
 

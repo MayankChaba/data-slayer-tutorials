@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape X (Twitter) user without login"
 description: "Extract public Twitter/X profile data from handles, profile URLs, or numeric user IDs. Export bios, follower and following counts, verification, images…"
 slug: "scrape-twitter-user-without-login"
-canonical_url: "/resources/scrape-twitter-user-without-login/"
 date: "2026-10-19"
 tags: []
 target_keyword: "scrape twitter user without login"
@@ -15,10 +14,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "9910618d06ef57fe"
 neuronwriter_score: 79
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Twitter user data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Twitter/X Profile Scraper · Bulk Handles, URLs & IDs closes.
-
-> **Twitter/X Profile Scraper · Bulk Handles, URLs & IDs** runs **2,790 times a month** on Apify.
 
 ## What you get
 
@@ -32,14 +30,13 @@ Instead of building a scraper, you point **Twitter/X Profile Scraper · Bulk Han
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/twitter-user`](https://apify.com/data-slayer/twitter-user?utm_source=github&utm_medium=use-case&utm_campaign=scrape-twitter-user-without-login) and click **Try for free**.
+Go to [`data-slayer/twitter-user`](https://apify.com/data-slayer/twitter-user?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-twitter-user-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
 {
-  "usernames": [
-    "example"
-  ]
+  "profiles": [],
+  "maxItems": 100
 }
 ```
 
@@ -49,14 +46,25 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `url` | `https://…/item/ABC123` | link back to the source |
-| `caption` | `"…"` | content analysis |
-| `engagement` | `…` | filter / sort / export |
-| `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
+| `record_type` | `string` | Always "profile". |
+| `requested_input` | `string` | The first input reference that produced this row. |
+| `input_type` | `string` | handle or user_id. |
+| `user_id` | `string` | Stable numeric user ID when available. Stored as text to preserve precision. |
+| `username` | `string` | Current account handle. |
+| `display_name` | `string` | Structured field returned per record |
+| `bio` | `string` | Structured field returned per record |
+| `followers_count` | `integer \| number \| string` | Structured field returned per record |
+| `following_count` | `integer \| number \| string` | Structured field returned per record |
+| `posts_count` | `integer \| number \| string` | Structured field returned per record |
+| `is_blue_verified` | `boolean \| string` | Structured field returned per record |
+| `is_protected` | `boolean \| string` | Structured field returned per record |
+
+*Plus 4 additional documented fields. See the full schema on [`/scrapers/twitter-user/`](/scrapers/twitter-user/).*
+
 
 ## Why scraping Twitter user without getting blocked is hard in 2026
 
@@ -399,7 +407,7 @@ If you are a **social media manager**, this replaces the manual Twitter user pul
 
 ## Try it now
 
-Ready to run it yourself? **[Open Twitter/X Profile Scraper · Bulk Handles, URLs & IDs on Apify →](https://apify.com/data-slayer/twitter-user?utm_source=github&utm_medium=use-case&utm_campaign=scrape-twitter-user-without-login)**
+Ready to run it yourself? **[Open Twitter/X Profile Scraper · Bulk Handles, URLs & IDs on Apify →](https://apify.com/data-slayer/twitter-user?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-twitter-user-without-login)**
 
 No login, no code. Free tier included.
 

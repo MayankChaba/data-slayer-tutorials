@@ -80,9 +80,33 @@ run = client.actor("${actorId}").call(run_input=${toPython(input)})
 for item in client.dataset(run["defaultDatasetId"]).iterate_items():
     print(item)`;
 
+  const hasCompact = Boolean(
+    actor.input?.fields.some((field) => field.key === "compactOutput"),
+  );
+  const mcpHint = hasCompact
+    ? `// Pass compactOutput: true for lean LLM-ready JSON\n`
+    : "";
+  const mcp = `${mcpHint}{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "${actorId}"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}`;
+
   return [
     { id: "curl", label: "cURL", code: curl },
     { id: "node", label: "Node.js", code: node },
     { id: "python", label: "Python", code: python },
+    { id: "mcp", label: "MCP", code: mcp },
   ];
 }

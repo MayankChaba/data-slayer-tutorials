@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape X (Twitter) comments without login"
 description: "Extract replies and comments from any tweet without login. Get comment text, author profiles, likes, retweets, bookmarks, views, timestamps, and…"
 slug: "scrape-twitter-comments-without-login"
-canonical_url: "/resources/scrape-twitter-comments-without-login/"
 date: "2026-10-18"
 tags: []
 target_keyword: "scrape twitter comments without login"
@@ -15,10 +14,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "bbe2d0bbbbf64fa1"
 neuronwriter_score: 78
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Twitter comments data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Twitter/X Comments Scraper · No Cookies closes.
-
-> **Twitter/X Comments Scraper · No Cookies** runs **5,580 times a month** on Apify.
 
 ## What you get
 
@@ -32,12 +30,13 @@ Instead of building a scraper, you point **Twitter/X Comments Scraper · No Cook
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/twitter-comments`](https://apify.com/data-slayer/twitter-comments?utm_source=github&utm_medium=use-case&utm_campaign=scrape-twitter-comments-without-login) and click **Try for free**.
+Go to [`data-slayer/twitter-comments`](https://apify.com/data-slayer/twitter-comments?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-twitter-comments-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
 {
-  "tweetId": "2024799518181700017"
+  "tweetId": "2024799518181700017",
+  "tweetIds": []
 }
 ```
 
@@ -47,14 +46,25 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `url` | `https://…/item/ABC123` | link back to the source |
-| `caption` | `"…"` | content analysis |
-| `engagement` | `…` | filter / sort / export |
-| `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
+| `id` | `string` | Structured field returned per record |
+| `tweet_id` | `string` | Structured field returned per record |
+| `rest_id` | `string` | Structured field returned per record |
+| `text` | `string` | Structured field returned per record |
+| `display_text` | `string` | Structured field returned per record |
+| `created_at` | `string` | Structured field returned per record |
+| `lang` | `string` | Structured field returned per record |
+| `conversation_id` | `string` | Structured field returned per record |
+| `reply_to_tweet_id` | `string` | Structured field returned per record |
+| `in_reply_to_status_id` | `string` | Structured field returned per record |
+| `likes` | `integer \| number \| string` | Structured field returned per record |
+| `retweets` | `integer \| number \| string` | Structured field returned per record |
+
+*Plus 6 additional documented fields. See the full schema on [`/scrapers/twitter-comments/`](/scrapers/twitter-comments/).*
+
 
 ## Why scraping Twitter comments without getting blocked is hard in 2026
 
@@ -357,7 +367,7 @@ If you are a **social media manager**, this replaces the manual Twitter comments
 
 ## Try it now
 
-Ready to run it yourself? **[Open Twitter/X Comments Scraper · No Cookies on Apify →](https://apify.com/data-slayer/twitter-comments?utm_source=github&utm_medium=use-case&utm_campaign=scrape-twitter-comments-without-login)**
+Ready to run it yourself? **[Open Twitter/X Comments Scraper · No Cookies on Apify →](https://apify.com/data-slayer/twitter-comments?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-twitter-comments-without-login)**
 
 No login, no code. Free tier included.
 

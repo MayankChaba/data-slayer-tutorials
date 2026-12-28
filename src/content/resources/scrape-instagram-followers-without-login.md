@@ -3,23 +3,21 @@ layout: "use-case"
 title: "Scrape Instagram followers without login"
 description: "Extract followers from any Instagram profile and optionally enrich with emails, phone numbers, websites, bios, follower counts, and categories. 31 fields…"
 slug: "scrape-instagram-followers-without-login"
-canonical_url: "/resources/scrape-instagram-followers-without-login/"
 date: "2026-11-04"
 generated_at: "2026-11-01"
 tags: []
 target_keyword: "scrape instagram followers without login"
 actor_username: "data-slayer"
-actor_slug: "instagram-followers-scraper---no-login"
+actor_slug: "instagram-followers-scraper-no-login"
 actor_url: "https://apify.com/data-slayer/instagram-followers-scraper---no-login"
 persona: "social media manager"
 content_type: "how-to"
 neuronwriter_brief_id: "83ec0e6ff30cce6e"
 neuronwriter_score: 95
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Instagram followers data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Instagram Followers Scraper & Enricher · No Login closes.
-
-> **Instagram Followers Scraper & Enricher · No Login** runs **510 times a month** on Apify.
 
 ## What you get
 
@@ -33,7 +31,7 @@ Instead of building a scraper, you point **Instagram Followers Scraper & Enriche
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/instagram-followers-scraper---no-login`](https://apify.com/data-slayer/instagram-followers-scraper---no-login?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-followers-without-login) and click **Try for free**.
+Go to [`data-slayer/instagram-followers-scraper---no-login`](https://apify.com/data-slayer/instagram-followers-scraper---no-login?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-followers-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
@@ -48,11 +46,22 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `per result` | `…` | filter / sort / export |
+| `username` | `string` | Structured field returned per record |
+| `full_name` | `string` | Structured field returned per record |
+| `is_verified` | `boolean` | Structured field returned per record |
+| `is_private` | `boolean` | Structured field returned per record |
+| `follower_count` | `integer \| string` | Structured field returned per record |
+| `following_count` | `integer \| string` | Structured field returned per record |
+| `media_count` | `integer \| string` | Structured field returned per record |
+| `biography` | `string` | Structured field returned per record |
+| `external_url` | `string` | Structured field returned per record |
+| `email_found` | `string` | Structured field returned per record |
+| `enrichment_status` | `string` | Structured field returned per record |
+
 
 ## Why scraping Instagram followers without getting blocked is hard in 2026
 
@@ -446,7 +455,7 @@ If you are a **social media manager**, this replaces the manual Instagram follow
 
 ## Try it now
 
-Ready to run it yourself? **[Open Instagram Followers Scraper & Enricher · No Login on Apify →](https://apify.com/data-slayer/instagram-followers-scraper---no-login?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-followers-without-login)**
+Ready to run it yourself? **[Open Instagram Followers Scraper & Enricher · No Login on Apify →](https://apify.com/data-slayer/instagram-followers-scraper---no-login?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-followers-without-login)**
 
 No login, no code. Free tier included.
 

@@ -1,6 +1,17 @@
 import type { PlatformId } from "./types";
 
-const PLATFORM_IDS = ["instagram", "linkedin", "twitter", "facebook", "tiktok", "reddit"] as const;
+const PLATFORM_IDS = [
+  "instagram",
+  "linkedin",
+  "twitter",
+  "facebook",
+  "tiktok",
+  "reddit",
+  "youtube",
+  "threads",
+  "amazon",
+  "jobs",
+] as const;
 
 /**
  * Best-effort platform for a migrated guide, inferred from its frontmatter

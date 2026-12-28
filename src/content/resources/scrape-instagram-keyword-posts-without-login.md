@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Instagram keyword posts without login"
 description: "Search public Instagram posts, Reels and carousels by keyword. Batch up to 10 phrases and export captions, engagement, creator details and media URLs with…"
 slug: "scrape-instagram-keyword-posts-without-login"
-canonical_url: "/resources/scrape-instagram-keyword-posts-without-login/"
 date: "2026-11-18"
 generated_at: "2026-11-01"
 tags: []
@@ -16,10 +15,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "null"
 neuronwriter_score: null
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Instagram keyword posts data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Instagram Keyword Posts Scraper closes.
-
-> **Instagram Keyword Posts Scraper** runs **128 times a month** on Apify.
 
 ## What you get
 
@@ -33,15 +31,13 @@ Instead of building a scraper, you point **Instagram Keyword Posts Scraper** ([`
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/instagram-keyword-posts-scraper`](https://apify.com/data-slayer/instagram-keyword-posts-scraper?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-keyword-posts-without-login) and click **Try for free**.
+Go to [`data-slayer/instagram-keyword-posts-scraper`](https://apify.com/data-slayer/instagram-keyword-posts-scraper?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-keyword-posts-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
 {
-  "searchQueries": [
-    "specialty coffee",
-    "marathon training"
-  ]
+  "searchQueries": [],
+  "maxResultsPerQuery": 50
 }
 ```
 
@@ -51,14 +47,25 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `url` | `https://…/item/ABC123` | link back to the source |
-| `caption` | `"…"` | content analysis |
-| `engagement` | `…` | filter / sort / export |
-| `collectedAt` | `2026-09-30T12:00:00Z` | time-series / scheduling |
+| `query` | `string` | The input phrase that produced this row. |
+| `id` | `string` | Structured field returned per record |
+| `shortCode` | `string` | Structured field returned per record |
+| `url` | `string` | Structured field returned per record |
+| `mediaType` | `string` | Structured field returned per record |
+| `caption` | `string` | Structured field returned per record |
+| `takenAt` | `string` | Source timestamp when available. |
+| `likeCount` | `integer` | Structured field returned per record |
+| `commentCount` | `integer` | Structured field returned per record |
+| `viewCount` | `integer` | Structured field returned per record |
+| `playCount` | `integer` | Structured field returned per record |
+| `username` | `string` | Structured field returned per record |
+
+*Plus 10 additional documented fields. See the full schema on [`/scrapers/instagram-keyword-posts-scraper/`](/scrapers/instagram-keyword-posts-scraper/).*
+
 
 ## Why scraping Instagram keyword posts without getting blocked is hard in 2026
 
@@ -858,7 +865,7 @@ If you are a **social media manager**, this replaces the manual Instagram keywor
 
 ## Try it now
 
-Ready to run it yourself? **[Open Instagram Keyword Posts Scraper on Apify →](https://apify.com/data-slayer/instagram-keyword-posts-scraper?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-keyword-posts-without-login)**
+Ready to run it yourself? **[Open Instagram Keyword Posts Scraper on Apify →](https://apify.com/data-slayer/instagram-keyword-posts-scraper?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-keyword-posts-without-login)**
 
 No login, no code. Free tier included.
 

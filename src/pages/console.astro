@@ -1,11 +1,12 @@
 ---
 import Base from "../layouts/Base.astro";
-import { site } from "../lib/site";
+import { apifyProfileUrl } from "../lib/site";
 ---
 
 <Base
   title="Console"
-  description="The dataslayer console — one key, credits and usage across every scraper — is in development."
+  description="The Data Slayer console is in development. Run all scrapers today directly on Apify with one API token."
+  noindex={true}
 >
   <section class="px-3 pt-3 sm:px-4 sm:pt-4">
     <div class="surface-vivid grid-backdrop rounded-[1.75rem]">
@@ -18,8 +19,8 @@ import { site } from "../lib/site";
             same token.
           </p>
           <div class="mt-8 flex flex-wrap justify-center gap-3">
-            <a href={site.apifyProfileUrl} target="_blank" rel="noopener" class="btn btn-primary">Use your Apify token</a>
-            <a href="/docs" class="btn btn-secondary">Read the docs</a>
+            <a href={apifyProfileUrl({ medium: "console", campaign: "use_apify_token" })} target="_blank" rel="noopener" class="btn btn-primary">Use your Apify token ↗</a>
+            <a href="/docs/" class="btn btn-secondary">Read the docs</a>
           </div>
         </div>
       </div>

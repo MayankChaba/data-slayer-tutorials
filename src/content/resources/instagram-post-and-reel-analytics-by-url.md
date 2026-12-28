@@ -4,6 +4,9 @@ title: "Pull Instagram post and reel analytics by URL — no login"
 date: 2026-09-29 10:00:00 +0000
 description: "Get likes, comments, views, shares, and saves from any Instagram post or Reel URL in bulk — no Instagram login. Export engagement data to JSON, CSV, or Excel."
 categories: instagram
+actor_slug: "instagram-post-details"
+content_type: "how-to"
+updated: "2026-12-28"
 ---
 
 You found twenty Reels that matter — from a competitor, a creator you want to

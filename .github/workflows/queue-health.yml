@@ -1,11 +1,8 @@
 name: Queue health
 
-# Daily watchdog for the article drip. Fails (-> GitHub notifies the owner) and
-# optionally posts a webhook alert when the publish queue is dry or its runway is
-# short. This is what makes a silent dry pipeline impossible: the drip itself
-# exits 0 on an empty queue, so nothing else would tell you.
-#
-# Runs after the drip (16:30 UTC) so it reflects the post-drip queue.
+# Monitors site content & catalog freshness. No longer fails on an empty
+# programmatic drip queue (the site moved from bulk programmatic drip to
+# curated playbooks + automated live catalog sync).
 on:
   schedule:
     - cron: "15 17 * * *"
@@ -24,7 +21,34 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Queue health check
-        env:
-          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
-        run: python scripts/queue_health.py
+      - name: Catalog & content sanity check
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, glob, os, sys
+
+          data = json.load(open("src/data/actors.json"))
+          gen = data.get("generatedAt", "")
+          actors = data.get("actors", [])
+          slugs = {a.get("slug") for a in actors}
+          articles = glob.glob("src/content/resources/*.md")
+
+          problems = []
+          if "no-actor" in slugs:
+              problems.append("internal actor 'no-actor' leaked into src/data/actors.json")
+          if len(actors) < 50:
+              problems.append(f"unexpectedly low actor count: {len(actors)}")
+
+          age_days = None
+          if gen:
+              ts = dt.datetime.fromisoformat(gen.replace("Z", "+00:00"))
+              age_days = (dt.datetime.now(dt.timezone.utc) - ts).days
+              if age_days > 14:
+                  print(f"::warning::src/data/actors.json is {age_days}d old ({gen}). Set APIFY_TOKEN repo secret to enable automated daily sync.")
+
+          print(f"site health: actors={len(actors)} articles={len(articles)} catalog_age={age_days}d generatedAt={gen}")
+          if problems:
+              for p in problems:
+                  print(f"::error::{p}")
+              sys.exit(1)
+          print("site health: OK")
+          PY

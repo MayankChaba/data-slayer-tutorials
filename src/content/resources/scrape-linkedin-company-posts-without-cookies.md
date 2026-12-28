@@ -4,6 +4,9 @@ title: "How to scrape LinkedIn company posts without cookies or a login"
 date: 2026-09-29 09:00:00 +0000
 description: "Step-by-step: scrape any LinkedIn company page's posts — text, likes, comments, shares, dates — without LinkedIn cookies, a login, or proxies. Export to JSON, CSV, or Excel."
 categories: linkedin
+actor_slug: "linkedin-company-posts-scraper"
+content_type: "how-to"
+updated: "2026-12-28"
 ---
 
 Scraping LinkedIn company posts is the fastest way to answer real competitive questions:

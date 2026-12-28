@@ -14,7 +14,11 @@ export default defineConfig({
   integrations: [
     icon(),
     sitemap({
-      filter: (page) => !page.includes("/_") && !page.endsWith("/404"),
+      filter: (page) =>
+        !page.includes("/_") &&
+        !page.endsWith("/404") &&
+        !page.endsWith("/404/") &&
+        !page.includes("/console"),
     }),
   ],
   vite: {

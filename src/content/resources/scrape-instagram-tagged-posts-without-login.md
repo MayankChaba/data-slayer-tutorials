@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Instagram tagged posts without login"
 description: "Extract every Instagram post where any account is tagged — no login. Get captions, likes, comments, tagged users, media URLs, and timestamps. Brand…"
 slug: "scrape-instagram-tagged-posts-without-login"
-canonical_url: "/resources/scrape-instagram-tagged-posts-without-login/"
 date: "2026-11-11"
 generated_at: "2026-11-01"
 tags: []
@@ -16,10 +15,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "ca6a00c71ac344fe"
 neuronwriter_score: 88
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Instagram tagged posts data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Instagram Tagged Posts & Mentions Scraper · No Login closes.
-
-> **Instagram Tagged Posts & Mentions Scraper · No Login** runs **345 times a month** on Apify.
 
 ## What you get
 
@@ -33,7 +31,7 @@ Instead of building a scraper, you point **Instagram Tagged Posts & Mentions Scr
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/instagram-tagged-posts`](https://apify.com/data-slayer/instagram-tagged-posts?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-tagged-posts-without-login) and click **Try for free**.
+Go to [`data-slayer/instagram-tagged-posts`](https://apify.com/data-slayer/instagram-tagged-posts?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-tagged-posts-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
@@ -48,11 +46,25 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `per post` | `…` | filter / sort / export |
+| `are_remixes_crosspostable` | `boolean` | Structured field returned per record |
+| `can_modify_carousel` | `any` | Structured field returned per record |
+| `can_reshare` | `boolean` | Structured field returned per record |
+| `can_save` | `boolean` | Structured field returned per record |
+| `can_viewer_add_media_to_grid` | `boolean` | Structured field returned per record |
+| `caption_is_edited` | `boolean` | Structured field returned per record |
+| `coauthor_producer_can_see_organic_insights` | `boolean` | Structured field returned per record |
+| `collaborator_edit_eligibility` | `boolean` | Structured field returned per record |
+| `comment_likes_enabled` | `boolean` | Structured field returned per record |
+| `disable_caption_and_comment` | `boolean` | Structured field returned per record |
+| `has_audio` | `boolean` | Structured field returned per record |
+| `has_high_risk_gen_ai_inform_treatment` | `boolean` | Structured field returned per record |
+
+*Plus 1052 additional documented fields. See the full schema on [`/scrapers/instagram-tagged-posts/`](/scrapers/instagram-tagged-posts/).*
+
 
 ## Why scraping Instagram tagged posts without getting blocked is hard in 2026
 
@@ -677,7 +689,7 @@ If you are a **social media manager**, this replaces the manual Instagram tagged
 
 ## Try it now
 
-Ready to run it yourself? **[Open Instagram Tagged Posts & Mentions Scraper · No Login on Apify →](https://apify.com/data-slayer/instagram-tagged-posts?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-tagged-posts-without-login)**
+Ready to run it yourself? **[Open Instagram Tagged Posts & Mentions Scraper · No Login on Apify →](https://apify.com/data-slayer/instagram-tagged-posts?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-tagged-posts-without-login)**
 
 No login, no code. Free tier included.
 

@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Instagram following without login"
 description: "See who any Instagram account follows and optionally enrich each with emails, phones, websites, and bios. Map partnership networks, competitor…"
 slug: "scrape-instagram-following-without-login"
-canonical_url: "/resources/scrape-instagram-following-without-login/"
 date: "2026-11-11"
 generated_at: "2026-11-01"
 tags: []
@@ -16,10 +15,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "dc355289918cd93c"
 neuronwriter_score: 89
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Instagram following data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Instagram Following Scraper & Enricher · No Login closes.
-
-> **Instagram Following Scraper & Enricher · No Login** runs **193 times a month** on Apify.
 
 ## What you get
 
@@ -33,7 +31,7 @@ Instead of building a scraper, you point **Instagram Following Scraper & Enriche
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/instagram-following`](https://apify.com/data-slayer/instagram-following?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-following-without-login) and click **Try for free**.
+Go to [`data-slayer/instagram-following`](https://apify.com/data-slayer/instagram-following?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-following-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
@@ -48,11 +46,25 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `per result` | `…` | filter / sort / export |
+| `username` | `string` | Handle of the followed account. |
+| `full_name` | `string` | Display name of the followed account. |
+| `id` | `string` | Stable Instagram user id of the followed account. |
+| `fbid_v2` | `string` | Structured field returned per record |
+| `is_verified` | `boolean` | Structured field returned per record |
+| `is_private` | `boolean` | Structured field returned per record |
+| `is_favorite` | `boolean` | Structured field returned per record |
+| `has_anonymous_profile_picture` | `boolean` | Structured field returned per record |
+| `account_badges` | `array` | Upstream account_badges list (empty for most accounts). |
+| `latest_reel_media` | `integer` | Structured field returned per record |
+| `profile_pic_url` | `string` | Structured field returned per record |
+| `profile_pic_id` | `string` | Present on most rows; absent when the account has no profile picture id. |
+
+*Plus 32 additional documented fields. See the full schema on [`/scrapers/instagram-following/`](/scrapers/instagram-following/).*
+
 
 ## Why scraping Instagram following without getting blocked is hard in 2026
 
@@ -690,7 +702,7 @@ If you are a **social media manager**, this replaces the manual Instagram follow
 
 ## Try it now
 
-Ready to run it yourself? **[Open Instagram Following Scraper & Enricher · No Login on Apify →](https://apify.com/data-slayer/instagram-following?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-following-without-login)**
+Ready to run it yourself? **[Open Instagram Following Scraper & Enricher · No Login on Apify →](https://apify.com/data-slayer/instagram-following?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-following-without-login)**
 
 No login, no code. Free tier included.
 

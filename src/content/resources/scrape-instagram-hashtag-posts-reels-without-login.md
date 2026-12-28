@@ -3,7 +3,6 @@ layout: "use-case"
 title: "Scrape Instagram hashtag posts reels without login"
 description: "Scrape Instagram posts and Reels by hashtag with 145 fields per result — no login. Get likes, comments, shares, views, captions, video URLs, audio…"
 slug: "scrape-instagram-hashtag-posts-reels-without-login"
-canonical_url: "/resources/scrape-instagram-hashtag-posts-reels-without-login/"
 date: "2026-10-02"
 tags: ["instagram", "how-to", "social media manager"]
 target_keyword: "scrape instagram hashtag posts reels without login"
@@ -15,10 +14,9 @@ content_type: "how-to"
 neuronwriter_brief_id: "78ca57cfc7e83cb4"
 neuronwriter_score: 86
 status: "published"
+updated: "2026-12-28"
 ---
 Pulling Instagram hashtag posts reels data by hand does not scale. You either copy-paste it one item at a time, or you fight the API — rate limits, auth, and pagination — and still end up with half the fields missing. For a social media manager, the data only matters if it is complete, fresh, and in a sheet you can act on. That is the gap Instagram Hashtag Posts & Reels Scraper · No Login closes.
-
-> **Instagram Hashtag Posts & Reels Scraper · No Login** runs **922 times a month** on Apify.
 
 ## What you get
 
@@ -32,12 +30,14 @@ Instead of building a scraper, you point **Instagram Hashtag Posts & Reels Scrap
 ## How it works — step by step
 
 **1. Open the actor**
-Go to [`data-slayer/instagram-hashtag-posts-reels-scraper-no-login`](https://apify.com/data-slayer/instagram-hashtag-posts-reels-scraper-no-login?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-hashtag-posts-reels-without-login) and click **Try for free**.
+Go to [`data-slayer/instagram-hashtag-posts-reels-scraper-no-login`](https://apify.com/data-slayer/instagram-hashtag-posts-reels-scraper-no-login?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-hashtag-posts-reels-without-login) and click **Try for free**.
 
 **2. Paste your input**
 ```json
 {
-  "hashtag": "marketing"
+  "hashtag": "marketing",
+  "maxResults": 10,
+  "mode": "basic"
 }
 ```
 
@@ -47,11 +47,25 @@ Click **Start**. A typical run finishes in under a minute and returns one row pe
 **4. Get your data**
 Download as **JSON, CSV, or Excel**, or push straight to Google Sheets / Airtable via the built-in integrations.
 
-### What the output looks like
+### Real output fields returned by this actor
 
-| Field | Example | Use it for |
+| Field | Type | Description |
 |---|---|---|
-| `per result — no login` | `…` | filter / sort / export |
+| `creator_username` | `string` | Public handle of the post author (from upstream user.username). |
+| `creator_id` | `string` | Stable Instagram user id of the post author. |
+| `creator_full_name` | `string` | Structured field returned per record |
+| `creator_verified` | `boolean` | Structured field returned per record |
+| `creator_profile_pic_url` | `string` | Structured field returned per record |
+| `creator_follower_count` | `integer` | Populated from the enrichment merge in enriched / verified mode; null in basic mode. |
+| `caption_text` | `string` | Full caption text of the post (from upstream caption.text). |
+| `hashtags` | `array` | Hashtags extracted from the caption (from upstream caption.hashtags). |
+| `mentions` | `array` | Accounts tagged in the caption (from upstream caption.mentions). |
+| `post_url` | `string` | Canonical https://www.instagram.com/p/<code>/ (or /reel/<code>/ for Reels) URL. |
+| `post_type` | `string` | Structured field returned per record |
+| `media_url` | `string` | Direct image URL (first image_versions item) or video URL for video posts. |
+
+*Plus 49 additional documented fields. See the full schema on [`/scrapers/instagram-hashtag-posts-reels-scraper-no-login/`](/scrapers/instagram-hashtag-posts-reels-scraper-no-login/).*
+
 
 ## Why scraping Instagram hashtag posts reels without getting blocked is hard in 2026
 
@@ -340,7 +354,7 @@ If you are a **social media manager**, this replaces the manual Instagram hashta
 
 ## Try it now
 
-Ready to run it yourself? **[Open Instagram Hashtag Posts & Reels Scraper · No Login on Apify →](https://apify.com/data-slayer/instagram-hashtag-posts-reels-scraper-no-login?utm_source=github&utm_medium=use-case&utm_campaign=scrape-instagram-hashtag-posts-reels-without-login)**
+Ready to run it yourself? **[Open Instagram Hashtag Posts & Reels Scraper · No Login on Apify →](https://apify.com/data-slayer/instagram-hashtag-posts-reels-scraper-no-login?utm_source=dataslayer_dev&utm_medium=playbooks&utm_campaign=scrape-instagram-hashtag-posts-reels-without-login)**
 
 No login, no code. Free tier included.
 
