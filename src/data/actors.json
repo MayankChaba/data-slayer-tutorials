@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:09:08.754Z",
+  "generatedAt": "2026-12-28T19:30:34.344Z",
   "source": "apify",
   "username": "data-slayer",
   "publisher": "Data Slayer",
@@ -28,7 +28,7 @@
       "createdAt": "2026-05-12T12:13:37.637Z",
       "modifiedAt": "2026-12-25T12:46:56.287Z",
       "stats": {
-        "totalRuns": 3078772,
+        "totalRuns": 3079691,
         "runs30": 1070352,
         "succeeded30": 1069577,
         "failed30": 135,
@@ -38,7 +38,7 @@
         "users30": 1485,
         "rating": 5,
         "reviewCount": 2,
-        "lastRunStartedAt": "2026-12-28T19:08:50.838Z"
+        "lastRunStartedAt": "2026-12-28T19:30:10.353Z"
       },
       "pricing": {
         "model": "PAY_PER_EVENT",
@@ -907,7 +907,7 @@
       "createdAt": "2026-05-12T12:09:56.220Z",
       "modifiedAt": "2026-12-22T10:43:36.272Z",
       "stats": {
-        "totalRuns": 400910,
+        "totalRuns": 400917,
         "runs30": 260414,
         "succeeded30": 260375,
         "failed30": 7,
@@ -917,7 +917,7 @@
         "users30": 147,
         "rating": 0,
         "reviewCount": 0,
-        "lastRunStartedAt": "2026-12-28T19:07:04.653Z"
+        "lastRunStartedAt": "2026-12-28T19:26:04.861Z"
       },
       "pricing": {
         "model": "PAY_PER_EVENT",
@@ -1202,7 +1202,7 @@
       "createdAt": "2026-05-12T12:12:18.047Z",
       "modifiedAt": "2026-12-25T12:47:24.434Z",
       "stats": {
-        "totalRuns": 262112,
+        "totalRuns": 262182,
         "runs30": 125349,
         "succeeded30": 125311,
         "failed30": 0,
@@ -1212,7 +1212,7 @@
         "users30": 859,
         "rating": 1.7966637732491861,
         "reviewCount": 3,
-        "lastRunStartedAt": "2026-12-28T19:08:50.576Z"
+        "lastRunStartedAt": "2026-12-28T19:29:51.170Z"
       },
       "pricing": {
         "model": "PAY_PER_EVENT",
@@ -2076,17 +2076,17 @@
       "createdAt": "2026-03-03T14:11:12.750Z",
       "modifiedAt": "2026-12-25T12:48:18.816Z",
       "stats": {
-        "totalRuns": 240991,
+        "totalRuns": 241023,
         "runs30": 101905,
         "succeeded30": 100777,
         "failed30": 184,
         "aborted30": 904,
         "timedOut30": 40,
-        "totalUsers": 1554,
-        "users30": 360,
+        "totalUsers": 1558,
+        "users30": 364,
         "rating": 5,
         "reviewCount": 1,
-        "lastRunStartedAt": "2026-12-28T19:07:22.912Z"
+        "lastRunStartedAt": "2026-12-28T19:30:07.220Z"
       },
       "pricing": {
         "model": "PAY_PER_EVENT",
@@ -2939,17 +2939,17 @@
       "createdAt": "2025-12-14T07:35:25.754Z",
       "modifiedAt": "2026-12-25T12:46:54.353Z",
       "stats": {
-        "totalRuns": 320781,
+        "totalRuns": 320823,
         "runs30": 72981,
         "succeeded30": 72327,
         "failed30": 160,
         "aborted30": 387,
         "timedOut30": 107,
-        "totalUsers": 7229,
-        "users30": 1571,
+        "totalUsers": 7230,
+        "users30": 1572,
         "rating": 4.999999999999999,
         "reviewCount": 3,
-        "lastRunStartedAt": "2026-12-28T19:07:04.508Z"
+        "lastRunStartedAt": "2026-12-28T19:29:19.904Z"
       },
       "pricing": {
         "model": "PAY_PER_EVENT",
@@ -4013,17 +4013,17 @@
       "createdAt": "2025-12-14T06:13:25.047Z",
       "modifiedAt": "2026-12-25T12:47:13.313Z",
       "stats": {
-        "totalRuns": 478321,
+        "totalRuns": 478370,
         "runs30": 69896,
         "succeeded30": 69682,
         "failed30": 126,
         "aborted30": 27,
         "timedOut30": 61,
-        "totalUsers": 4593,
-        "users30": 592,
+        "totalUsers": 4594,
+        "users30": 593,
         "rating": 0,
         "reviewCount": 0,
-        "lastRunStartedAt": "2026-12-28T19:06:17.323Z"
+        "lastRunStartedAt": "2026-12-28T19:30:01.138Z"
       },
       "pricing": {
         "model": "PAY_PER_EVENT",
@@ -5002,7 +5002,7 @@
       "createdAt": "2025-12-14T07:33:43.521Z",
       "modifiedAt": "2026-12-22T10:43:41.952Z",
       "stats": {
-        "totalRuns": 477427,
+        "totalRuns": 477429,
         "runs30": 29195,
         "succeeded30": 28861,
         "failed30": 177,
@@ -5012,7 +5012,7 @@
         "users30": 269,
         "rating": 0,
         "reviewCount": 0,
-        "lastRunStartedAt": "2026-12-28T19:04:01.560Z"
+        "lastRunStartedAt": "2026-12-28T19:23:01.071Z"
       },
       "pricing": {
         "model": "PAY_PER_EVENT",
@@ -21995,7 +21995,7 @@
       "createdAt": "2025-12-14T09:49:35.418Z",
       "modifiedAt": "2026-12-25T12:45:37.506Z",
       "stats": {
-        "totalRuns": 74844,
+        "totalRuns": 74846,
         "runs30": 7899,
         "succeeded30": 7892,
         "failed30": 1,
@@ -22005,7 +22005,7 @@
         "users30": 207,
         "rating": 0,
         "reviewCount": 0,
-        "lastRunStartedAt": "2026-12-28T18:53:13.540Z"
+        "lastRunStartedAt": "2026-12-28T19:13:26.872Z"
       },
       "pricing": {
         "model": "PAY_PER_EVENT",
@@ -22168,7 +22168,7 @@
       "createdAt": "2026-05-12T12:11:56.635Z",
       "modifiedAt": "2026-12-18T08:19:25.371Z",
       "stats": {
-        "totalRuns": 21245,
+        "totalRuns": 21246,
         "runs30": 6862,
         "succeeded30": 6832,
         "failed30": 0,
@@ -22178,7 +22178,7 @@
         "users30": 53,
         "rating": 0,
         "reviewCount": 0,
-        "lastRunStartedAt": "2026-12-28T19:07:36.263Z"
+        "lastRunStartedAt": "2026-12-28T19:27:39.151Z"
       },
       "pricing": {
         "model": "PAY_PER_EVENT",
@@ -23729,7 +23729,7 @@
       "createdAt": "2026-09-23T18:35:20.011Z",
       "modifiedAt": "2026-12-25T11:57:36.497Z",
       "stats": {
-        "totalRuns": 7825,
+        "totalRuns": 7833,
         "runs30": 3624,
         "succeeded30": 2897,
         "failed30": 726,
@@ -23739,7 +23739,7 @@
         "users30": 156,
         "rating": 0,
         "reviewCount": 0,
-        "lastRunStartedAt": "2026-12-28T17:50:19.620Z"
+        "lastRunStartedAt": "2026-12-28T19:19:36.396Z"
       },
       "pricing": {
         "model": "PAY_PER_EVENT",
@@ -23954,7 +23954,16 @@
         ],
         "max_results": 25
       },
-      "sampleOutput": null,
+      "sampleOutput": {
+        "full_name": "Andrew Tappata",
+        "first_name": "Andrew",
+        "last_name": "Tappata",
+        "profile_url": "https://www.linkedin.com/in/ACwAAAD8q-sBBqSrBilg4n_jI4EOUTeQuJouico",
+        "location": "Greater Philadelphia",
+        "summary": "What Sets Me Apart\n\n• Partner with business stakeholders to align data and AI…",
+        "input_page": 1,
+        "fetched_at": "2026-12-22T10:50:47Z"
+      },
       "version": "1.0.8",
       "updatedAt": "2026-12-22T10:50:33.629Z"
     },
@@ -24531,17 +24540,17 @@
       "createdAt": "2026-05-12T12:09:34.819Z",
       "modifiedAt": "2026-12-25T12:45:33.125Z",
       "stats": {
-        "totalRuns": 47522,
+        "totalRuns": 47594,
         "runs30": 2585,
         "succeeded30": 2582,
         "failed30": 0,
         "aborted30": 2,
         "timedOut30": 1,
-        "totalUsers": 1096,
-        "users30": 314,
+        "totalUsers": 1097,
+        "users30": 315,
         "rating": 0,
         "reviewCount": 0,
-        "lastRunStartedAt": "2026-12-28T19:08:53.191Z"
+        "lastRunStartedAt": "2026-12-28T19:13:02.214Z"
       },
       "pricing": {
         "model": "PAY_PER_EVENT",
@@ -24761,7 +24770,7 @@
       "createdAt": "2026-09-14T19:57:42.960Z",
       "modifiedAt": "2026-12-25T17:15:20.018Z",
       "stats": {
-        "totalRuns": 28676,
+        "totalRuns": 28678,
         "runs30": 1047,
         "succeeded30": 1044,
         "failed30": 3,
@@ -24771,7 +24780,7 @@
         "users30": 67,
         "rating": 0,
         "reviewCount": 0,
-        "lastRunStartedAt": "2026-12-28T14:31:14.280Z"
+        "lastRunStartedAt": "2026-12-28T19:18:29.022Z"
       },
       "pricing": {
         "model": "PAY_PER_EVENT",
@@ -25627,7 +25636,7 @@
       "createdAt": "2026-09-23T09:32:52.650Z",
       "modifiedAt": "2026-12-22T10:44:46.488Z",
       "stats": {
-        "totalRuns": 1098,
+        "totalRuns": 1099,
         "runs30": 774,
         "succeeded30": 763,
         "failed30": 1,
@@ -25637,7 +25646,7 @@
         "users30": 7,
         "rating": 0,
         "reviewCount": 0,
-        "lastRunStartedAt": "2026-12-28T18:25:15.793Z"
+        "lastRunStartedAt": "2026-12-28T19:25:12.944Z"
       },
       "pricing": {
         "model": "PAY_PER_EVENT",
@@ -38041,7 +38050,7 @@
       "createdAt": "2026-09-20T19:21:52.373Z",
       "modifiedAt": "2026-12-11T11:08:56.822Z",
       "stats": {
-        "totalRuns": 428,
+        "totalRuns": 430,
         "runs30": 305,
         "succeeded30": 305,
         "failed30": 0,
@@ -38051,7 +38060,7 @@
         "users30": 2,
         "rating": 0,
         "reviewCount": 0,
-        "lastRunStartedAt": "2026-12-28T16:15:52.100Z"
+        "lastRunStartedAt": "2026-12-28T19:28:34.212Z"
       },
       "pricing": {
         "model": "PAY_PER_EVENT",
@@ -65672,6 +65681,224 @@
       "updatedAt": "2026-09-25T19:49:55.911Z"
     },
     {
+      "id": "Fm7A4TeWmvsTgyLUW",
+      "apifyName": "linkedin-hiring-pulse",
+      "slug": "linkedin-hiring-pulse",
+      "title": "LinkedIn Hiring Pulse",
+      "name": "LinkedIn Hiring Pulse",
+      "tags": [],
+      "description": "Spot the accounts in a buying window. Enter LinkedIn company URLs; the Actor reads LinkedIn's own headcount and hiring trends, open roles by function, median tenure, and alumni counts, then returns a hiring-pulse score per account. No cookies, no login.",
+      "seoTitle": "LinkedIn Hiring Pulse · Account Hiring Signals",
+      "seoDescription": "Score LinkedIn accounts by headcount growth, hiring trends, open roles by function, and tenure. Find accounts in a buying window. No cookies.",
+      "platform": "linkedin",
+      "categories": [
+        "LEAD_GENERATION",
+        "MARKETING"
+      ],
+      "pictureUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/yptHv7cRaCT7swV9V-actor-mBb76GaeaXhORoEZC-j5fmvsbfX9-LinkedIn_actors_logo.png",
+      "apifyUrl": "https://apify.com/data-slayer/linkedin-hiring-pulse",
+      "createdAt": "2026-09-25T10:47:34.961Z",
+      "modifiedAt": "2026-09-28T11:02:50.032Z",
+      "stats": {
+        "totalRuns": 60,
+        "runs30": 1,
+        "succeeded30": 1,
+        "failed30": 0,
+        "aborted30": 0,
+        "timedOut30": 0,
+        "totalUsers": 2,
+        "users30": 2,
+        "rating": 0,
+        "reviewCount": 0,
+        "lastRunStartedAt": "2026-11-24T22:08:35.214Z"
+      },
+      "pricing": {
+        "model": "PAY_PER_EVENT",
+        "primaryTitle": "Company Scored",
+        "per1k": 50,
+        "per1kFrom": 50,
+        "hasTiers": false,
+        "startUsd": 0.05,
+        "events": [
+          {
+            "key": "apify-actor-start",
+            "title": "Actor Start",
+            "description": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isPrimary": false,
+            "isStart": true,
+            "priceUsd": 0.05,
+            "lowestUsd": 0.05,
+            "tiers": null
+          },
+          {
+            "key": "company-scored",
+            "title": "Company Scored",
+            "description": "Charged once per company scored row written.",
+            "isPrimary": true,
+            "isStart": false,
+            "priceUsd": 0.05,
+            "lowestUsd": 0.05,
+            "tiers": null
+          }
+        ]
+      },
+      "input": {
+        "fields": [
+          {
+            "key": "company_urls",
+            "title": "Company URLs",
+            "type": "array",
+            "nullable": false,
+            "description": "LinkedIn company page URLs or slugs to score for hiring momentum.",
+            "required": true
+          }
+        ],
+        "required": [
+          "company_urls"
+        ]
+      },
+      "output": [
+        {
+          "key": "schemaVersion",
+          "title": "Schema version",
+          "type": "string",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "checkedAt",
+          "title": "Checked at",
+          "type": "string",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "companyUrl",
+          "title": "Company URL",
+          "type": "string",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "companyName",
+          "title": "Company",
+          "type": "string",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "companyIndustry",
+          "title": "Industry",
+          "type": "string",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "companyHeadcount",
+          "title": "Headcount range",
+          "type": "string",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "totalEmployees",
+          "title": "Total employees",
+          "type": "integer",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "headcountGrowthPct",
+          "title": "Headcount growth %",
+          "type": "number",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "headcountGrowthPeriod",
+          "title": "Growth period",
+          "type": "string",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "totalHires",
+          "title": "Total hires tracked",
+          "type": "integer",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "recentHireCount",
+          "title": "Most recent month hires",
+          "type": "integer",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "hiringTrend",
+          "title": "Hiring trend",
+          "type": "string",
+          "nullable": false,
+          "description": "up | flat | down"
+        },
+        {
+          "key": "totalOpenRoles",
+          "title": "Total open roles",
+          "type": "integer",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "openRolesByFunction",
+          "title": "Open roles by function",
+          "type": "array",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "topHiringFunction",
+          "title": "Top hiring function",
+          "type": "string",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "medianEmployeeTenure",
+          "title": "Median tenure",
+          "type": "string",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "alumniCount",
+          "title": "Alumni count",
+          "type": "integer",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "hiringScore",
+          "title": "Hiring pulse",
+          "type": "integer",
+          "nullable": false,
+          "description": "0-100; higher means the account is growing headcount faster"
+        },
+        {
+          "key": "collectedAt",
+          "title": "Collected at",
+          "type": "string",
+          "nullable": false,
+          "description": ""
+        }
+      ],
+      "outputSource": "schema",
+      "exampleInput": null,
+      "sampleOutput": null,
+      "version": "1.0.4",
+      "updatedAt": "2026-09-25T19:51:27.968Z"
+    },
+    {
       "id": "vFnH0tMhvnzdqiY2M",
       "apifyName": "linkedin-competitor-hijack-leads",
       "slug": "linkedin-competitor-hijack-leads",
@@ -65901,224 +66128,6 @@
       "sampleOutput": null,
       "version": "1.0.4",
       "updatedAt": "2026-09-25T19:51:52.723Z"
-    },
-    {
-      "id": "Fm7A4TeWmvsTgyLUW",
-      "apifyName": "linkedin-hiring-pulse",
-      "slug": "linkedin-hiring-pulse",
-      "title": "LinkedIn Hiring Pulse",
-      "name": "LinkedIn Hiring Pulse",
-      "tags": [],
-      "description": "Spot the accounts in a buying window. Enter LinkedIn company URLs; the Actor reads LinkedIn's own headcount and hiring trends, open roles by function, median tenure, and alumni counts, then returns a hiring-pulse score per account. No cookies, no login.",
-      "seoTitle": "LinkedIn Hiring Pulse · Account Hiring Signals",
-      "seoDescription": "Score LinkedIn accounts by headcount growth, hiring trends, open roles by function, and tenure. Find accounts in a buying window. No cookies.",
-      "platform": "linkedin",
-      "categories": [
-        "LEAD_GENERATION",
-        "MARKETING"
-      ],
-      "pictureUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/yptHv7cRaCT7swV9V-actor-mBb76GaeaXhORoEZC-j5fmvsbfX9-LinkedIn_actors_logo.png",
-      "apifyUrl": "https://apify.com/data-slayer/linkedin-hiring-pulse",
-      "createdAt": "2026-09-25T10:47:34.961Z",
-      "modifiedAt": "2026-09-28T11:02:50.032Z",
-      "stats": {
-        "totalRuns": 60,
-        "runs30": 1,
-        "succeeded30": 1,
-        "failed30": 0,
-        "aborted30": 0,
-        "timedOut30": 0,
-        "totalUsers": 2,
-        "users30": 2,
-        "rating": 0,
-        "reviewCount": 0,
-        "lastRunStartedAt": "2026-11-24T22:08:35.214Z"
-      },
-      "pricing": {
-        "model": "PAY_PER_EVENT",
-        "primaryTitle": "Company Scored",
-        "per1k": 50,
-        "per1kFrom": 50,
-        "hasTiers": false,
-        "startUsd": 0.05,
-        "events": [
-          {
-            "key": "apify-actor-start",
-            "title": "Actor Start",
-            "description": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-            "isPrimary": false,
-            "isStart": true,
-            "priceUsd": 0.05,
-            "lowestUsd": 0.05,
-            "tiers": null
-          },
-          {
-            "key": "company-scored",
-            "title": "Company Scored",
-            "description": "Charged once per company scored row written.",
-            "isPrimary": true,
-            "isStart": false,
-            "priceUsd": 0.05,
-            "lowestUsd": 0.05,
-            "tiers": null
-          }
-        ]
-      },
-      "input": {
-        "fields": [
-          {
-            "key": "company_urls",
-            "title": "Company URLs",
-            "type": "array",
-            "nullable": false,
-            "description": "LinkedIn company page URLs or slugs to score for hiring momentum.",
-            "required": true
-          }
-        ],
-        "required": [
-          "company_urls"
-        ]
-      },
-      "output": [
-        {
-          "key": "schemaVersion",
-          "title": "Schema version",
-          "type": "string",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "checkedAt",
-          "title": "Checked at",
-          "type": "string",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "companyUrl",
-          "title": "Company URL",
-          "type": "string",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "companyName",
-          "title": "Company",
-          "type": "string",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "companyIndustry",
-          "title": "Industry",
-          "type": "string",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "companyHeadcount",
-          "title": "Headcount range",
-          "type": "string",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "totalEmployees",
-          "title": "Total employees",
-          "type": "integer",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "headcountGrowthPct",
-          "title": "Headcount growth %",
-          "type": "number",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "headcountGrowthPeriod",
-          "title": "Growth period",
-          "type": "string",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "totalHires",
-          "title": "Total hires tracked",
-          "type": "integer",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "recentHireCount",
-          "title": "Most recent month hires",
-          "type": "integer",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "hiringTrend",
-          "title": "Hiring trend",
-          "type": "string",
-          "nullable": false,
-          "description": "up | flat | down"
-        },
-        {
-          "key": "totalOpenRoles",
-          "title": "Total open roles",
-          "type": "integer",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "openRolesByFunction",
-          "title": "Open roles by function",
-          "type": "array",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "topHiringFunction",
-          "title": "Top hiring function",
-          "type": "string",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "medianEmployeeTenure",
-          "title": "Median tenure",
-          "type": "string",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "alumniCount",
-          "title": "Alumni count",
-          "type": "integer",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "hiringScore",
-          "title": "Hiring pulse",
-          "type": "integer",
-          "nullable": false,
-          "description": "0-100; higher means the account is growing headcount faster"
-        },
-        {
-          "key": "collectedAt",
-          "title": "Collected at",
-          "type": "string",
-          "nullable": false,
-          "description": ""
-        }
-      ],
-      "outputSource": "schema",
-      "exampleInput": null,
-      "sampleOutput": null,
-      "version": "1.0.4",
-      "updatedAt": "2026-09-25T19:51:27.968Z"
     },
     {
       "id": "GCZtuUZuAygftzA31",
@@ -66872,236 +66881,6 @@
       "updatedAt": "2026-12-10T22:08:41.077Z"
     },
     {
-      "id": "boGM1Lk97q4fCRw8v",
-      "apifyName": "reddit-user-scraper",
-      "slug": "reddit-user-scraper",
-      "title": "Reddit User Scraper · Profiles, Karma & Post History",
-      "name": "Reddit User Scraper",
-      "tags": [
-        "Profiles, Karma & Post History"
-      ],
-      "description": "Scrape public Reddit user profiles in bulk — karma breakdown, account age (cake day), user activity stats, submitted posts, comment history, and subreddit authority rank — no login or Reddit API key. Ideal for vetting influencers, journalists, community experts, and lead profiles.",
-      "seoTitle": "Reddit User Scraper – Profiles, Karma & Post History",
-      "seoDescription": "Bulk scrape Reddit user profiles, karma split, cake day, posts, comments, and subreddit rank. No login or API key. $1.20/1K. Export JSON, CSV, Excel.",
-      "platform": "reddit",
-      "categories": [
-        "SOCIAL_MEDIA",
-        "LEAD_GENERATION",
-        "MARKETING"
-      ],
-      "pictureUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/yptHv7cRaCT7swV9V-actor-boGM1Lk97q4fCRw8v-2FbZxZamOy-actor-picture.png",
-      "apifyUrl": "https://apify.com/data-slayer/reddit-user-scraper",
-      "createdAt": "2026-12-10T22:08:47.870Z",
-      "modifiedAt": "2026-12-11T23:07:05.824Z",
-      "stats": {
-        "totalRuns": 1,
-        "runs30": 0,
-        "succeeded30": 0,
-        "failed30": 0,
-        "aborted30": 0,
-        "timedOut30": 0,
-        "totalUsers": 1,
-        "users30": 0,
-        "rating": 0,
-        "reviewCount": 0,
-        "lastRunStartedAt": "2026-12-10T22:10:50.894Z"
-      },
-      "pricing": {
-        "model": "PAY_PER_EVENT",
-        "primaryTitle": "User or history item",
-        "per1k": 1.2,
-        "per1kFrom": 0.7,
-        "hasTiers": true,
-        "startUsd": 0.0005,
-        "events": [
-          {
-            "key": "apify-actor-start",
-            "title": "Actor Start",
-            "description": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-            "isPrimary": false,
-            "isStart": true,
-            "priceUsd": 0.0005,
-            "lowestUsd": 0.0005,
-            "tiers": null
-          },
-          {
-            "key": "apify-default-dataset-item",
-            "title": "User or history item",
-            "description": "Charged per user profile, post, or comment exported.",
-            "isPrimary": true,
-            "isStart": false,
-            "priceUsd": 0.0012,
-            "lowestUsd": 0.0007,
-            "tiers": {
-              "FREE": 0.0012,
-              "BRONZE": 0.001,
-              "SILVER": 0.00085,
-              "GOLD": 0.0007,
-              "PLATINUM": 0.0007,
-              "DIAMOND": 0.0007
-            }
-          }
-        ]
-      },
-      "input": {
-        "fields": [
-          {
-            "key": "usernames",
-            "title": "Reddit Usernames or Profile URLs",
-            "type": "array",
-            "nullable": false,
-            "description": "One or more Reddit usernames or profile URLs (e.g. 'spez', 'u/govschwarzenegger').",
-            "required": true,
-            "default": [
-              "spez"
-            ]
-          },
-          {
-            "key": "includePosts",
-            "title": "Include User's Submitted Posts",
-            "type": "boolean",
-            "nullable": false,
-            "description": "Export recent or top submitted posts for each user.",
-            "required": false,
-            "default": true
-          },
-          {
-            "key": "includeComments",
-            "title": "Include User's Comments",
-            "type": "boolean",
-            "nullable": false,
-            "description": "Export recent or top comments for each user.",
-            "required": false,
-            "default": true
-          },
-          {
-            "key": "sort",
-            "title": "History Sort Order",
-            "type": "string",
-            "nullable": false,
-            "description": "Sort user posts and comments by newest or top upvoted.",
-            "required": false,
-            "default": "new",
-            "enum": [
-              "new",
-              "top"
-            ]
-          },
-          {
-            "key": "maxItemsPerUser",
-            "title": "Max Posts & Comments per User",
-            "type": "integer",
-            "nullable": false,
-            "description": "Maximum total history items (posts + comments) per user (set 0 for profile + stats only).",
-            "required": false,
-            "default": 25
-          },
-          {
-            "key": "rankSubreddit",
-            "title": "Check User Post Rank in Subreddit (Optional)",
-            "type": "string",
-            "nullable": false,
-            "description": "Optional subreddit name (e.g. 'announcements' or 'SaaS') to measure each user's post rank in that community.",
-            "required": false
-          }
-        ],
-        "required": [
-          "usernames"
-        ]
-      },
-      "output": [
-        {
-          "key": "recordType",
-          "title": "",
-          "type": "string",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "username",
-          "title": "",
-          "type": "string",
-          "nullable": false,
-          "description": ""
-        },
-        {
-          "key": "totalKarma",
-          "title": "",
-          "type": "integer",
-          "nullable": true,
-          "description": ""
-        },
-        {
-          "key": "linkKarma",
-          "title": "",
-          "type": "integer",
-          "nullable": true,
-          "description": ""
-        },
-        {
-          "key": "commentKarma",
-          "title": "",
-          "type": "integer",
-          "nullable": true,
-          "description": ""
-        },
-        {
-          "key": "subreddit",
-          "title": "",
-          "type": "string",
-          "nullable": true,
-          "description": ""
-        },
-        {
-          "key": "title",
-          "title": "",
-          "type": "string",
-          "nullable": true,
-          "description": ""
-        },
-        {
-          "key": "body",
-          "title": "",
-          "type": "string",
-          "nullable": true,
-          "description": ""
-        },
-        {
-          "key": "score",
-          "title": "",
-          "type": "integer",
-          "nullable": true,
-          "description": ""
-        },
-        {
-          "key": "postUrl",
-          "title": "",
-          "type": "string",
-          "nullable": true,
-          "description": ""
-        },
-        {
-          "key": "createdAt",
-          "title": "",
-          "type": "string",
-          "nullable": true,
-          "description": ""
-        },
-        {
-          "key": "collectedAt",
-          "title": "",
-          "type": "string",
-          "nullable": false,
-          "description": ""
-        }
-      ],
-      "outputSource": "schema",
-      "exampleInput": null,
-      "sampleOutput": null,
-      "version": "1.0.1",
-      "updatedAt": "2026-12-10T22:09:05.894Z"
-    },
-    {
       "id": "zcShZbiljVHaqE6ne",
       "apifyName": "reddit-lead-finder-monitor",
       "slug": "reddit-lead-finder-monitor",
@@ -67370,6 +67149,236 @@
       "sampleOutput": null,
       "version": "1.0.2",
       "updatedAt": "2026-12-10T22:10:31.770Z"
+    },
+    {
+      "id": "boGM1Lk97q4fCRw8v",
+      "apifyName": "reddit-user-scraper",
+      "slug": "reddit-user-scraper",
+      "title": "Reddit User Scraper · Profiles, Karma & Post History",
+      "name": "Reddit User Scraper",
+      "tags": [
+        "Profiles, Karma & Post History"
+      ],
+      "description": "Scrape public Reddit user profiles in bulk — karma breakdown, account age (cake day), user activity stats, submitted posts, comment history, and subreddit authority rank — no login or Reddit API key. Ideal for vetting influencers, journalists, community experts, and lead profiles.",
+      "seoTitle": "Reddit User Scraper – Profiles, Karma & Post History",
+      "seoDescription": "Bulk scrape Reddit user profiles, karma split, cake day, posts, comments, and subreddit rank. No login or API key. $1.20/1K. Export JSON, CSV, Excel.",
+      "platform": "reddit",
+      "categories": [
+        "SOCIAL_MEDIA",
+        "LEAD_GENERATION",
+        "MARKETING"
+      ],
+      "pictureUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/yptHv7cRaCT7swV9V-actor-boGM1Lk97q4fCRw8v-2FbZxZamOy-actor-picture.png",
+      "apifyUrl": "https://apify.com/data-slayer/reddit-user-scraper",
+      "createdAt": "2026-12-10T22:08:47.870Z",
+      "modifiedAt": "2026-12-11T23:07:05.824Z",
+      "stats": {
+        "totalRuns": 1,
+        "runs30": 0,
+        "succeeded30": 0,
+        "failed30": 0,
+        "aborted30": 0,
+        "timedOut30": 0,
+        "totalUsers": 1,
+        "users30": 0,
+        "rating": 0,
+        "reviewCount": 0,
+        "lastRunStartedAt": "2026-12-10T22:10:50.894Z"
+      },
+      "pricing": {
+        "model": "PAY_PER_EVENT",
+        "primaryTitle": "User or history item",
+        "per1k": 1.2,
+        "per1kFrom": 0.7,
+        "hasTiers": true,
+        "startUsd": 0.0005,
+        "events": [
+          {
+            "key": "apify-actor-start",
+            "title": "Actor Start",
+            "description": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isPrimary": false,
+            "isStart": true,
+            "priceUsd": 0.0005,
+            "lowestUsd": 0.0005,
+            "tiers": null
+          },
+          {
+            "key": "apify-default-dataset-item",
+            "title": "User or history item",
+            "description": "Charged per user profile, post, or comment exported.",
+            "isPrimary": true,
+            "isStart": false,
+            "priceUsd": 0.0012,
+            "lowestUsd": 0.0007,
+            "tiers": {
+              "FREE": 0.0012,
+              "BRONZE": 0.001,
+              "SILVER": 0.00085,
+              "GOLD": 0.0007,
+              "PLATINUM": 0.0007,
+              "DIAMOND": 0.0007
+            }
+          }
+        ]
+      },
+      "input": {
+        "fields": [
+          {
+            "key": "usernames",
+            "title": "Reddit Usernames or Profile URLs",
+            "type": "array",
+            "nullable": false,
+            "description": "One or more Reddit usernames or profile URLs (e.g. 'spez', 'u/govschwarzenegger').",
+            "required": true,
+            "default": [
+              "spez"
+            ]
+          },
+          {
+            "key": "includePosts",
+            "title": "Include User's Submitted Posts",
+            "type": "boolean",
+            "nullable": false,
+            "description": "Export recent or top submitted posts for each user.",
+            "required": false,
+            "default": true
+          },
+          {
+            "key": "includeComments",
+            "title": "Include User's Comments",
+            "type": "boolean",
+            "nullable": false,
+            "description": "Export recent or top comments for each user.",
+            "required": false,
+            "default": true
+          },
+          {
+            "key": "sort",
+            "title": "History Sort Order",
+            "type": "string",
+            "nullable": false,
+            "description": "Sort user posts and comments by newest or top upvoted.",
+            "required": false,
+            "default": "new",
+            "enum": [
+              "new",
+              "top"
+            ]
+          },
+          {
+            "key": "maxItemsPerUser",
+            "title": "Max Posts & Comments per User",
+            "type": "integer",
+            "nullable": false,
+            "description": "Maximum total history items (posts + comments) per user (set 0 for profile + stats only).",
+            "required": false,
+            "default": 25
+          },
+          {
+            "key": "rankSubreddit",
+            "title": "Check User Post Rank in Subreddit (Optional)",
+            "type": "string",
+            "nullable": false,
+            "description": "Optional subreddit name (e.g. 'announcements' or 'SaaS') to measure each user's post rank in that community.",
+            "required": false
+          }
+        ],
+        "required": [
+          "usernames"
+        ]
+      },
+      "output": [
+        {
+          "key": "recordType",
+          "title": "",
+          "type": "string",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "username",
+          "title": "",
+          "type": "string",
+          "nullable": false,
+          "description": ""
+        },
+        {
+          "key": "totalKarma",
+          "title": "",
+          "type": "integer",
+          "nullable": true,
+          "description": ""
+        },
+        {
+          "key": "linkKarma",
+          "title": "",
+          "type": "integer",
+          "nullable": true,
+          "description": ""
+        },
+        {
+          "key": "commentKarma",
+          "title": "",
+          "type": "integer",
+          "nullable": true,
+          "description": ""
+        },
+        {
+          "key": "subreddit",
+          "title": "",
+          "type": "string",
+          "nullable": true,
+          "description": ""
+        },
+        {
+          "key": "title",
+          "title": "",
+          "type": "string",
+          "nullable": true,
+          "description": ""
+        },
+        {
+          "key": "body",
+          "title": "",
+          "type": "string",
+          "nullable": true,
+          "description": ""
+        },
+        {
+          "key": "score",
+          "title": "",
+          "type": "integer",
+          "nullable": true,
+          "description": ""
+        },
+        {
+          "key": "postUrl",
+          "title": "",
+          "type": "string",
+          "nullable": true,
+          "description": ""
+        },
+        {
+          "key": "createdAt",
+          "title": "",
+          "type": "string",
+          "nullable": true,
+          "description": ""
+        },
+        {
+          "key": "collectedAt",
+          "title": "",
+          "type": "string",
+          "nullable": false,
+          "description": ""
+        }
+      ],
+      "outputSource": "schema",
+      "exampleInput": null,
+      "sampleOutput": null,
+      "version": "1.0.1",
+      "updatedAt": "2026-12-10T22:09:05.894Z"
     },
     {
       "id": "iaMr9kW57f1y0hsLQ",

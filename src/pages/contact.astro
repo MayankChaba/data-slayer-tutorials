@@ -1,70 +1,244 @@
 ---
 import Base from "../layouts/Base.astro";
-import { site, apifyProfileUrl } from "../lib/site";
+import { site, apifyProfileUrl, platforms } from "../lib/site";
+import { getActors } from "../lib/actors";
+
+const topActors = getActors().slice(0, 30);
+const volumeOptions = [
+  { value: "Under 50K / mo", label: "Under 50K results / month (self-serve on Apify)" },
+  { value: "50K - 250K / mo", label: "50K – 250K results / month" },
+  { value: "250K - 1M / mo", label: "250K – 1M results / month (volume tier)" },
+  { value: "1M - 10M / mo", label: "1M – 10M results / month (custom volume)" },
+  { value: "10M+ / mo", label: "10M+ results / month / dedicated pipeline" },
+  { value: "Custom actor build", label: "Custom actor / new platform / new fields" },
+];
 ---
 
 <Base
-  title="Contact"
-  description={`How to reach ${site.wordmark} for actor support, custom scraping requirements, or partnerships.`}
+  title="Contact & Custom Volume Quotes"
+  description={`Request a custom volume quote, custom scraper build, or MCP integration from ${site.wordmark}.`}
 >
-  <section class="wrap pt-12 pb-10">
-    <h1 class="h-page max-w-[24ch]">Get in touch</h1>
-    <p class="lead mt-5 max-w-2xl">
-      Questions about a scraper, a bug report, custom volume pricing, or an MCP integration? Pick
-      the fastest channel below.
+  <section class="wrap pt-12 pb-8">
+    <p class="pill">
+      <span aria-hidden="true" class="size-1.5 rounded-full bg-brand"></span>
+      Direct response within 24 hours
+    </p>
+    <h1 class="h-page mt-5 max-w-[24ch]">Custom volume quotes &amp; support</h1>
+    <p class="lead mt-4 max-w-2xl">
+      Running 250K+ results/month, need a custom actor or missing fields, or integrating Data Slayer
+      into an agency or AI-agent product? Send your specs below for a direct quote.
     </p>
   </section>
 
-  <section class="wrap grid gap-6 pb-20 md:grid-cols-3">
-    <div class="panel flex flex-col p-6">
-      <p class="label text-brand">Fastest for actor bugs &amp; runs</p>
-      <h2 class="h-sub mt-2">Apify Store Issues</h2>
-      <p class="mt-2 text-[0.9375rem] text-muted">
-        Open an issue directly on the actor's Apify page and include your run ID. Issues are triaged
-        daily directly against run logs.
+  <section class="wrap grid gap-8 pb-16 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,0.9fr)] lg:items-start">
+    <form id="quote-form" class="panel p-6 sm:p-8" novalidate>
+      <h2 class="h-section">Request a custom quote</h2>
+      <p class="mt-2 text-sm text-muted">
+        Tell us what platform and volume you need. No sales fluff — we reply with exact pricing or
+        point you to the fastest self-serve actor.
       </p>
-      <a
-        href={apifyProfileUrl({ medium: "contact", campaign: "apify_issues" })}
-        target="_blank"
-        rel="noopener"
-        class="btn btn-primary mt-6 w-fit"
-      >
-        Open Apify profile ↗
-      </a>
-    </div>
 
-    <div class="panel flex flex-col p-6">
-      <p class="label">Docs &amp; site feedback</p>
-      <h2 class="h-sub mt-2">GitHub Repository</h2>
-      <p class="mt-2 text-[0.9375rem] text-muted">
-        Spot a missing playbook, schema question, or MCP example? Open an issue on our public
-        tutorials &amp; documentation repo.
-      </p>
-      <a
-        href={`${site.githubRepoUrl}/issues`}
-        target="_blank"
-        rel="noopener"
-        class="btn btn-secondary mt-6 w-fit"
-      >
-        Open GitHub issue ↗
-      </a>
-    </div>
+      <!-- Honeypot field for bots -->
+      <div class="hidden" aria-hidden="true">
+        <label>
+          Website
+          <input type="text" name="website" tabindex="-1" autocomplete="off" />
+        </label>
+      </div>
 
-    <div class="panel flex flex-col p-6">
-      <p class="label">Custom &amp; high-volume</p>
-      <h2 class="h-sub mt-2">Partnerships &amp; Enterprise</h2>
-      <p class="mt-2 text-[0.9375rem] text-muted">
-        Need custom fields, dedicated volume tiers, or a new platform actor? Message us via Apify
-        Store with your target platform and monthly volume.
-      </p>
-      <a
-        href={apifyProfileUrl({ medium: "contact", campaign: "custom_volume" })}
-        target="_blank"
-        rel="noopener"
-        class="btn btn-secondary mt-6 w-fit"
-      >
-        Message on Apify ↗
-      </a>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2">
+        <label class="block">
+          <span class="label block">Your name *</span>
+          <input
+            type="text"
+            name="name"
+            required
+            placeholder="Alex Rivera"
+            class="mt-2 w-full rounded-md border border-line-strong bg-bg px-3.5 py-2.5 text-sm text-text outline-none placeholder:text-faint focus:border-brand"
+          />
+        </label>
+        <label class="block">
+          <span class="label block">Work email *</span>
+          <input
+            type="email"
+            name="email"
+            required
+            placeholder="alex@company.com"
+            class="mt-2 w-full rounded-md border border-line-strong bg-bg px-3.5 py-2.5 text-sm text-text outline-none placeholder:text-faint focus:border-brand"
+          />
+        </label>
+      </div>
+
+      <div class="mt-4 grid gap-4 sm:grid-cols-2">
+        <label class="block">
+          <span class="label block">Company / agency</span>
+          <input
+            type="text"
+            name="company"
+            placeholder="Acme Growth Labs"
+            class="mt-2 w-full rounded-md border border-line-strong bg-bg px-3.5 py-2.5 text-sm text-text outline-none placeholder:text-faint focus:border-brand"
+          />
+        </label>
+        <label class="block">
+          <span class="label block">Primary platform</span>
+          <select
+            name="platform"
+            class="mt-2 w-full rounded-md border border-line-strong bg-bg px-3.5 py-2.5 text-sm text-text outline-none focus:border-brand"
+          >
+            {platforms.map((p) => <option value={p.label}>{p.label}</option>)}
+            <option value="Multiple platforms">Multiple platforms</option>
+            <option value="Other / Custom site">Other / Custom site</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="mt-4 grid gap-4 sm:grid-cols-2">
+        <label class="block">
+          <span class="label block">Estimated monthly volume *</span>
+          <select
+            name="monthly_volume"
+            required
+            class="mt-2 w-full rounded-md border border-line-strong bg-bg px-3.5 py-2.5 text-sm text-text outline-none focus:border-brand"
+          >
+            {volumeOptions.map((v) => <option value={v.value}>{v.label}</option>)}
+          </select>
+        </label>
+        <label class="block">
+          <span class="label block">Target scraper (optional)</span>
+          <select
+            name="actor_slug"
+            class="mt-2 w-full rounded-md border border-line-strong bg-bg px-3.5 py-2.5 text-sm text-text outline-none focus:border-brand"
+          >
+            <option value="">Not sure / custom build</option>
+            {topActors.map((a) => <option value={a.slug}>{a.name}</option>)}
+          </select>
+        </label>
+      </div>
+
+      <label class="mt-4 block">
+        <span class="label block">What data or workflow do you need? *</span>
+        <textarea
+          name="use_case"
+          required
+          rows="4"
+          placeholder="Example: Pull 500K Instagram Reels/month with audio metadata & creator emails into BigQuery, or build a custom scraper for..."
+          class="mt-2 w-full rounded-md border border-line-strong bg-bg px-3.5 py-2.5 text-sm text-text outline-none placeholder:text-faint focus:border-brand"
+        ></textarea>
+      </label>
+
+      <div id="quote-error" class="mt-4 hidden rounded-lg border border-red-500/40 bg-red-500/10 px-4 py-3 text-sm text-red-300" role="alert"></div>
+
+      <div id="quote-success" class="mt-4 hidden rounded-lg border border-live/40 bg-live/10 px-4 py-4 text-sm text-text" role="status">
+        <p class="font-medium text-live">Quote request received</p>
+        <p class="mt-1 text-muted">
+          Reference ID: <code id="quote-ref" class="font-mono text-text"></code>. We'll reply to your
+          email within 24 hours with exact volume rates or next steps.
+        </p>
+      </div>
+
+      <div class="mt-6 flex flex-wrap items-center gap-4">
+        <button id="quote-submit" type="submit" class="btn btn-primary">
+          Request quote
+        </button>
+        <span class="text-xs text-faint">Need self-serve right now? Every actor runs on Apify with $0 monthly minimum.</span>
+      </div>
+    </form>
+
+    <div class="space-y-4">
+      <div class="panel p-6">
+        <p class="label text-brand">Fastest for actor bugs &amp; runs</p>
+        <h2 class="h-sub mt-2">Apify Store Issues</h2>
+        <p class="mt-2 text-sm leading-relaxed text-muted">
+          If an existing run failed or returned unexpected fields, open an issue directly on the
+          actor's Apify page with your run ID. Issues are triaged daily against live run logs.
+        </p>
+        <a
+          href={apifyProfileUrl({ medium: "contact", campaign: "apify_issues" })}
+          target="_blank"
+          rel="noopener"
+          class="btn btn-sm btn-secondary mt-5"
+        >
+          Open Apify profile ↗
+        </a>
+      </div>
+
+      <div class="panel p-6">
+        <p class="label">MCP &amp; Docs</p>
+        <h2 class="h-sub mt-2">AI Agent &amp; Technical Specs</h2>
+        <p class="mt-2 text-sm leading-relaxed text-muted">
+          Wiring Data Slayer into Claude, Cursor, n8n, or your own backend? Grab ready-to-paste
+          configs and transparent per-1K pricing immediately.
+        </p>
+        <div class="mt-5 flex flex-wrap gap-2">
+          <a href="/mcp/" class="btn btn-sm btn-secondary">MCP setup</a>
+          <a href="/pricing.md" class="btn btn-sm btn-secondary">pricing.md</a>
+          <a href={`${site.githubRepoUrl}/issues`} target="_blank" rel="noopener" class="btn btn-sm btn-secondary">GitHub ↗</a>
+        </div>
+      </div>
     </div>
   </section>
+
+  <script is:inline>
+    (function () {
+      var form = document.getElementById("quote-form");
+      var submitBtn = document.getElementById("quote-submit");
+      var errBox = document.getElementById("quote-error");
+      var okBox = document.getElementById("quote-success");
+      var refEl = document.getElementById("quote-ref");
+      if (!form) return;
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        errBox.classList.add("hidden");
+        okBox.classList.add("hidden");
+
+        var fd = new FormData(form);
+        var payload = {
+          name: fd.get("name") || "",
+          email: fd.get("email") || "",
+          company: fd.get("company") || "",
+          platform: fd.get("platform") || "",
+          actor_slug: fd.get("actor_slug") || "",
+          monthly_volume: fd.get("monthly_volume") || "",
+          use_case: fd.get("use_case") || "",
+          website: fd.get("website") || "",
+          source_page: location.pathname
+        };
+
+        submitBtn.disabled = true;
+        var origText = submitBtn.textContent;
+        submitBtn.textContent = "Sending…";
+
+        try {
+          var res = await fetch("/api/contact", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+          var data = await res.json().catch(function () { return {}; });
+          if (!res.ok || !data.ok) {
+            errBox.textContent = data.error || "Something went wrong. Please check your details and try again.";
+            errBox.classList.remove("hidden");
+            return;
+          }
+          refEl.textContent = data.id || "submitted";
+          okBox.classList.remove("hidden");
+          form.reset();
+          if (typeof window.gtag === "function") {
+            window.gtag("event", "quote_request_submitted", {
+              platform: payload.platform,
+              monthly_volume: payload.monthly_volume,
+              actor_slug: payload.actor_slug || "custom"
+            });
+          }
+        } catch (_) {
+          errBox.textContent = "Network error while sending request. Please try again.";
+          errBox.classList.remove("hidden");
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = origText;
+        }
+      });
+    })();
+  </script>
 </Base>

@@ -1,0 +1,161 @@
+---
+import { highlight } from "../lib/highlight";
+
+interface Props {
+  sample: Record<string, unknown>;
+  actorName: string;
+  totalFieldCount: number;
+}
+const { sample, actorName, totalFieldCount } = Astro.props;
+
+const PRIORITY_RE =
+  /^(id|code|url|permalink|profile_url|profile_link|username|handle|name|full_name|title|headline|profile_headline|caption|text|description|price|rating|followers|follower_count|following_count|like_count|likes|comment_count|comments|play_count|view_count|views|repost_count|share_count|shares|saves|is_verified|verified|location|company|job_title|created_at|taken_at|timestamp|published_at|type|category|subreddit|author)/i;
+
+function isEmpty(val: unknown): boolean {
+  if (val === null || val === undefined || val === "") return true;
+  if (Array.isArray(val) && val.length === 0) return true;
+  if (typeof val === "object" && !Array.isArray(val) && Object.keys(val as object).length === 0) return true;
+  return false;
+}
+
+function scoreEntry(key: string, val: unknown): number {
+  if (isEmpty(val)) return -10;
+  let score = 0;
+  if (PRIORITY_RE.test(key)) score += 100;
+  if (typeof val === "string" || typeof val === "number" || typeof val === "boolean") score += 20;
+  else if (Array.isArray(val)) score += 5;
+  else score += 2;
+  if (/internal|debug|unavailable|boost|coauthor|can_|should_|has_/i.test(key)) score -= 30;
+  return score;
+}
+
+function formatCell(val: unknown): string {
+  if (val === null || val === undefined) return "null";
+  if (typeof val === "boolean") return val ? "true" : "false";
+  if (typeof val === "number") return Number.isInteger(val) ? val.toLocaleString("en-US") : String(val);
+  if (typeof val === "string") return val.length > 90 ? `${val.slice(0, 87)}…` : val;
+  if (Array.isArray(val)) {
+    const preview = val
+      .slice(0, 2)
+      .map((item) => (typeof item === "object" && item !== null ? "{…}" : String(item)))
+      .join(", ");
+    return val.length > 2 ? `[${preview}, +${val.length - 2} more]` : `[${preview}]`;
+  }
+  const obj = val as Record<string, unknown>;
+  const keys = Object.keys(obj);
+  if (typeof obj.text === "string" && obj.text.trim()) {
+    const t = obj.text.trim();
+    return t.length > 90 ? `${t.slice(0, 87)}…` : t;
+  }
+  if (typeof obj.username === "string") return `@${obj.username}`;
+  if (typeof obj.name === "string") return obj.name;
+  if (typeof obj.uri === "string") return obj.uri.length > 70 ? `${obj.uri.slice(0, 67)}…` : obj.uri;
+  return `{ ${keys.slice(0, 3).join(", ")}${keys.length > 3 ? `, +${keys.length - 3}` : ""} }`;
+}
+
+const entries = Object.entries(sample)
+  .filter(([, v]) => !isEmpty(v))
+  .sort((a, b) => scoreEntry(b[0], b[1]) - scoreEntry(a[0], a[1]));
+
+const tableRows = entries.slice(0, 14);
+const jsonEntries = entries.slice(0, 24);
+const previewObj = Object.fromEntries(jsonEntries);
+const extraKeys = Math.max(0, Object.keys(sample).length - jsonEntries.length);
+const rawJson = JSON.stringify(previewObj, null, 2);
+const displayJson =
+  extraKeys > 0
+    ? rawJson.replace(/\n\}$/, `,\n  "//": "+ ${extraKeys} more fields returned per record"\n}`)
+    : rawJson;
+const fieldCount = Math.max(totalFieldCount, Object.keys(sample).length);
+---
+
+{tableRows.length > 0 && (
+  <div class="panel overflow-hidden" data-sample-preview>
+    <div class="flex flex-wrap items-center gap-3 border-b border-line bg-raised/40 px-4 py-2.5">
+      <span class="rounded-[5px] border border-brand/30 bg-brand/10 px-1.5 py-0.5 font-mono text-[0.6875rem] font-semibold tracking-wide text-brand">
+        LIVE SAMPLE
+      </span>
+      <span class="label truncate text-faint">
+        1 real record from {actorName} ({fieldCount} fields · PII redacted)
+      </span>
+      <div class="ml-auto flex items-center gap-1.5">
+        <button
+          type="button"
+          data-sp-tab="table"
+          aria-pressed="true"
+          class="tab rounded-md border border-line px-2.5 py-1 text-xs font-medium"
+        >
+          Table
+        </button>
+        <button
+          type="button"
+          data-sp-tab="json"
+          aria-pressed="false"
+          class="tab rounded-md border border-line px-2.5 py-1 text-xs font-medium"
+        >
+          JSON
+        </button>
+        <button
+          type="button"
+          data-sp-copy
+          class="rounded-md border border-line px-2.5 py-1 text-xs font-medium text-muted transition-colors hover:border-line-strong hover:text-text"
+        >
+          <span data-sp-copy-label aria-live="polite">Copy JSON</span>
+        </button>
+      </div>
+    </div>
+
+    <div data-sp-panel="table" class="overflow-x-auto">
+      <table class="data-table min-w-[36rem]">
+        <thead>
+          <tr>
+            <th class="w-[34%]">Field</th>
+            <th>Sample Value</th>
+          </tr>
+        </thead>
+        <tbody>
+          {tableRows.map(([k, v]) => (
+            <tr>
+              <th scope="row" class="font-mono text-xs text-brand">{k}</th>
+              <td class="font-mono text-xs text-muted break-all">{formatCell(v)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div data-sp-panel="json" class="hidden">
+      <pre tabindex="0" class="code max-h-[28rem] overflow-auto p-5 text-xs outline-offset-[-2px]"><code>{highlight(displayJson).map((t) => (t.kind ? <span class={`tok-${t.kind}`}>{t.text}</span> : t.text))}</code></pre>
+    </div>
+  </div>
+)}
+
+<script is:inline>
+  document.querySelectorAll("[data-sample-preview]").forEach((root) => {
+    const tabs = Array.from(root.querySelectorAll("[data-sp-tab]"));
+    const panels = Array.from(root.querySelectorAll("[data-sp-panel]"));
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const id = tab.getAttribute("data-sp-tab");
+        tabs.forEach((t) => t.setAttribute("aria-pressed", t === tab ? "true" : "false"));
+        panels.forEach((p) => p.classList.toggle("hidden", p.getAttribute("data-sp-panel") !== id));
+      });
+    });
+    const copy = root.querySelector("[data-sp-copy]");
+    const label = root.querySelector("[data-sp-copy-label]");
+    if (copy && label) {
+      copy.addEventListener("click", async () => {
+        const code = root.querySelector('[data-sp-panel="json"] code');
+        if (!code) return;
+        try {
+          await navigator.clipboard.writeText(code.textContent || "");
+          label.textContent = "Copied";
+          setTimeout(() => (label.textContent = "Copy JSON"), 2000);
+        } catch {
+          label.textContent = "Copy failed";
+          setTimeout(() => (label.textContent = "Copy JSON"), 2000);
+        }
+      });
+    }
+  });
+</script>

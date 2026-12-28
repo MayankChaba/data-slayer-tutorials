@@ -311,8 +311,17 @@ function sanitizeSample(item) {
 
 async function fetchSampleOutput(actorId, token) {
   const items = await fetchJson(`/acts/${actorId}/runs/last/dataset/items?limit=1&clean=true`, token);
-  if (!Array.isArray(items) || items.length === 0) return null;
-  return sanitizeSample(items[0]);
+  if (Array.isArray(items) && items.length > 0) {
+    return sanitizeSample(items[0]);
+  }
+  const runs = await fetchJson(`/acts/${actorId}/runs?status=SUCCEEDED&limit=1&desc=true`, token);
+  const dsId = runs?.data?.items?.[0]?.defaultDatasetId;
+  if (typeof dsId !== "string") return null;
+  const fallback = await fetchJson(`/datasets/${dsId}/items?limit=1&clean=true`, token);
+  if (Array.isArray(fallback) && fallback.length > 0) {
+    return sanitizeSample(fallback[0]);
+  }
+  return null;
 }
 
 /** A coarse type label inferred from a real observed value. */
