@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import PricingCalculator from "../components/PricingCalculator.astro";
 import { site, apifyProfileUrl } from "../lib/site";
 import { getPlatformGroups, getTotals } from "../lib/actors";
 import { formatUsd, formatCount } from "../lib/format";
@@ -58,6 +59,10 @@ const faqs = [
         <p class="mt-1 text-sm text-muted">across the portfolio</p>
       </div>
     </div>
+  </section>
+
+  <section class="wrap pb-16">
+    <PricingCalculator />
   </section>
 
   <section class="wrap pb-16">

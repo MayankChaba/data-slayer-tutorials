@@ -1,50 +1,48 @@
-# Data Slayer Tutorials
+# Data Slayer (`dataslayer.dev`) — Cookieless Social & Web Data APIs + Apify MCP Tools
 
-Practical tutorials for scraping and automating social platforms with [Apify](https://apify.com) actors.
+Official website, live actor catalog, playbooks, and MCP documentation for **[Data Slayer](https://dataslayer.dev/)** — published on Apify Store as **[`data-slayer`](https://apify.com/data-slayer?utm_source=github&utm_medium=repo_readme&utm_campaign=dataslayer_dev)**.
 
-**Live site:** https://dataslayer.dev/
+> **Disambiguation:** Data Slayer (`dataslayer.dev` / `apify.com/data-slayer`) publishes 109 cookieless web & social data scraper APIs and Apify MCP tools. It is not affiliated with `dataslayer.ai` (marketing ETL) or `dataslayer.org` (tag-manager browser extension).
 
-## Structure
+## Key Links
 
-- `_config.yml` — Jekyll config (theme: minima; plugins: jekyll-seo-tag, jekyll-sitemap)
-- `index.md` — hub homepage
-- `robots.txt` — crawler rules (AI bots explicitly allowed) + sitemap
-- `llms.txt` — summary for AI agents
-- `tutorials/` — one markdown file per tutorial (added as each tutorial ships)
-- `_includes/head.html` — head override: GA4 + Microsoft Clarity + Search Console verification (each off until its ID is set in `_config.yml`)
+- **Live Catalog (109 public scrapers across 10 platforms):** [dataslayer.dev/scrapers/](https://dataslayer.dev/scrapers/)
+- **MCP & AI Agents Hub (32 MCP-ready actors with `compactOutput`):** [dataslayer.dev/mcp/](https://dataslayer.dev/mcp/)
+- **Interactive Pricing Calculator:** [dataslayer.dev/pricing/](https://dataslayer.dev/pricing/)
+- **Machine-Readable Endpoints for AI Agents:**
+  - Summary: [`https://dataslayer.dev/llms.txt`](https://dataslayer.dev/llms.txt)
+  - Full catalog & schemas: [`https://dataslayer.dev/llms-full.txt`](https://dataslayer.dev/llms-full.txt)
+  - Live per-actor pricing: [`https://dataslayer.dev/pricing.md`](https://dataslayer.dev/pricing.md)
+- **Playbooks & Benchmarks:** [dataslayer.dev/playbooks/](https://dataslayer.dev/playbooks/) · [dataslayer.dev/blogs/](https://dataslayer.dev/blogs/)
+- **Competitor Comparisons:** [dataslayer.dev/compare/](https://dataslayer.dev/compare/) (vs Apify Official, PhantomBuster, HarvestAPI, ScrapeCreators, RapidAPI, DIY Playwright, Bright Data, ScrapingBee, ScraperAPI)
 
-## Adding a tutorial
+## Quickstart with Claude Desktop / Cursor (Apify MCP)
 
-Create `tutorials/<slug>.md` with front matter:
-
-```yaml
----
-layout: page
-title: How to scrape X without cookies
----
+```json
+{
+  "mcpServers": {
+    "apify-dataslayer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "data-slayer/instagram-post-details,data-slayer/instagram-search-reels,data-slayer/linkedin-profile-scraper,data-slayer/reddit-scraper,data-slayer/youtube-scraper,data-slayer/amazon-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
 ```
 
-Then link it from `index.md`. Each tutorial should target a problem query and link to the
-relevant actor with UTM tags (`?utm_source=github&utm_medium=content&utm_campaign=<slug>`).
+## Local Development
 
-## Analytics & Search Console
+```bash
+npm ci
+npm run dev      # Astro dev server
+npm run build    # Static build + dist/_redirects generation
+```
 
-The head is overridden in `_includes/head.html` (minima 2.5.1 does not ship a `head-custom`
-hook). Each tag is inert until its value is set in `_config.yml`:
-
-| Key | What it enables | Where to get it |
-|-----|-----------------|-----------------|
-| `google_site_verification` | `<meta name="google-site-verification">` | Search Console → URL-prefix property → HTML tag |
-| `google_analytics` | GA4 `gtag.js` | analytics.google.com → Admin → Data streams |
-| `clarity_project_id` | Microsoft Clarity script | clarity.microsoft.com → project → Settings |
-
-### Search Console setup (project-site property)
-
-1. Create a **URL-prefix** property for `https://dataslayer.dev/`
-   (a Domain property needs DNS, which `github.io` does not allow).
-2. Verify with the **HTML tag** method → paste the token into `google_site_verification`,
-   or use the **HTML file** method → drop the `googleXXXX.html` file at the repo root.
-3. Submit `sitemap.xml` under Sitemaps.
-4. Indexing is automatic from there; the cadence ramp is advanced on GSC signals
-   (see `PUBLISH-CADENCE.md`).
-
+Requires Node `>=22.12.0`. Deploys automatically to Cloudflare Pages (`dataslayer-hub`) on push to `main`.

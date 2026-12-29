@@ -1,0 +1,180 @@
+---
+import { getActors, getPlatformGroups } from "../lib/actors";
+import { site } from "../lib/site";
+
+const groups = getPlatformGroups().filter((g) => g.id !== "other");
+const calcData = getActors()
+  .filter((a) => a.pricing?.per1k != null || a.pricing?.per1kFrom != null)
+  .map((a) => ({
+    slug: a.slug,
+    apifyName: a.apifyName,
+    name: a.name,
+    platform: a.platform,
+    std: a.pricing?.per1k ?? a.pricing?.per1kFrom ?? 0,
+    low: a.pricing?.per1kFrom ?? a.pricing?.per1k ?? 0,
+    start: a.pricing?.startUsd ?? 0,
+  }));
+---
+
+<div class="panel p-6 sm:p-8" data-calc>
+  <div class="flex flex-wrap items-start justify-between gap-4">
+    <div>
+      <p class="label text-brand">Interactive Estimator</p>
+      <h2 class="h-section mt-1">Estimate your exact monthly scraping cost</h2>
+      <p class="mt-2 max-w-2xl text-sm text-muted">
+        Pick any live Data Slayer actor and monthly row count to compare pay-per-result Apify pricing
+        against fixed SaaS subscriptions and official API tiers.
+      </p>
+    </div>
+  </div>
+
+  <div class="mt-6 grid gap-4 md:grid-cols-3">
+    <label class="block">
+      <span class="label block">Platform</span>
+      <select
+        data-calc-platform
+        class="mt-2 w-full rounded-md border border-line-strong bg-bg px-3.5 py-2.5 text-sm text-text outline-none focus:border-brand"
+      >
+        {groups.map((g) => <option value={g.id}>{g.label} ({g.actors.length})</option>)}
+      </select>
+    </label>
+
+    <label class="block md:col-span-2">
+      <span class="label block">Scraper</span>
+      <select
+        data-calc-actor
+        class="mt-2 w-full rounded-md border border-line-strong bg-bg px-3.5 py-2.5 text-sm text-text outline-none focus:border-brand"
+      ></select>
+    </label>
+  </div>
+
+  <div class="mt-6">
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <label for="calc-rows" class="label">Monthly results</label>
+      <span class="font-mono text-sm font-medium text-text" data-calc-rows-label>10,000 results / month</span>
+    </div>
+    <input
+      id="calc-rows"
+      data-calc-rows
+      type="range"
+      min="0"
+      max="8"
+      step="1"
+      value="3"
+      class="mt-3 w-full accent-brand"
+    />
+    <div class="mt-1.5 flex justify-between font-mono text-[0.6875rem] text-faint">
+      <span>1K</span>
+      <span>5K</span>
+      <span>10K</span>
+      <span>25K</span>
+      <span>50K</span>
+      <span>100K</span>
+      <span>250K</span>
+      <span>500K</span>
+      <span>1M</span>
+    </div>
+  </div>
+
+  <div class="mt-7 grid gap-4 sm:grid-cols-3">
+    <div class="rounded-xl border border-brand/30 bg-brand/10 p-5">
+      <p class="label text-brand">Data Slayer (Standard)</p>
+      <p class="mt-2 font-mono text-2xl font-semibold text-text" data-calc-std>$25.00</p>
+      <p class="mt-1 text-xs text-muted" data-calc-std-rate>$2.50 / 1K · $0 monthly minimum</p>
+    </div>
+
+    <div class="rounded-xl border border-line bg-bg p-5">
+      <p class="label">Data Slayer (Volume tier)</p>
+      <p class="mt-2 font-mono text-2xl font-semibold text-live" data-calc-low>$15.00</p>
+      <p class="mt-1 text-xs text-muted" data-calc-low-rate>$1.50 / 1K on higher Apify plans</p>
+    </div>
+
+    <div class="rounded-xl border border-line bg-bg p-5">
+      <p class="label">Typical alternative</p>
+      <p class="mt-2 font-mono text-lg font-medium text-muted" data-calc-alt>$69–$439/mo</p>
+      <p class="mt-1 text-xs text-faint" data-calc-alt-note>Fixed SaaS seat or API tier</p>
+    </div>
+  </div>
+
+  <div class="mt-6 flex flex-wrap items-center gap-3">
+    <a
+      data-calc-run
+      href={`${site.apifyProfileUrl}?utm_source=dataslayer_dev&utm_medium=pricing_calc&utm_campaign=default`}
+      target="_blank"
+      rel="noopener"
+      class="btn btn-primary"
+    >
+      Try selected scraper free on Apify ↗
+    </a>
+    <a data-calc-docs href="/scrapers/" class="btn btn-secondary">Inspect schema &amp; sample</a>
+    <a href="/contact/" class="text-sm text-link ml-auto">Need 500K+/mo? Request custom volume quote →</a>
+  </div>
+</div>
+
+<script is:inline define:vars={{ calcData, apifyUsername: site.apifyUsername }}>
+  (function () {
+    const root = document.querySelector("[data-calc]");
+    if (!root) return;
+    const platSel = root.querySelector("[data-calc-platform]");
+    const actorSel = root.querySelector("[data-calc-actor]");
+    const rowsRange = root.querySelector("[data-calc-rows]");
+    const rowsLabel = root.querySelector("[data-calc-rows-label]");
+    const stdOut = root.querySelector("[data-calc-std]");
+    const stdRate = root.querySelector("[data-calc-std-rate]");
+    const lowOut = root.querySelector("[data-calc-low]");
+    const lowRate = root.querySelector("[data-calc-low-rate]");
+    const altOut = root.querySelector("[data-calc-alt]");
+    const altNote = root.querySelector("[data-calc-alt-note]");
+    const runBtn = root.querySelector("[data-calc-run]");
+    const docsBtn = root.querySelector("[data-calc-docs]");
+
+    const STEPS = [1000, 5000, 10000, 25000, 50000, 100000, 250000, 500000, 1000000];
+    const ALTS = {
+      twitter: ["$200–$5,000/mo", "Official X API Basic ($200) / Pro ($5K)"],
+      linkedin: ["$69–$439/mo", "Cookie-based SaaS seats (account ban risk)"],
+      instagram: ["$69–$299/mo", "SaaS tools or DIY residential proxies"],
+      facebook: ["$100–$500/mo", "Residential proxy pool + browser maintenance"],
+      tiktok: ["$99–$300/mo", "Credit-bundled APIs or proxy pools"],
+      reddit: ["OAuth + limits", "Official Reddit API commercial restrictions"],
+      youtube: ["Quota caps", "YouTube Data API v3 10K daily unit cap"],
+      amazon: ["$150–$600/mo", "Unblocker proxies + CAPTCHA solving"],
+    };
+
+    const fmt = (n) => (n < 1 ? `$${n.toFixed(2)}` : `$${n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`);
+
+    function populateActors() {
+      const p = platSel.value;
+      const list = calcData.filter((a) => a.platform === p);
+      actorSel.innerHTML = "";
+      list.forEach((a) => {
+        const opt = document.createElement("option");
+        opt.value = a.slug;
+        opt.textContent = `${a.name} (${fmt(a.low)}–${fmt(a.std)} / 1K)`;
+        actorSel.appendChild(opt);
+      });
+      render();
+    }
+
+    function render() {
+      const a = calcData.find((x) => x.slug === actorSel.value) || calcData[0];
+      if (!a) return;
+      const rows = STEPS[Number(rowsRange.value)] || 10000;
+      const k = rows / 1000;
+      rowsLabel.textContent = `${rows.toLocaleString("en-US")} results / month`;
+      stdOut.textContent = fmt(a.std * k);
+      stdRate.textContent = `${fmt(a.std)} / 1K · $0 monthly minimum`;
+      lowOut.textContent = fmt(a.low * k);
+      lowRate.textContent = `${fmt(a.low)} / 1K on volume Apify tiers`;
+      const [altVal, altTxt] = ALTS[a.platform] || ["$99–$400/mo", "Fixed monthly SaaS / proxy stack"];
+      altOut.textContent = altVal;
+      altNote.textContent = altTxt;
+      runBtn.href = `https://apify.com/${apifyUsername}/${a.apifyName}?utm_source=dataslayer_dev&utm_medium=pricing_calc&utm_campaign=${a.slug}`;
+      docsBtn.href = `/scrapers/${a.slug}/`;
+    }
+
+    platSel.addEventListener("change", populateActors);
+    actorSel.addEventListener("change", render);
+    rowsRange.addEventListener("input", render);
+    populateActors();
+  })();
+</script>
