@@ -47,4 +47,4 @@ Because `run-sync-get-dataset-items` returns a flat JSON array directly, n8n aut
 | **Daily (1 niche)** | 25 | 750 | **`$1.13–$1.88`** |
 | **Weekly (10 client niches)** | 50 each | 2,000 | **`$3.00–$5.00`** |
 
-Want full spoken scripts inside your sheet too? Add `"includeTranscript": true` to the JSON body above, or inspect all input fields and a real live sample record on [`/scrapers/instagram-search-reels/`](/scrapers/instagram-search-reels/).
+Want full spoken scripts inside your sheet too? Add `"includeTranscript": true` to the JSON body above, download the ready-to-import workflow JSON from the [Data Slayer n8n Templates hub](/templates/), or inspect all input fields and a real live sample record on [`/scrapers/instagram-search-reels/`](/scrapers/instagram-search-reels/).

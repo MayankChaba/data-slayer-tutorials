@@ -1,0 +1,73 @@
+{
+  "name": "Data Slayer: LinkedIn Profile Posts for Outbound Personalization (No Cookies)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "ds-li-trigger",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [200, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/data-slayer~linkedin-profile-posts-scraper/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "Bearer YOUR_APIFY_TOKEN" },
+            { "name": "Content-Type", "value": "application/json" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"linkedin_urls\": [\n    \"https://www.linkedin.com/in/satyanadella/\"\n  ],\n  \"max_items\": 5\n}",
+        "options": { "timeout": 120000 }
+      },
+      "id": "ds-li-http",
+      "name": "Fetch Recent LinkedIn Posts (Data Slayer)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            { "id": "l1", "name": "post_url", "value": "={{ $json.url || $json.post_url || '' }}", "type": "string" },
+            { "id": "l2", "name": "text", "value": "={{ $json.text || '' }}", "type": "string" },
+            { "id": "l3", "name": "likes", "value": "={{ $json.likes || 0 }}", "type": "number" },
+            { "id": "l4", "name": "comments", "value": "={{ $json.comments || 0 }}", "type": "number" },
+            { "id": "l5", "name": "activity_type", "value": "={{ $json.activity_type || 'post' }}", "type": "string" }
+          ]
+        }
+      },
+      "id": "ds-li-map",
+      "name": "Extract Post Hook Fields",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [720, 300]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": { "__rl": true, "value": "YOUR_GOOGLE_SHEET_ID", "mode": "id" },
+        "sheetName": { "__rl": true, "value": "LinkedIn Hooks", "mode": "name" },
+        "columns": { "mappingMode": "autoMapInputData" }
+      },
+      "id": "ds-li-sheets",
+      "name": "Save to Outbound Sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [980, 300]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": { "main": [[{ "node": "Fetch Recent LinkedIn Posts (Data Slayer)", "type": "main", "index": 0 }]] },
+    "Fetch Recent LinkedIn Posts (Data Slayer)": { "main": [[{ "node": "Extract Post Hook Fields", "type": "main", "index": 0 }]] },
+    "Extract Post Hook Fields": { "main": [[{ "node": "Save to Outbound Sheet", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" },
+  "meta": { "templateCredsSetupCompleted": false }
+}

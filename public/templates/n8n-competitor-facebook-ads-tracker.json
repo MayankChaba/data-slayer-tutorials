@@ -1,0 +1,58 @@
+{
+  "name": "Data Slayer: Weekly Competitor Facebook Ads Library Tracker",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [{ "field": "weeks", "triggerAtDay": [1], "triggerAtHour": 9 }]
+        }
+      },
+      "id": "ds-fb-ads-trigger",
+      "name": "Weekly Schedule (Mon 9 AM)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [200, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/data-slayer~facebook-ads-library-scraper/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "Bearer YOUR_APIFY_TOKEN" },
+            { "name": "Content-Type", "value": "application/json" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"query\": \"skincare\",\n  \"maxItems\": 30\n}",
+        "options": { "timeout": 120000 }
+      },
+      "id": "ds-fb-ads-http",
+      "name": "Scrape Active Meta Ads (Data Slayer)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": { "__rl": true, "value": "YOUR_GOOGLE_SHEET_ID", "mode": "id" },
+        "sheetName": { "__rl": true, "value": "Competitor Ads", "mode": "name" },
+        "columns": { "mappingMode": "autoMapInputData" }
+      },
+      "id": "ds-fb-ads-sheets",
+      "name": "Archive Ads to Google Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [740, 300]
+    }
+  ],
+  "connections": {
+    "Weekly Schedule (Mon 9 AM)": { "main": [[{ "node": "Scrape Active Meta Ads (Data Slayer)", "type": "main", "index": 0 }]] },
+    "Scrape Active Meta Ads (Data Slayer)": { "main": [[{ "node": "Archive Ads to Google Sheets", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" },
+  "meta": { "templateCredsSetupCompleted": false }
+}

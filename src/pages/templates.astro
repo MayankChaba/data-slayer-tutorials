@@ -1,0 +1,252 @@
+---
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import Base from "../layouts/Base.astro";
+import PlatformLogo from "../components/PlatformLogo.astro";
+import JsonLd from "../components/JsonLd.astro";
+import { site, apifyActorUrl } from "../lib/site";
+import { getActorBySlug } from "../lib/actors";
+import { formatUsd } from "../lib/format";
+import { graph, organizationSchema, websiteSchema, breadcrumbSchema, faqSchema } from "../lib/seo";
+import type { PlatformId } from "../lib/types";
+
+interface TemplateSpec {
+  id: string;
+  file: string;
+  title: string;
+  platform: PlatformId;
+  actorSlug: string;
+  tool: string;
+  destination: string;
+  cadence: string;
+  estCost: string;
+  summary: string;
+  playbookHref?: string;
+}
+
+const SPECS: TemplateSpec[] = [
+  {
+    id: "ig-reels-sheets",
+    file: "n8n-instagram-reels-to-google-sheets.json",
+    title: "Instagram Reels Trend Tracker → Google Sheets",
+    platform: "instagram",
+    actorSlug: "instagram-search-reels",
+    tool: "n8n",
+    destination: "Google Sheets",
+    cadence: "Weekly (Mon 8 AM)",
+    estCost: "~$0.05–$0.08 / run (30 Reels)",
+    summary:
+      "Schedules a cookieless keyword search across Instagram Reels, maps play counts, likes, comments, shares and captions, and upserts clean rows into Google Sheets deduplicated by Reel code.",
+    playbookHref: "/playbooks/automate-instagram-reels-to-google-sheets-with-n8n/",
+  },
+  {
+    id: "li-posts-outbound",
+    file: "n8n-linkedin-posts-crm-personalization.json",
+    title: "LinkedIn Profile Posts → Outbound Hook Sheet",
+    platform: "linkedin",
+    actorSlug: "linkedin-profile-posts-scraper",
+    tool: "n8n",
+    destination: "Google Sheets / CRM",
+    cadence: "On demand / Webhook",
+    estCost: "~$0.01 / prospect (5 posts)",
+    summary:
+      "Fetches the latest public posts from target LinkedIn profile URLs with zero LinkedIn cookies and writes post URLs, text and engagement counts to your sheet for AI cold-email personalization.",
+    playbookHref: "/playbooks/enrich-crm-leads-with-linkedin-and-instagram-data-without-cookies/",
+  },
+  {
+    id: "fb-ads-tracker",
+    file: "n8n-competitor-facebook-ads-tracker.json",
+    title: "Competitor Facebook Ads Library → Google Sheets",
+    platform: "facebook",
+    actorSlug: "facebook-ads-library-scraper",
+    tool: "n8n",
+    destination: "Google Sheets / Airtable",
+    cadence: "Weekly (Mon 9 AM)",
+    estCost: "Pay per ad returned",
+    summary:
+      "Archives active Meta Ads Library creatives, copy and run dates every Monday morning without a Facebook login so paid-social teams can spot long-running winning competitor creatives.",
+    playbookHref: "/playbooks/track-competitor-facebook-ads-library-automatically/",
+  },
+  {
+    id: "x-buying-intent",
+    file: "n8n-twitter-buying-intent-slack-alerts.json",
+    title: "X (Twitter) Buying-Intent Alerts → Slack",
+    platform: "twitter",
+    actorSlug: "twitter-search",
+    tool: "n8n",
+    destination: "Slack",
+    cadence: "Every 12 hours",
+    estCost: "~$0.03–$0.05 / run (20 tweets)",
+    summary:
+      "Monitors X using advanced search operators for competitor-alternative and recommendation queries — with no $200/mo X API key — and posts matching leads straight to a Slack channel.",
+    playbookHref: "/blogs/x-twitter-api-alternatives-cost-comparison-2026/",
+  },
+  {
+    id: "reddit-brand-monitor",
+    file: "n8n-reddit-brand-mention-monitor.json",
+    title: "Reddit Brand & Competitor Mention Monitor → Sheets",
+    platform: "reddit",
+    actorSlug: "reddit-scraper",
+    tool: "n8n",
+    destination: "Google Sheets",
+    cadence: "Daily (9 AM)",
+    estCost: "Pay per post returned",
+    summary:
+      "Tracks fresh Reddit threads mentioning your brand, category, or competitors without Reddit OAuth app approval, logging new posts daily for voice-of-customer and AI-citation tracking.",
+    playbookHref: "/playbooks/scrape-reddit-posts-comments-and-ai-insights-without-api-limits/",
+  },
+];
+
+const templates = SPECS.map((t) => {
+  const actor = getActorBySlug(t.actorSlug);
+  const raw = readFileSync(join(process.cwd(), "public", "templates", t.file), "utf8");
+  return { ...t, actor, raw };
+});
+
+const faqs = [
+  {
+    q: "How do I import these n8n workflow templates?",
+    a: "Click Copy JSON and press Ctrl+V (or Cmd+V) directly onto any empty n8n canvas, or click Download .json and choose Import from File inside n8n. Replace YOUR_APIFY_TOKEN and your Google Sheet / Slack ID.",
+  },
+  {
+    q: "Do these templates require Instagram, LinkedIn, X, or Facebook cookies?",
+    a: "No. Every template calls a cookieless Data Slayer Apify actor via Apify's synchronous REST endpoint (run-sync-get-dataset-items), so no social logins or proxies are required.",
+  },
+  {
+    q: "Can I test these templates on a free Apify account?",
+    a: "Yes. Every Apify account includes monthly free platform credit, which is enough to run hundreds of test records through these workflows before paying anything.",
+  },
+];
+---
+
+<Base
+  title="Free n8n Scraping Workflow Templates — Instagram, LinkedIn, X, Facebook & Reddit"
+  description="Download or copy-paste 5 production-ready n8n workflow JSON templates for cookieless Instagram, LinkedIn, Facebook Ads, X and Reddit data extraction."
+>
+  <JsonLd
+    data={graph([
+      organizationSchema(),
+      websiteSchema(),
+      breadcrumbSchema([
+        { name: "Home", path: "/" },
+        { name: "Templates", path: "/templates/" },
+      ]),
+      faqSchema(faqs),
+    ])}
+  />
+
+  <section class="px-3 pt-3 sm:px-4 sm:pt-4">
+    <div class="surface-vivid hero-surface grid-backdrop rounded-[1.75rem]">
+      <div class="wrap py-16 sm:py-20">
+        <p class="pill">
+          <span aria-hidden="true" class="size-1.5 rounded-full bg-brand"></span>
+          Free n8n Workflow JSON · 1-Click Import
+        </p>
+        <h1 class="h-display mt-6 max-w-[22ch]">
+          Copy-paste <span class="gradient-text">n8n scraping templates</span> (no login, no cookies)
+        </h1>
+        <p class="lead mt-5 max-w-2xl">
+          Skip boilerplate API wiring. Download any workflow JSON below, paste it straight onto your
+          n8n canvas, drop in your Apify token, and start piping live social data into Google Sheets
+          or Slack in under 3 minutes.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap py-12">
+    <div class="grid gap-6">
+      {templates.map((t) => {
+        const runHref = t.actor
+          ? apifyActorUrl(t.actor.apifyUrl, { medium: "templates_hub", campaign: t.id })
+          : `${site.apifyProfileUrl}?utm_source=dataslayer_dev&utm_medium=templates_hub&utm_campaign=${t.id}`;
+        const priceLabel =
+          t.actor?.pricing?.per1kFrom != null
+            ? `from ${formatUsd(t.actor.pricing.per1kFrom)} / 1K`
+            : "pay per result";
+        return (
+          <article class="panel p-6 sm:p-8" data-tpl-card>
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <div class="flex items-start gap-4">
+                <PlatformLogo platform={t.platform} size={44} />
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="rounded-full border border-brand/30 bg-brand/15 px-2.5 py-0.5 font-mono text-xs text-brand">
+                      {t.tool} → {t.destination}
+                    </span>
+                    <span class="label">{t.cadence}</span>
+                    <span class="label">· {t.estCost}</span>
+                  </div>
+                  <h2 class="h-section mt-2">{t.title}</h2>
+                  <p class="mt-2 max-w-3xl text-[0.9375rem] leading-relaxed text-muted">{t.summary}</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <a href={`/templates/${t.file}`} download={t.file} class="btn btn-primary">
+                Download .json
+              </a>
+              <button
+                type="button"
+                data-copy-tpl
+                class="btn btn-secondary"
+              >
+                <span data-copy-tpl-label>Copy n8n JSON</span>
+              </button>
+              <a href={runHref} target="_blank" rel="noopener" class="btn btn-secondary">
+                Try actor on Apify ({priceLabel}) ↗
+              </a>
+              {t.actor && (
+                <a href={`/scrapers/${t.actor.slug}/`} class="text-sm text-link ml-auto">
+                  View schema &amp; live sample →
+                </a>
+              )}
+              {t.playbookHref && (
+                <a href={t.playbookHref} class="text-sm text-muted hover:text-text">
+                  Read guide
+                </a>
+              )}
+            </div>
+
+            <template data-tpl-json>{t.raw}</template>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+
+  <section class="wrap py-12">
+    <h2 class="h-section">Frequently asked questions</h2>
+    <div class="mt-6 border-y border-line">
+      {faqs.map((f) => (
+        <details class="group border-b border-line py-4 last:border-b-0">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 text-[0.9375rem] font-medium">
+            {f.q}
+            <span class="text-faint transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3 max-w-2xl text-[0.9375rem] leading-relaxed text-muted">{f.a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+
+  <script is:inline>
+    document.querySelectorAll("[data-tpl-card]").forEach((card) => {
+      const btn = card.querySelector("[data-copy-tpl]");
+      const label = card.querySelector("[data-copy-tpl-label]");
+      const tpl = card.querySelector("[data-tpl-json]");
+      if (!btn || !label || !tpl) return;
+      btn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(tpl.innerHTML.trim());
+          label.textContent = "Copied — paste in n8n!";
+          setTimeout(() => (label.textContent = "Copy n8n JSON"), 2400);
+        } catch {
+          label.textContent = "Copy failed";
+          setTimeout(() => (label.textContent = "Copy n8n JSON"), 2000);
+        }
+      });
+    });
+  </script>
+</Base>

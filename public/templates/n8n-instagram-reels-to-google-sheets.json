@@ -1,0 +1,79 @@
+{
+  "name": "Data Slayer: Instagram Reels to Google Sheets (No Login)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [{ "field": "weeks", "triggerAtDay": [1], "triggerAtHour": 8 }]
+        }
+      },
+      "id": "ds-ig-reels-trigger",
+      "name": "Weekly Schedule (Mon 8 AM)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [200, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/data-slayer~instagram-search-reels/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "Bearer YOUR_APIFY_TOKEN" },
+            { "name": "Content-Type", "value": "application/json" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"query\": \"b2b saas marketing\",\n  \"maxResults\": 30,\n  \"compactOutput\": true\n}",
+        "options": { "timeout": 120000 }
+      },
+      "id": "ds-ig-reels-http",
+      "name": "Scrape Instagram Reels (Data Slayer)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            { "id": "f1", "name": "code", "value": "={{ $json.code }}", "type": "string" },
+            { "id": "f2", "name": "permalink", "value": "={{ $json.permalink }}", "type": "string" },
+            { "id": "f3", "name": "play_count", "value": "={{ $json.ig_play_count || $json.play_count || 0 }}", "type": "number" },
+            { "id": "f4", "name": "like_count", "value": "={{ $json.like_count || 0 }}", "type": "number" },
+            { "id": "f5", "name": "comment_count", "value": "={{ $json.comment_count || 0 }}", "type": "number" },
+            { "id": "f6", "name": "share_count", "value": "={{ $json.share_count || 0 }}", "type": "number" },
+            { "id": "f7", "name": "caption", "value": "={{ $json.caption || '' }}", "type": "string" }
+          ]
+        }
+      },
+      "id": "ds-ig-reels-map",
+      "name": "Format Reel Columns",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [720, 300]
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": { "__rl": true, "value": "YOUR_GOOGLE_SHEET_ID", "mode": "id" },
+        "sheetName": { "__rl": true, "value": "Reels", "mode": "name" },
+        "columns": { "mappingMode": "autoMapInputData", "matchingColumns": ["code"] }
+      },
+      "id": "ds-ig-reels-sheets",
+      "name": "Append or Update Google Sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [980, 300]
+    }
+  ],
+  "connections": {
+    "Weekly Schedule (Mon 8 AM)": { "main": [[{ "node": "Scrape Instagram Reels (Data Slayer)", "type": "main", "index": 0 }]] },
+    "Scrape Instagram Reels (Data Slayer)": { "main": [[{ "node": "Format Reel Columns", "type": "main", "index": 0 }]] },
+    "Format Reel Columns": { "main": [[{ "node": "Append or Update Google Sheet", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" },
+  "meta": { "templateCredsSetupCompleted": false }
+}

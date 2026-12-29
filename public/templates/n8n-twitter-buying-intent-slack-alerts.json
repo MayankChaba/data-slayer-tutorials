@@ -1,0 +1,57 @@
+{
+  "name": "Data Slayer: X (Twitter) Buying-Intent Alerts to Slack (No X API Key)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [{ "field": "hours", "hoursInterval": 12 }]
+        }
+      },
+      "id": "ds-x-trigger",
+      "name": "Every 12 Hours",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [200, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/data-slayer~twitter-search/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "Bearer YOUR_APIFY_TOKEN" },
+            { "name": "Content-Type", "value": "application/json" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"query\": \"\\\"alternative to phantombuster\\\" OR \\\"linkedin scraper without cookies\\\" -filter:retweets lang:en\",\n  \"section\": \"latest\",\n  \"maxItems\": 20\n}",
+        "options": { "timeout": 120000 }
+      },
+      "id": "ds-x-http",
+      "name": "Search X Buying Intent (Data Slayer)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "select": "channel",
+        "channelId": { "__rl": true, "value": "YOUR_SLACK_CHANNEL_ID", "mode": "id" },
+        "text": "=*New X Lead Signal* from @{{ $json.screen_name }}:\n{{ $json.text }}\nhttps://x.com/{{ $json.screen_name }}/status/{{ $json.tweet_id }}"
+      },
+      "id": "ds-x-slack",
+      "name": "Post Alert to Slack",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.2,
+      "position": [740, 300]
+    }
+  ],
+  "connections": {
+    "Every 12 Hours": { "main": [[{ "node": "Search X Buying Intent (Data Slayer)", "type": "main", "index": 0 }]] },
+    "Search X Buying Intent (Data Slayer)": { "main": [[{ "node": "Post Alert to Slack", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" },
+  "meta": { "templateCredsSetupCompleted": false }
+}

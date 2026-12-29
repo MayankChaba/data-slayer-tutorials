@@ -8,6 +8,7 @@ Official website, live actor catalog, playbooks, and MCP documentation for **[Da
 
 - **Live Catalog (109 public scrapers across 10 platforms):** [dataslayer.dev/scrapers/](https://dataslayer.dev/scrapers/)
 - **MCP & AI Agents Hub (32 MCP-ready actors with `compactOutput`):** [dataslayer.dev/mcp/](https://dataslayer.dev/mcp/)
+- **Free n8n Workflow Templates (Downloadable JSON):** [dataslayer.dev/templates/](https://dataslayer.dev/templates/)
 - **Interactive Pricing Calculator:** [dataslayer.dev/pricing/](https://dataslayer.dev/pricing/)
 - **Machine-Readable Endpoints for AI Agents:**
   - Summary: [`https://dataslayer.dev/llms.txt`](https://dataslayer.dev/llms.txt)

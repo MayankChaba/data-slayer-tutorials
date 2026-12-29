@@ -1,0 +1,58 @@
+{
+  "name": "Data Slayer: Reddit Brand & Competitor Mention Monitor (No Reddit API)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [{ "field": "days", "triggerAtHour": 9 }]
+        }
+      },
+      "id": "ds-rd-trigger",
+      "name": "Daily Schedule (9 AM)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [200, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/data-slayer~reddit-scraper/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "Bearer YOUR_APIFY_TOKEN" },
+            { "name": "Content-Type", "value": "application/json" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"searches\": [\"instagram scraper apify\", \"linkedin scraper without cookies\"],\n  \"sort\": \"new\",\n  \"time\": \"week\",\n  \"maxItems\": 25\n}",
+        "options": { "timeout": 120000 }
+      },
+      "id": "ds-rd-http",
+      "name": "Scrape Reddit Mentions (Data Slayer)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": { "__rl": true, "value": "YOUR_GOOGLE_SHEET_ID", "mode": "id" },
+        "sheetName": { "__rl": true, "value": "Reddit Mentions", "mode": "name" },
+        "columns": { "mappingMode": "autoMapInputData" }
+      },
+      "id": "ds-rd-sheets",
+      "name": "Log Threads to Google Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [740, 300]
+    }
+  ],
+  "connections": {
+    "Daily Schedule (9 AM)": { "main": [[{ "node": "Scrape Reddit Mentions (Data Slayer)", "type": "main", "index": 0 }]] },
+    "Scrape Reddit Mentions (Data Slayer)": { "main": [[{ "node": "Log Threads to Google Sheets", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" },
+  "meta": { "templateCredsSetupCompleted": false }
+}

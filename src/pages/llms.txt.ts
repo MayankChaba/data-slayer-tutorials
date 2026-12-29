@@ -50,6 +50,7 @@ dataslayer.ai (marketing ETL) and dataslayer.org (tag-manager browser extension)
 - Home: ${site.url}/
 - Full catalog (${totals.count} scrapers): ${site.url}/scrapers/
 - MCP & AI Agents (${agentReady.length} ready): ${site.url}/mcp/
+- Free n8n Workflow Templates: ${site.url}/templates/
 - Full machine-readable catalog & schemas: ${site.url}/llms-full.txt
 - Machine-readable pricing table: ${site.url}/pricing.md
 - Documentation: ${site.url}/docs/
